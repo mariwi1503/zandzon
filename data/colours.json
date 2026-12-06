@@ -1,0 +1,19 @@
+[
+  { "id": "sand", "name": { "en": "Sand", "nl": "Zand" }, "hex": "#D6C1A0" },
+  { "id": "white", "name": { "en": "White", "nl": "Wit" }, "hex": "#F6F3EC" },
+  { "id": "ecru", "name": { "en": "Ecru", "nl": "Ecru" }, "hex": "#E9DFCB" },
+  { "id": "oat", "name": { "en": "Oat", "nl": "Haver" }, "hex": "#D9CCB3" },
+  { "id": "camel", "name": { "en": "Camel", "nl": "Camel" }, "hex": "#B88D5B" },
+  { "id": "terracotta", "name": { "en": "Terracotta", "nl": "Terracotta" }, "hex": "#B5653F" },
+  { "id": "rust", "name": { "en": "Rust", "nl": "Roest" }, "hex": "#924A2D" },
+  { "id": "rose", "name": { "en": "Dusty rose", "nl": "Oudroze" }, "hex": "#C99A8F" },
+  { "id": "sage", "name": { "en": "Sage", "nl": "Saliegroen" }, "hex": "#9CA68C" },
+  { "id": "olive", "name": { "en": "Olive", "nl": "Olijf" }, "hex": "#6A6E48" },
+  { "id": "forest", "name": { "en": "Forest green", "nl": "Bosgroen" }, "hex": "#33423A" },
+  { "id": "blue", "name": { "en": "Chambray blue", "nl": "Chambrayblauw" }, "hex": "#8197AC" },
+  { "id": "navy", "name": { "en": "Navy", "nl": "Marineblauw" }, "hex": "#2C364A" },
+  { "id": "grey", "name": { "en": "Stone grey", "nl": "Steengrijs" }, "hex": "#9C9A94" },
+  { "id": "charcoal", "name": { "en": "Charcoal", "nl": "Antraciet" }, "hex": "#3E3E3C" },
+  { "id": "brown", "name": { "en": "Chocolate", "nl": "Chocoladebruin" }, "hex": "#5E4232" },
+  { "id": "black", "name": { "en": "Black", "nl": "Zwart" }, "hex": "#22211F" }
+]

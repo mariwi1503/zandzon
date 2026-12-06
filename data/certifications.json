@@ -1,0 +1,52 @@
+[
+  {
+    "id": "gots",
+    "name": "GOTS",
+    "issuer": "Global Organic Textile Standard",
+    "description": {
+      "en": "Certifies that a textile contains at least 70% organic fibres and that the whole supply chain, from field to finished garment, meets environmental and social criteria.",
+      "nl": "Certificeert dat een textielproduct minstens 70% biologische vezels bevat en dat de hele keten, van veld tot kledingstuk, aan milieu- en sociale eisen voldoet."
+    },
+    "logo": "/assets/certs/gots.svg"
+  },
+  {
+    "id": "oeko-tex-100",
+    "name": "OEKO-TEX Standard 100",
+    "issuer": "OEKO-TEX Association",
+    "description": {
+      "en": "Every component of the product, from thread to buttons, has been tested for harmful substances and is safe for human health.",
+      "nl": "Elk onderdeel van het product, van garen tot knopen, is getest op schadelijke stoffen en is veilig voor de gezondheid."
+    },
+    "logo": "/assets/certs/oeko-tex-100.svg"
+  },
+  {
+    "id": "rws",
+    "name": "RWS",
+    "issuer": "Responsible Wool Standard",
+    "description": {
+      "en": "Wool comes from farms that protect animal welfare and manage their land responsibly, with traceability through the supply chain.",
+      "nl": "De wol komt van boerderijen die dierenwelzijn beschermen en hun land verantwoord beheren, met traceerbaarheid door de hele keten."
+    },
+    "logo": "/assets/certs/rws.svg"
+  },
+  {
+    "id": "european-flax",
+    "name": "European Flax",
+    "issuer": "Alliance for European Flax-Linen & Hemp",
+    "description": {
+      "en": "Guarantees that the flax fibre was grown in Western Europe without irrigation or GMOs, using natural retting.",
+      "nl": "Garandeert dat de vlasvezel in West-Europa is geteeld zonder irrigatie of ggo's, met natuurlijk roten."
+    },
+    "logo": "/assets/certs/european-flax.svg"
+  },
+  {
+    "id": "fair-wear",
+    "name": "Fair Wear",
+    "issuer": "Fair Wear Foundation",
+    "description": {
+      "en": "The brand is a member of Fair Wear and is audited on fair wages, safe working conditions and freedom of association in its factories.",
+      "nl": "Het merk is lid van Fair Wear en wordt gecontroleerd op eerlijke lonen, veilige werkomstandigheden en vrijheid van vakvereniging in de fabrieken."
+    },
+    "logo": "/assets/certs/fair-wear.svg"
+  }
+]

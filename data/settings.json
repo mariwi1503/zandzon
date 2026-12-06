@@ -1,0 +1,27 @@
+{
+  "shipping": { "NL": 495, "BE": 695, "freeThreshold": 7500 },
+  "vatRate": 21,
+  "returnDays": 14,
+  "commissionRate": 20,
+  "discountCodes": [
+    {
+      "code": "WELCOME10",
+      "type": "percent",
+      "value": 10,
+      "label": { "en": "10% welcome discount", "nl": "10% welkomstkorting" }
+    },
+    {
+      "code": "LINEN15",
+      "type": "percent",
+      "value": 15,
+      "fibreId": "linen",
+      "label": { "en": "15% off linen", "nl": "15% korting op linnen" }
+    },
+    {
+      "code": "FREESHIP",
+      "type": "free_shipping",
+      "value": 0,
+      "label": { "en": "Free shipping on every parcel", "nl": "Gratis verzending op elk pakket" }
+    }
+  ]
+}

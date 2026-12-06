@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs><pattern id="tex" width="144.00" height="144.00" patternUnits="userSpaceOnUse"><g transform="scale(2.4)"><line x1="0" y1="0" x2="60" y2="4" stroke="#1f2a24" stroke-width="0.4" opacity="0.06"/><line x1="0" y1="10" x2="60" y2="14" stroke="#1f2a24" stroke-width="0.4" opacity="0.06"/><line x1="0" y1="20" x2="60" y2="24" stroke="#1f2a24" stroke-width="0.4" opacity="0.06"/><line x1="0" y1="30" x2="60" y2="34" stroke="#1f2a24" stroke-width="0.4" opacity="0.06"/><line x1="0" y1="40" x2="60" y2="44" stroke="#1f2a24" stroke-width="0.4" opacity="0.06"/><line x1="0" y1="50" x2="60" y2="54" stroke="#1f2a24" stroke-width="0.4" opacity="0.06"/></g></pattern>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0.6"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.45" stop-color="#fff" stop-opacity="0.4"/><stop offset="0.6" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="light" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.25"/><stop offset="1" stop-color="#000" stop-opacity="0.15"/></linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="#E8D9C6"/>
+  <rect width="600" height="600" fill="url(#tex)"/>
+  <rect width="600" height="600" fill="url(#sheen)"/>
+  <path d="M0 420 C150 360 300 470 600 380 L600 600 L0 600 Z" fill="#000" opacity="0.07"/>
+  <path d="M0 470 C160 410 320 520 600 430 L600 600 L0 600 Z" fill="#000" opacity="0.06"/>
+  <rect width="600" height="600" fill="url(#light)"/>
+</svg>

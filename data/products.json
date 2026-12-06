@@ -1,0 +1,6679 @@
+[
+  {
+    "id": "p-001",
+    "slug": "relaxed-linen-shirt-sand",
+    "brandId": "b-linnenhuis",
+    "gender": "women",
+    "categoryId": "shirts",
+    "name": {
+      "en": "Relaxed linen shirt",
+      "nl": "Relaxed linnen blouse"
+    },
+    "description": {
+      "en": "Made by Linnenhuis from 100% linen. Cool, strong and gets softer with every wash. Relaxed fit with a straight hem that can be worn tucked or loose.",
+      "nl": "Gemaakt door Linnenhuis van 100% linnen. Koel, sterk en wordt zachter bij elke wasbeurt. Ruime pasvorm met een rechte zoom, in of over de broek te dragen."
+    },
+    "price": 8900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-001-1.jpg",
+      "/assets/products/p-001-2.jpg",
+      "/assets/products/p-001-3.jpg"
+    ],
+    "colours": [
+      "sand",
+      "white"
+    ],
+    "variants": [
+      {
+        "sku": "p-001-sand-xs",
+        "colour": "sand",
+        "size": "XS",
+        "stock": 0
+      },
+      {
+        "sku": "p-001-sand-s",
+        "colour": "sand",
+        "size": "S",
+        "stock": 9
+      },
+      {
+        "sku": "p-001-sand-m",
+        "colour": "sand",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "sku": "p-001-sand-l",
+        "colour": "sand",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "p-001-sand-xl",
+        "colour": "sand",
+        "size": "XL",
+        "stock": 12
+      },
+      {
+        "sku": "p-001-white-xs",
+        "colour": "white",
+        "size": "XS",
+        "stock": 5
+      },
+      {
+        "sku": "p-001-white-s",
+        "colour": "white",
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "sku": "p-001-white-m",
+        "colour": "white",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "sku": "p-001-white-l",
+        "colour": "white",
+        "size": "L",
+        "stock": 9
+      },
+      {
+        "sku": "p-001-white-xl",
+        "colour": "white",
+        "size": "XL",
+        "stock": 5
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "linen",
+        "percentage": 100,
+        "origin": "Belgium"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C on a gentle cycle. Line dry. Iron while slightly damp, or wear the creases.",
+      "nl": "Machinewas op 30 °C, fijnwasprogramma. Aan de lijn drogen. Strijken terwijl het nog licht vochtig is, of draag de kreukels."
+    },
+    "certifications": [
+      "european-flax",
+      "oeko-tex-100"
+    ],
+    "madeIn": "Portugal",
+    "isNew": true,
+    "createdAt": "2026-11-26T00:00:00.000Z",
+    "popularity": 501,
+    "sizeChart": "women"
+  },
+  {
+    "id": "p-002",
+    "slug": "linen-wrap-dress-terracotta",
+    "brandId": "b-linnenhuis",
+    "gender": "women",
+    "categoryId": "dresses",
+    "name": {
+      "en": "Linen wrap dress",
+      "nl": "Linnen wikkeljurk"
+    },
+    "description": {
+      "en": "Made by Linnenhuis from 100% linen. Cool, strong and gets softer with every wash. Midi length with a defined waist and side pockets.",
+      "nl": "Gemaakt door Linnenhuis van 100% linnen. Koel, sterk en wordt zachter bij elke wasbeurt. Midilengte met een getailleerde taille en steekzakken."
+    },
+    "price": 13900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-002-1.jpg",
+      "/assets/products/p-002-2.jpg"
+    ],
+    "colours": [
+      "terracotta",
+      "sage"
+    ],
+    "variants": [
+      {
+        "sku": "p-002-terracotta-xs",
+        "colour": "terracotta",
+        "size": "XS",
+        "stock": 0
+      },
+      {
+        "sku": "p-002-terracotta-s",
+        "colour": "terracotta",
+        "size": "S",
+        "stock": 2
+      },
+      {
+        "sku": "p-002-terracotta-m",
+        "colour": "terracotta",
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "sku": "p-002-terracotta-l",
+        "colour": "terracotta",
+        "size": "L",
+        "stock": 1
+      },
+      {
+        "sku": "p-002-terracotta-xl",
+        "colour": "terracotta",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "sku": "p-002-sage-xs",
+        "colour": "sage",
+        "size": "XS",
+        "stock": 1
+      },
+      {
+        "sku": "p-002-sage-s",
+        "colour": "sage",
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "sku": "p-002-sage-m",
+        "colour": "sage",
+        "size": "M",
+        "stock": 12
+      },
+      {
+        "sku": "p-002-sage-l",
+        "colour": "sage",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "p-002-sage-xl",
+        "colour": "sage",
+        "size": "XL",
+        "stock": 0
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "linen",
+        "percentage": 100,
+        "origin": "France"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C on a gentle cycle. Line dry. Iron while slightly damp, or wear the creases.",
+      "nl": "Machinewas op 30 °C, fijnwasprogramma. Aan de lijn drogen. Strijken terwijl het nog licht vochtig is, of draag de kreukels."
+    },
+    "certifications": [
+      "european-flax",
+      "oeko-tex-100"
+    ],
+    "madeIn": "Portugal",
+    "isNew": true,
+    "createdAt": "2026-11-17T00:00:00.000Z",
+    "popularity": 832,
+    "sizeChart": "women"
+  },
+  {
+    "id": "p-003",
+    "slug": "wide-leg-linen-trousers-ecru",
+    "brandId": "b-linnenhuis",
+    "gender": "women",
+    "categoryId": "trousers",
+    "name": {
+      "en": "Wide-leg linen trousers",
+      "nl": "Wijde linnen broek"
+    },
+    "description": {
+      "en": "Made by Linnenhuis from 100% linen. Cool, strong and gets softer with every wash. High-rise waist, straight leg, with side and back pockets.",
+      "nl": "Gemaakt door Linnenhuis van 100% linnen. Koel, sterk en wordt zachter bij elke wasbeurt. Hoge taille, rechte pijp, met steekzakken en achterzakken."
+    },
+    "price": 9900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-003-1.jpg",
+      "/assets/products/p-003-2.jpg"
+    ],
+    "colours": [
+      "ecru",
+      "black"
+    ],
+    "variants": [
+      {
+        "sku": "p-003-ecru-xs",
+        "colour": "ecru",
+        "size": "XS",
+        "stock": 11
+      },
+      {
+        "sku": "p-003-ecru-s",
+        "colour": "ecru",
+        "size": "S",
+        "stock": 6
+      },
+      {
+        "sku": "p-003-ecru-m",
+        "colour": "ecru",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "sku": "p-003-ecru-l",
+        "colour": "ecru",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "p-003-ecru-xl",
+        "colour": "ecru",
+        "size": "XL",
+        "stock": 1
+      },
+      {
+        "sku": "p-003-black-xs",
+        "colour": "black",
+        "size": "XS",
+        "stock": 1
+      },
+      {
+        "sku": "p-003-black-s",
+        "colour": "black",
+        "size": "S",
+        "stock": 3
+      },
+      {
+        "sku": "p-003-black-m",
+        "colour": "black",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "sku": "p-003-black-l",
+        "colour": "black",
+        "size": "L",
+        "stock": 11
+      },
+      {
+        "sku": "p-003-black-xl",
+        "colour": "black",
+        "size": "XL",
+        "stock": 12
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "linen",
+        "percentage": 100,
+        "origin": "Belgium"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C on a gentle cycle. Line dry. Iron while slightly damp, or wear the creases.",
+      "nl": "Machinewas op 30 °C, fijnwasprogramma. Aan de lijn drogen. Strijken terwijl het nog licht vochtig is, of draag de kreukels."
+    },
+    "certifications": [
+      "european-flax",
+      "oeko-tex-100"
+    ],
+    "madeIn": "Portugal",
+    "isNew": false,
+    "createdAt": "2026-09-08T00:00:00.000Z",
+    "popularity": 403,
+    "sizeChart": "women"
+  },
+  {
+    "id": "p-004",
+    "slug": "cropped-linen-shirt-blue",
+    "brandId": "b-linnenhuis",
+    "gender": "women",
+    "categoryId": "shirts",
+    "name": {
+      "en": "Cropped linen shirt",
+      "nl": "Korte linnen blouse"
+    },
+    "description": {
+      "en": "Made by Linnenhuis from 100% linen. Cool, strong and gets softer with every wash. Relaxed fit with a straight hem that can be worn tucked or loose.",
+      "nl": "Gemaakt door Linnenhuis van 100% linnen. Koel, sterk en wordt zachter bij elke wasbeurt. Ruime pasvorm met een rechte zoom, in of over de broek te dragen."
+    },
+    "price": 7900,
+    "compareAtPrice": 9500,
+    "images": [
+      "/assets/products/p-004-1.jpg",
+      "/assets/products/p-004-2.jpg",
+      "/assets/products/p-004-3.jpg"
+    ],
+    "colours": [
+      "blue",
+      "white"
+    ],
+    "variants": [
+      {
+        "sku": "p-004-blue-xs",
+        "colour": "blue",
+        "size": "XS",
+        "stock": 10
+      },
+      {
+        "sku": "p-004-blue-s",
+        "colour": "blue",
+        "size": "S",
+        "stock": 1
+      },
+      {
+        "sku": "p-004-blue-m",
+        "colour": "blue",
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "sku": "p-004-blue-l",
+        "colour": "blue",
+        "size": "L",
+        "stock": 2
+      },
+      {
+        "sku": "p-004-blue-xl",
+        "colour": "blue",
+        "size": "XL",
+        "stock": 12
+      },
+      {
+        "sku": "p-004-white-xs",
+        "colour": "white",
+        "size": "XS",
+        "stock": 9
+      },
+      {
+        "sku": "p-004-white-s",
+        "colour": "white",
+        "size": "S",
+        "stock": 11
+      },
+      {
+        "sku": "p-004-white-m",
+        "colour": "white",
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "sku": "p-004-white-l",
+        "colour": "white",
+        "size": "L",
+        "stock": 6
+      },
+      {
+        "sku": "p-004-white-xl",
+        "colour": "white",
+        "size": "XL",
+        "stock": 8
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "linen",
+        "percentage": 100,
+        "origin": "France"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C on a gentle cycle. Line dry. Iron while slightly damp, or wear the creases.",
+      "nl": "Machinewas op 30 °C, fijnwasprogramma. Aan de lijn drogen. Strijken terwijl het nog licht vochtig is, of draag de kreukels."
+    },
+    "certifications": [
+      "european-flax",
+      "oeko-tex-100"
+    ],
+    "madeIn": "Portugal",
+    "isNew": false,
+    "createdAt": "2026-04-28T00:00:00.000Z",
+    "popularity": 689,
+    "sizeChart": "women"
+  },
+  {
+    "id": "p-005",
+    "slug": "linen-midi-skirt-oat",
+    "brandId": "b-linnenhuis",
+    "gender": "women",
+    "categoryId": "skirts",
+    "name": {
+      "en": "Linen midi skirt",
+      "nl": "Linnen midirok"
+    },
+    "description": {
+      "en": "Made by Linnenhuis from 100% linen. Cool, strong and gets softer with every wash. Midi length with a flat front waistband and a concealed side zip.",
+      "nl": "Gemaakt door Linnenhuis van 100% linnen. Koel, sterk en wordt zachter bij elke wasbeurt. Midilengte met een vlakke tailleband en een verborgen rits opzij."
+    },
+    "price": 8500,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-005-1.jpg",
+      "/assets/products/p-005-2.jpg"
+    ],
+    "colours": [
+      "oat",
+      "olive"
+    ],
+    "variants": [
+      {
+        "sku": "p-005-oat-xs",
+        "colour": "oat",
+        "size": "XS",
+        "stock": 8
+      },
+      {
+        "sku": "p-005-oat-s",
+        "colour": "oat",
+        "size": "S",
+        "stock": 1
+      },
+      {
+        "sku": "p-005-oat-m",
+        "colour": "oat",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "sku": "p-005-oat-l",
+        "colour": "oat",
+        "size": "L",
+        "stock": 10
+      },
+      {
+        "sku": "p-005-oat-xl",
+        "colour": "oat",
+        "size": "XL",
+        "stock": 4
+      },
+      {
+        "sku": "p-005-olive-xs",
+        "colour": "olive",
+        "size": "XS",
+        "stock": 10
+      },
+      {
+        "sku": "p-005-olive-s",
+        "colour": "olive",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "sku": "p-005-olive-m",
+        "colour": "olive",
+        "size": "M",
+        "stock": 2
+      },
+      {
+        "sku": "p-005-olive-l",
+        "colour": "olive",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "sku": "p-005-olive-xl",
+        "colour": "olive",
+        "size": "XL",
+        "stock": 4
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "linen",
+        "percentage": 100,
+        "origin": "Belgium"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C on a gentle cycle. Line dry. Iron while slightly damp, or wear the creases.",
+      "nl": "Machinewas op 30 °C, fijnwasprogramma. Aan de lijn drogen. Strijken terwijl het nog licht vochtig is, of draag de kreukels."
+    },
+    "certifications": [
+      "european-flax",
+      "oeko-tex-100"
+    ],
+    "madeIn": "Portugal",
+    "isNew": false,
+    "createdAt": "2026-07-04T00:00:00.000Z",
+    "popularity": 330,
+    "sizeChart": "women"
+  },
+  {
+    "id": "p-006",
+    "slug": "linen-utility-jumpsuit-sage",
+    "brandId": "b-linnenhuis",
+    "gender": "women",
+    "categoryId": "jumpsuits",
+    "name": {
+      "en": "Linen utility jumpsuit",
+      "nl": "Linnen utility jumpsuit"
+    },
+    "description": {
+      "en": "Made by Linnenhuis from 100% linen. Cool, strong and gets softer with every wash. Relaxed fit with a tie belt, chest pockets and tapered legs.",
+      "nl": "Gemaakt door Linnenhuis van 100% linnen. Koel, sterk en wordt zachter bij elke wasbeurt. Ruime pasvorm met strikceintuur, borstzakken en taps toelopende pijpen."
+    },
+    "price": 14900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-006-1.jpg",
+      "/assets/products/p-006-2.jpg"
+    ],
+    "colours": [
+      "sage",
+      "sand"
+    ],
+    "variants": [
+      {
+        "sku": "p-006-sage-xs",
+        "colour": "sage",
+        "size": "XS",
+        "stock": 3
+      },
+      {
+        "sku": "p-006-sage-s",
+        "colour": "sage",
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "sku": "p-006-sage-m",
+        "colour": "sage",
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "sku": "p-006-sage-l",
+        "colour": "sage",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "sku": "p-006-sage-xl",
+        "colour": "sage",
+        "size": "XL",
+        "stock": 3
+      },
+      {
+        "sku": "p-006-sand-xs",
+        "colour": "sand",
+        "size": "XS",
+        "stock": 11
+      },
+      {
+        "sku": "p-006-sand-s",
+        "colour": "sand",
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "sku": "p-006-sand-m",
+        "colour": "sand",
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "sku": "p-006-sand-l",
+        "colour": "sand",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "sku": "p-006-sand-xl",
+        "colour": "sand",
+        "size": "XL",
+        "stock": 6
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "linen",
+        "percentage": 100,
+        "origin": "France"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C on a gentle cycle. Line dry. Iron while slightly damp, or wear the creases.",
+      "nl": "Machinewas op 30 °C, fijnwasprogramma. Aan de lijn drogen. Strijken terwijl het nog licht vochtig is, of draag de kreukels."
+    },
+    "certifications": [
+      "european-flax",
+      "oeko-tex-100"
+    ],
+    "madeIn": "Portugal",
+    "isNew": false,
+    "createdAt": "2026-09-22T00:00:00.000Z",
+    "popularity": 819,
+    "sizeChart": "women"
+  },
+  {
+    "id": "p-007",
+    "slug": "merino-crew-neck-sweater-oat",
+    "brandId": "b-atelier-wol",
+    "gender": "women",
+    "categoryId": "knitwear",
+    "name": {
+      "en": "Merino crew-neck sweater",
+      "nl": "Merino trui met ronde hals"
+    },
+    "description": {
+      "en": "Made by Atelier Wol from 100% merino wool. Fine, soft wool that can be worn next to skin. Regular fit with ribbed cuffs and hem. Falls just below the hip.",
+      "nl": "Gemaakt door Atelier Wol van 100% merinowol. Fijne, zachte wol die je direct op de huid draagt. Normale pasvorm met geribde boorden. Valt net onder de heup."
+    },
+    "price": 12900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-007-1.jpg",
+      "/assets/products/p-007-2.jpg"
+    ],
+    "colours": [
+      "oat",
+      "forest",
+      "charcoal"
+    ],
+    "variants": [
+      {
+        "sku": "p-007-oat-xs",
+        "colour": "oat",
+        "size": "XS",
+        "stock": 0
+      },
+      {
+        "sku": "p-007-oat-s",
+        "colour": "oat",
+        "size": "S",
+        "stock": 1
+      },
+      {
+        "sku": "p-007-oat-m",
+        "colour": "oat",
+        "size": "M",
+        "stock": 2
+      },
+      {
+        "sku": "p-007-oat-l",
+        "colour": "oat",
+        "size": "L",
+        "stock": 2
+      },
+      {
+        "sku": "p-007-oat-xl",
+        "colour": "oat",
+        "size": "XL",
+        "stock": 2
+      },
+      {
+        "sku": "p-007-forest-xs",
+        "colour": "forest",
+        "size": "XS",
+        "stock": 2
+      },
+      {
+        "sku": "p-007-forest-s",
+        "colour": "forest",
+        "size": "S",
+        "stock": 2
+      },
+      {
+        "sku": "p-007-forest-m",
+        "colour": "forest",
+        "size": "M",
+        "stock": 2
+      },
+      {
+        "sku": "p-007-forest-l",
+        "colour": "forest",
+        "size": "L",
+        "stock": 2
+      },
+      {
+        "sku": "p-007-forest-xl",
+        "colour": "forest",
+        "size": "XL",
+        "stock": 2
+      },
+      {
+        "sku": "p-007-charcoal-xs",
+        "colour": "charcoal",
+        "size": "XS",
+        "stock": 2
+      },
+      {
+        "sku": "p-007-charcoal-s",
+        "colour": "charcoal",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "sku": "p-007-charcoal-m",
+        "colour": "charcoal",
+        "size": "M",
+        "stock": 2
+      },
+      {
+        "sku": "p-007-charcoal-l",
+        "colour": "charcoal",
+        "size": "L",
+        "stock": 2
+      },
+      {
+        "sku": "p-007-charcoal-xl",
+        "colour": "charcoal",
+        "size": "XL",
+        "stock": 2
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "merino",
+        "percentage": 100,
+        "origin": "South Africa"
+      }
+    ],
+    "care": {
+      "en": "Air between wears. Machine wash on the wool cycle at 30 °C and dry flat.",
+      "nl": "Lucht tussen het dragen door. Machinewas op het wolprogramma op 30 °C en liggend drogen."
+    },
+    "certifications": [
+      "rws",
+      "oeko-tex-100"
+    ],
+    "madeIn": "Belgium",
+    "isNew": true,
+    "createdAt": "2026-11-16T00:00:00.000Z",
+    "popularity": 571,
+    "sizeChart": "women"
+  },
+  {
+    "id": "p-008",
+    "slug": "chunky-wool-cardigan-ecru",
+    "brandId": "b-atelier-wol",
+    "gender": "women",
+    "categoryId": "cardigans",
+    "name": {
+      "en": "Chunky wool cardigan",
+      "nl": "Grofgebreid wollen vest"
+    },
+    "description": {
+      "en": "Made by Atelier Wol from 100% wool. Warm, breathable and naturally odour-resistant. Easy fit, long enough to layer over shirts and dresses.",
+      "nl": "Gemaakt door Atelier Wol van 100% wol. Warm, ademend en van nature geurwerend. Losse pasvorm, lang genoeg om over blouses en jurken te dragen."
+    },
+    "price": 16900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-008-1.jpg",
+      "/assets/products/p-008-2.jpg"
+    ],
+    "colours": [
+      "ecru",
+      "camel"
+    ],
+    "variants": [
+      {
+        "sku": "p-008-ecru-xs",
+        "colour": "ecru",
+        "size": "XS",
+        "stock": 0
+      },
+      {
+        "sku": "p-008-ecru-s",
+        "colour": "ecru",
+        "size": "S",
+        "stock": 9
+      },
+      {
+        "sku": "p-008-ecru-m",
+        "colour": "ecru",
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "sku": "p-008-ecru-l",
+        "colour": "ecru",
+        "size": "L",
+        "stock": 7
+      },
+      {
+        "sku": "p-008-ecru-xl",
+        "colour": "ecru",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "sku": "p-008-camel-xs",
+        "colour": "camel",
+        "size": "XS",
+        "stock": 0
+      },
+      {
+        "sku": "p-008-camel-s",
+        "colour": "camel",
+        "size": "S",
+        "stock": 3
+      },
+      {
+        "sku": "p-008-camel-m",
+        "colour": "camel",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "sku": "p-008-camel-l",
+        "colour": "camel",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "sku": "p-008-camel-xl",
+        "colour": "camel",
+        "size": "XL",
+        "stock": 6
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "wool",
+        "percentage": 100,
+        "origin": "Uruguay"
+      }
+    ],
+    "care": {
+      "en": "Air between wears. Hand wash cold with wool detergent and dry flat.",
+      "nl": "Lucht tussen het dragen door. Koud met de hand wassen met wolwasmiddel en liggend drogen."
+    },
+    "certifications": [
+      "rws",
+      "oeko-tex-100"
+    ],
+    "madeIn": "Belgium",
+    "isNew": false,
+    "createdAt": "2026-11-04T00:00:00.000Z",
+    "popularity": 702,
+    "sizeChart": "women"
+  },
+  {
+    "id": "p-009",
+    "slug": "ribbed-merino-turtleneck-black",
+    "brandId": "b-atelier-wol",
+    "gender": "women",
+    "categoryId": "knitwear",
+    "name": {
+      "en": "Ribbed merino turtleneck",
+      "nl": "Geribde merino col"
+    },
+    "description": {
+      "en": "Made by Atelier Wol from 100% merino wool. Fine, soft wool that can be worn next to skin. Regular fit with ribbed cuffs and hem. Falls just below the hip.",
+      "nl": "Gemaakt door Atelier Wol van 100% merinowol. Fijne, zachte wol die je direct op de huid draagt. Normale pasvorm met geribde boorden. Valt net onder de heup."
+    },
+    "price": 11900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-009-1.jpg",
+      "/assets/products/p-009-2.jpg"
+    ],
+    "colours": [
+      "black",
+      "rose"
+    ],
+    "variants": [
+      {
+        "sku": "p-009-black-xs",
+        "colour": "black",
+        "size": "XS",
+        "stock": 5
+      },
+      {
+        "sku": "p-009-black-s",
+        "colour": "black",
+        "size": "S",
+        "stock": 1
+      },
+      {
+        "sku": "p-009-black-m",
+        "colour": "black",
+        "size": "M",
+        "stock": 12
+      },
+      {
+        "sku": "p-009-black-l",
+        "colour": "black",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "sku": "p-009-black-xl",
+        "colour": "black",
+        "size": "XL",
+        "stock": 4
+      },
+      {
+        "sku": "p-009-rose-xs",
+        "colour": "rose",
+        "size": "XS",
+        "stock": 4
+      },
+      {
+        "sku": "p-009-rose-s",
+        "colour": "rose",
+        "size": "S",
+        "stock": 11
+      },
+      {
+        "sku": "p-009-rose-m",
+        "colour": "rose",
+        "size": "M",
+        "stock": 10
+      },
+      {
+        "sku": "p-009-rose-l",
+        "colour": "rose",
+        "size": "L",
+        "stock": 6
+      },
+      {
+        "sku": "p-009-rose-xl",
+        "colour": "rose",
+        "size": "XL",
+        "stock": 8
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "merino",
+        "percentage": 100,
+        "origin": "South Africa"
+      }
+    ],
+    "care": {
+      "en": "Air between wears. Machine wash on the wool cycle at 30 °C and dry flat.",
+      "nl": "Lucht tussen het dragen door. Machinewas op het wolprogramma op 30 °C en liggend drogen."
+    },
+    "certifications": [
+      "rws",
+      "oeko-tex-100"
+    ],
+    "madeIn": "Belgium",
+    "isNew": false,
+    "createdAt": "2026-09-12T00:00:00.000Z",
+    "popularity": 220,
+    "sizeChart": "women"
+  },
+  {
+    "id": "p-010",
+    "slug": "hemp-straight-trousers-olive",
+    "brandId": "b-hennep-co",
+    "gender": "women",
+    "categoryId": "trousers",
+    "name": {
+      "en": "Hemp straight trousers",
+      "nl": "Rechte hennep broek"
+    },
+    "description": {
+      "en": "Made by Hennep & Co from 55% hemp and 45% organic cotton. Robust, fast-growing and naturally UV-resistant. High-rise waist, straight leg, with side and back pockets.",
+      "nl": "Gemaakt door Hennep & Co van 55% hennep en 45% biologisch katoen. Robuust, snelgroeiend en van nature UV-bestendig. Hoge taille, rechte pijp, met steekzakken en achterzakken."
+    },
+    "price": 10900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-010-1.jpg",
+      "/assets/products/p-010-2.jpg"
+    ],
+    "colours": [
+      "olive",
+      "sand"
+    ],
+    "variants": [
+      {
+        "sku": "p-010-olive-xs",
+        "colour": "olive",
+        "size": "XS",
+        "stock": 2
+      },
+      {
+        "sku": "p-010-olive-s",
+        "colour": "olive",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "sku": "p-010-olive-m",
+        "colour": "olive",
+        "size": "M",
+        "stock": 2
+      },
+      {
+        "sku": "p-010-olive-l",
+        "colour": "olive",
+        "size": "L",
+        "stock": 2
+      },
+      {
+        "sku": "p-010-olive-xl",
+        "colour": "olive",
+        "size": "XL",
+        "stock": 2
+      },
+      {
+        "sku": "p-010-sand-xs",
+        "colour": "sand",
+        "size": "XS",
+        "stock": 0
+      },
+      {
+        "sku": "p-010-sand-s",
+        "colour": "sand",
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "sku": "p-010-sand-m",
+        "colour": "sand",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "sku": "p-010-sand-l",
+        "colour": "sand",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "sku": "p-010-sand-xl",
+        "colour": "sand",
+        "size": "XL",
+        "stock": 2
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "hemp",
+        "percentage": 55,
+        "origin": "France"
+      },
+      {
+        "fibreId": "organic-cotton",
+        "percentage": 45,
+        "origin": "India"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C. Line dry. Softens with every wash.",
+      "nl": "Machinewas op 30 °C. Aan de lijn drogen. Wordt zachter bij elke wasbeurt."
+    },
+    "certifications": [
+      "gots",
+      "fair-wear"
+    ],
+    "madeIn": "Portugal",
+    "isNew": false,
+    "createdAt": "2026-10-27T00:00:00.000Z",
+    "popularity": 492,
+    "sizeChart": "women"
+  },
+  {
+    "id": "p-011",
+    "slug": "hemp-chore-jacket-forest",
+    "brandId": "b-hennep-co",
+    "gender": "women",
+    "categoryId": "outerwear",
+    "name": {
+      "en": "Hemp chore jacket",
+      "nl": "Hennep workerjack"
+    },
+    "description": {
+      "en": "Made by Hennep & Co from 100% hemp. Robust, fast-growing and naturally UV-resistant. Boxy fit designed for layering, with patch pockets.",
+      "nl": "Gemaakt door Hennep & Co van 100% hennep. Robuust, snelgroeiend en van nature UV-bestendig. Rechte pasvorm om over andere lagen te dragen, met opgestikte zakken."
+    },
+    "price": 15900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-011-1.jpg",
+      "/assets/products/p-011-2.jpg"
+    ],
+    "colours": [
+      "forest",
+      "ecru"
+    ],
+    "variants": [
+      {
+        "sku": "p-011-forest-xs",
+        "colour": "forest",
+        "size": "XS",
+        "stock": 4
+      },
+      {
+        "sku": "p-011-forest-s",
+        "colour": "forest",
+        "size": "S",
+        "stock": 1
+      },
+      {
+        "sku": "p-011-forest-m",
+        "colour": "forest",
+        "size": "M",
+        "stock": 3
+      },
+      {
+        "sku": "p-011-forest-l",
+        "colour": "forest",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "sku": "p-011-forest-xl",
+        "colour": "forest",
+        "size": "XL",
+        "stock": 11
+      },
+      {
+        "sku": "p-011-ecru-xs",
+        "colour": "ecru",
+        "size": "XS",
+        "stock": 7
+      },
+      {
+        "sku": "p-011-ecru-s",
+        "colour": "ecru",
+        "size": "S",
+        "stock": 3
+      },
+      {
+        "sku": "p-011-ecru-m",
+        "colour": "ecru",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "sku": "p-011-ecru-l",
+        "colour": "ecru",
+        "size": "L",
+        "stock": 4
+      },
+      {
+        "sku": "p-011-ecru-xl",
+        "colour": "ecru",
+        "size": "XL",
+        "stock": 2
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "hemp",
+        "percentage": 100,
+        "origin": "France"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C. Line dry. Softens with every wash.",
+      "nl": "Machinewas op 30 °C. Aan de lijn drogen. Wordt zachter bij elke wasbeurt."
+    },
+    "certifications": [
+      "gots",
+      "fair-wear"
+    ],
+    "madeIn": "Portugal",
+    "isNew": true,
+    "createdAt": "2026-11-17T00:00:00.000Z",
+    "popularity": 986,
+    "sizeChart": "women"
+  },
+  {
+    "id": "p-012",
+    "slug": "hemp-drawstring-shorts-sand",
+    "brandId": "b-hennep-co",
+    "gender": "women",
+    "categoryId": "shorts",
+    "name": {
+      "en": "Hemp drawstring shorts",
+      "nl": "Hennep short met trekkoord"
+    },
+    "description": {
+      "en": "Made by Hennep & Co from 55% hemp and 45% organic cotton. Robust, fast-growing and naturally UV-resistant. Mid-thigh length with an elasticated drawstring waist.",
+      "nl": "Gemaakt door Hennep & Co van 55% hennep en 45% biologisch katoen. Robuust, snelgroeiend en van nature UV-bestendig. Halverwege de dij, met een elastische tailleband en trekkoord."
+    },
+    "price": 6500,
+    "compareAtPrice": 7900,
+    "images": [
+      "/assets/products/p-012-1.jpg",
+      "/assets/products/p-012-2.jpg"
+    ],
+    "colours": [
+      "sand",
+      "terracotta"
+    ],
+    "variants": [
+      {
+        "sku": "p-012-sand-xs",
+        "colour": "sand",
+        "size": "XS",
+        "stock": 1
+      },
+      {
+        "sku": "p-012-sand-s",
+        "colour": "sand",
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "sku": "p-012-sand-m",
+        "colour": "sand",
+        "size": "M",
+        "stock": 2
+      },
+      {
+        "sku": "p-012-sand-l",
+        "colour": "sand",
+        "size": "L",
+        "stock": 10
+      },
+      {
+        "sku": "p-012-sand-xl",
+        "colour": "sand",
+        "size": "XL",
+        "stock": 5
+      },
+      {
+        "sku": "p-012-terracotta-xs",
+        "colour": "terracotta",
+        "size": "XS",
+        "stock": 0
+      },
+      {
+        "sku": "p-012-terracotta-s",
+        "colour": "terracotta",
+        "size": "S",
+        "stock": 7
+      },
+      {
+        "sku": "p-012-terracotta-m",
+        "colour": "terracotta",
+        "size": "M",
+        "stock": 11
+      },
+      {
+        "sku": "p-012-terracotta-l",
+        "colour": "terracotta",
+        "size": "L",
+        "stock": 2
+      },
+      {
+        "sku": "p-012-terracotta-xl",
+        "colour": "terracotta",
+        "size": "XL",
+        "stock": 0
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "hemp",
+        "percentage": 55,
+        "origin": "France"
+      },
+      {
+        "fibreId": "organic-cotton",
+        "percentage": 45,
+        "origin": "India"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C. Line dry. Softens with every wash.",
+      "nl": "Machinewas op 30 °C. Aan de lijn drogen. Wordt zachter bij elke wasbeurt."
+    },
+    "certifications": [
+      "gots",
+      "fair-wear"
+    ],
+    "madeIn": "Portugal",
+    "isNew": false,
+    "createdAt": "2026-09-17T00:00:00.000Z",
+    "popularity": 157,
+    "sizeChart": "women"
+  },
+  {
+    "id": "p-013",
+    "slug": "sand-washed-silk-shirt-ecru",
+    "brandId": "b-seda-lisboa",
+    "gender": "women",
+    "categoryId": "shirts",
+    "name": {
+      "en": "Sand-washed silk shirt",
+      "nl": "Zandgewassen zijden blouse"
+    },
+    "description": {
+      "en": "Made by Seda Lisboa from 100% silk. Smooth, lustrous and gentle on the skin. Relaxed fit with a straight hem that can be worn tucked or loose.",
+      "nl": "Gemaakt door Seda Lisboa van 100% zijde. Glad, glanzend en zacht voor de huid. Ruime pasvorm met een rechte zoom, in of over de broek te dragen."
+    },
+    "price": 18900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-013-1.jpg",
+      "/assets/products/p-013-2.jpg"
+    ],
+    "colours": [
+      "ecru",
+      "sage",
+      "black"
+    ],
+    "variants": [
+      {
+        "sku": "p-013-ecru-xs",
+        "colour": "ecru",
+        "size": "XS",
+        "stock": 9
+      },
+      {
+        "sku": "p-013-ecru-s",
+        "colour": "ecru",
+        "size": "S",
+        "stock": 1
+      },
+      {
+        "sku": "p-013-ecru-m",
+        "colour": "ecru",
+        "size": "M",
+        "stock": 10
+      },
+      {
+        "sku": "p-013-ecru-l",
+        "colour": "ecru",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "sku": "p-013-ecru-xl",
+        "colour": "ecru",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "sku": "p-013-sage-xs",
+        "colour": "sage",
+        "size": "XS",
+        "stock": 7
+      },
+      {
+        "sku": "p-013-sage-s",
+        "colour": "sage",
+        "size": "S",
+        "stock": 11
+      },
+      {
+        "sku": "p-013-sage-m",
+        "colour": "sage",
+        "size": "M",
+        "stock": 1
+      },
+      {
+        "sku": "p-013-sage-l",
+        "colour": "sage",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "p-013-sage-xl",
+        "colour": "sage",
+        "size": "XL",
+        "stock": 1
+      },
+      {
+        "sku": "p-013-black-xs",
+        "colour": "black",
+        "size": "XS",
+        "stock": 4
+      },
+      {
+        "sku": "p-013-black-s",
+        "colour": "black",
+        "size": "S",
+        "stock": 2
+      },
+      {
+        "sku": "p-013-black-m",
+        "colour": "black",
+        "size": "M",
+        "stock": 11
+      },
+      {
+        "sku": "p-013-black-l",
+        "colour": "black",
+        "size": "L",
+        "stock": 10
+      },
+      {
+        "sku": "p-013-black-xl",
+        "colour": "black",
+        "size": "XL",
+        "stock": 5
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "silk",
+        "percentage": 100,
+        "origin": "China"
+      }
+    ],
+    "care": {
+      "en": "Hand wash cold or machine wash on the silk cycle in a laundry bag. Dry in the shade. Iron on low heat, inside out.",
+      "nl": "Koud met de hand wassen of in een waszak op het zijdeprogramma. In de schaduw drogen. Binnenstebuiten strijken op lage temperatuur."
+    },
+    "certifications": [
+      "oeko-tex-100"
+    ],
+    "madeIn": "Portugal",
+    "isNew": false,
+    "createdAt": "2026-10-30T00:00:00.000Z",
+    "popularity": 906,
+    "sizeChart": "women"
+  },
+  {
+    "id": "p-014",
+    "slug": "silk-slip-dress-rose",
+    "brandId": "b-seda-lisboa",
+    "gender": "women",
+    "categoryId": "dresses",
+    "name": {
+      "en": "Silk slip dress",
+      "nl": "Zijden slipdress"
+    },
+    "description": {
+      "en": "Made by Seda Lisboa from 100% silk. Smooth, lustrous and gentle on the skin. Midi length with a defined waist and side pockets.",
+      "nl": "Gemaakt door Seda Lisboa van 100% zijde. Glad, glanzend en zacht voor de huid. Midilengte met een getailleerde taille en steekzakken."
+    },
+    "price": 21900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-014-1.jpg",
+      "/assets/products/p-014-2.jpg"
+    ],
+    "colours": [
+      "rose",
+      "black"
+    ],
+    "variants": [
+      {
+        "sku": "p-014-rose-xs",
+        "colour": "rose",
+        "size": "XS",
+        "stock": 8
+      },
+      {
+        "sku": "p-014-rose-s",
+        "colour": "rose",
+        "size": "S",
+        "stock": 2
+      },
+      {
+        "sku": "p-014-rose-m",
+        "colour": "rose",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "sku": "p-014-rose-l",
+        "colour": "rose",
+        "size": "L",
+        "stock": 9
+      },
+      {
+        "sku": "p-014-rose-xl",
+        "colour": "rose",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "sku": "p-014-black-xs",
+        "colour": "black",
+        "size": "XS",
+        "stock": 0
+      },
+      {
+        "sku": "p-014-black-s",
+        "colour": "black",
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "sku": "p-014-black-m",
+        "colour": "black",
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "sku": "p-014-black-l",
+        "colour": "black",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "p-014-black-xl",
+        "colour": "black",
+        "size": "XL",
+        "stock": 7
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "silk",
+        "percentage": 100,
+        "origin": "China"
+      }
+    ],
+    "care": {
+      "en": "Hand wash cold or machine wash on the silk cycle in a laundry bag. Dry in the shade. Iron on low heat, inside out.",
+      "nl": "Koud met de hand wassen of in een waszak op het zijdeprogramma. In de schaduw drogen. Binnenstebuiten strijken op lage temperatuur."
+    },
+    "certifications": [
+      "oeko-tex-100"
+    ],
+    "madeIn": "Portugal",
+    "isNew": true,
+    "createdAt": "2026-11-15T00:00:00.000Z",
+    "popularity": 984,
+    "sizeChart": "women"
+  },
+  {
+    "id": "p-015",
+    "slug": "silk-linen-bias-skirt-sand",
+    "brandId": "b-seda-lisboa",
+    "gender": "women",
+    "categoryId": "skirts",
+    "name": {
+      "en": "Silk-linen bias skirt",
+      "nl": "Schuin geknipte rok van zijde en linnen"
+    },
+    "description": {
+      "en": "Made by Seda Lisboa from 55% silk and 45% linen. Smooth, lustrous and gentle on the skin. Midi length with a flat front waistband and a concealed side zip.",
+      "nl": "Gemaakt door Seda Lisboa van 55% zijde en 45% linnen. Glad, glanzend en zacht voor de huid. Midilengte met een vlakke tailleband en een verborgen rits opzij."
+    },
+    "price": 14900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-015-1.jpg",
+      "/assets/products/p-015-2.jpg"
+    ],
+    "colours": [
+      "sand",
+      "olive"
+    ],
+    "variants": [
+      {
+        "sku": "p-015-sand-xs",
+        "colour": "sand",
+        "size": "XS",
+        "stock": 8
+      },
+      {
+        "sku": "p-015-sand-s",
+        "colour": "sand",
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "sku": "p-015-sand-m",
+        "colour": "sand",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "sku": "p-015-sand-l",
+        "colour": "sand",
+        "size": "L",
+        "stock": 9
+      },
+      {
+        "sku": "p-015-sand-xl",
+        "colour": "sand",
+        "size": "XL",
+        "stock": 8
+      },
+      {
+        "sku": "p-015-olive-xs",
+        "colour": "olive",
+        "size": "XS",
+        "stock": 5
+      },
+      {
+        "sku": "p-015-olive-s",
+        "colour": "olive",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "sku": "p-015-olive-m",
+        "colour": "olive",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "sku": "p-015-olive-l",
+        "colour": "olive",
+        "size": "L",
+        "stock": 10
+      },
+      {
+        "sku": "p-015-olive-xl",
+        "colour": "olive",
+        "size": "XL",
+        "stock": 10
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "silk",
+        "percentage": 55,
+        "origin": "China"
+      },
+      {
+        "fibreId": "linen",
+        "percentage": 45,
+        "origin": "France"
+      }
+    ],
+    "care": {
+      "en": "Hand wash cold or machine wash on the silk cycle in a laundry bag. Dry in the shade. Iron on low heat, inside out.",
+      "nl": "Koud met de hand wassen of in een waszak op het zijdeprogramma. In de schaduw drogen. Binnenstebuiten strijken op lage temperatuur."
+    },
+    "certifications": [
+      "oeko-tex-100"
+    ],
+    "madeIn": "Portugal",
+    "isNew": false,
+    "createdAt": "2026-07-03T00:00:00.000Z",
+    "popularity": 882,
+    "sizeChart": "women"
+  },
+  {
+    "id": "p-016",
+    "slug": "silk-pyjama-set-ecru",
+    "brandId": "b-seda-lisboa",
+    "gender": "women",
+    "categoryId": "sleepwear",
+    "name": {
+      "en": "Silk pyjama set",
+      "nl": "Zijden pyjamaset"
+    },
+    "description": {
+      "en": "Made by Seda Lisboa from 100% silk. Smooth, lustrous and gentle on the skin. Loose fit with piped edges and mother-of-pearl buttons.",
+      "nl": "Gemaakt door Seda Lisboa van 100% zijde. Glad, glanzend en zacht voor de huid. Ruime pasvorm met biesjes en parelmoeren knopen."
+    },
+    "price": 24900,
+    "compareAtPrice": 28900,
+    "images": [
+      "/assets/products/p-016-1.jpg",
+      "/assets/products/p-016-2.jpg"
+    ],
+    "colours": [
+      "ecru",
+      "navy"
+    ],
+    "variants": [
+      {
+        "sku": "p-016-ecru-xs",
+        "colour": "ecru",
+        "size": "XS",
+        "stock": 0
+      },
+      {
+        "sku": "p-016-ecru-s",
+        "colour": "ecru",
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "sku": "p-016-ecru-m",
+        "colour": "ecru",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "sku": "p-016-ecru-l",
+        "colour": "ecru",
+        "size": "L",
+        "stock": 1
+      },
+      {
+        "sku": "p-016-ecru-xl",
+        "colour": "ecru",
+        "size": "XL",
+        "stock": 5
+      },
+      {
+        "sku": "p-016-navy-xs",
+        "colour": "navy",
+        "size": "XS",
+        "stock": 8
+      },
+      {
+        "sku": "p-016-navy-s",
+        "colour": "navy",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "sku": "p-016-navy-m",
+        "colour": "navy",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "sku": "p-016-navy-l",
+        "colour": "navy",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "p-016-navy-xl",
+        "colour": "navy",
+        "size": "XL",
+        "stock": 10
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "silk",
+        "percentage": 100,
+        "origin": "China"
+      }
+    ],
+    "care": {
+      "en": "Hand wash cold or machine wash on the silk cycle in a laundry bag. Dry in the shade. Iron on low heat, inside out.",
+      "nl": "Koud met de hand wassen of in een waszak op het zijdeprogramma. In de schaduw drogen. Binnenstebuiten strijken op lage temperatuur."
+    },
+    "certifications": [
+      "oeko-tex-100"
+    ],
+    "madeIn": "Portugal",
+    "isNew": false,
+    "createdAt": "2026-08-27T00:00:00.000Z",
+    "popularity": 385,
+    "sizeChart": "women"
+  },
+  {
+    "id": "p-017",
+    "slug": "cashmere-v-neck-sweater-camel",
+    "brandId": "b-kasjmier-noord",
+    "gender": "women",
+    "categoryId": "knitwear",
+    "name": {
+      "en": "Cashmere V-neck sweater",
+      "nl": "Kasjmier trui met V-hals"
+    },
+    "description": {
+      "en": "Made by Kasjmier Noord from 100% cashmere. Exceptionally soft and warm for its weight. Regular fit with ribbed cuffs and hem. Falls just below the hip.",
+      "nl": "Gemaakt door Kasjmier Noord van 100% kasjmier. Uitzonderlijk zacht en warm voor zijn gewicht. Normale pasvorm met geribde boorden. Valt net onder de heup."
+    },
+    "price": 22900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-017-1.jpg",
+      "/assets/products/p-017-2.jpg"
+    ],
+    "colours": [
+      "camel",
+      "grey",
+      "rose"
+    ],
+    "variants": [
+      {
+        "sku": "p-017-camel-xs",
+        "colour": "camel",
+        "size": "XS",
+        "stock": 4
+      },
+      {
+        "sku": "p-017-camel-s",
+        "colour": "camel",
+        "size": "S",
+        "stock": 12
+      },
+      {
+        "sku": "p-017-camel-m",
+        "colour": "camel",
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "sku": "p-017-camel-l",
+        "colour": "camel",
+        "size": "L",
+        "stock": 11
+      },
+      {
+        "sku": "p-017-camel-xl",
+        "colour": "camel",
+        "size": "XL",
+        "stock": 3
+      },
+      {
+        "sku": "p-017-grey-xs",
+        "colour": "grey",
+        "size": "XS",
+        "stock": 1
+      },
+      {
+        "sku": "p-017-grey-s",
+        "colour": "grey",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "sku": "p-017-grey-m",
+        "colour": "grey",
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "sku": "p-017-grey-l",
+        "colour": "grey",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "sku": "p-017-grey-xl",
+        "colour": "grey",
+        "size": "XL",
+        "stock": 7
+      },
+      {
+        "sku": "p-017-rose-xs",
+        "colour": "rose",
+        "size": "XS",
+        "stock": 5
+      },
+      {
+        "sku": "p-017-rose-s",
+        "colour": "rose",
+        "size": "S",
+        "stock": 11
+      },
+      {
+        "sku": "p-017-rose-m",
+        "colour": "rose",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "sku": "p-017-rose-l",
+        "colour": "rose",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "p-017-rose-xl",
+        "colour": "rose",
+        "size": "XL",
+        "stock": 8
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "cashmere",
+        "percentage": 100,
+        "origin": "Mongolia"
+      }
+    ],
+    "care": {
+      "en": "Hand wash cold with a mild wool detergent. Do not wring. Dry flat. Store folded.",
+      "nl": "Koud met de hand wassen met mild wolwasmiddel. Niet uitwringen. Liggend drogen. Opgevouwen bewaren."
+    },
+    "certifications": [
+      "oeko-tex-100",
+      "fair-wear"
+    ],
+    "madeIn": "United Kingdom",
+    "isNew": false,
+    "createdAt": "2026-07-05T00:00:00.000Z",
+    "popularity": 45,
+    "sizeChart": "women"
+  },
+  {
+    "id": "p-018",
+    "slug": "cashmere-scarf-oat",
+    "brandId": "b-kasjmier-noord",
+    "gender": "women",
+    "categoryId": "accessories",
+    "name": {
+      "en": "Cashmere scarf",
+      "nl": "Kasjmier sjaal"
+    },
+    "description": {
+      "en": "Made by Kasjmier Noord from 100% cashmere. Exceptionally soft and warm for its weight. One size. Generous dimensions for wrapping or folding.",
+      "nl": "Gemaakt door Kasjmier Noord van 100% kasjmier. Uitzonderlijk zacht en warm voor zijn gewicht. One size. Ruim bemeten om om te slaan of te vouwen."
+    },
+    "price": 11900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-018-1.jpg",
+      "/assets/products/p-018-2.jpg"
+    ],
+    "colours": [
+      "oat",
+      "charcoal",
+      "rust"
+    ],
+    "variants": [
+      {
+        "sku": "p-018-oat-one-size",
+        "colour": "oat",
+        "size": "One size",
+        "stock": 4
+      },
+      {
+        "sku": "p-018-charcoal-one-size",
+        "colour": "charcoal",
+        "size": "One size",
+        "stock": 1
+      },
+      {
+        "sku": "p-018-rust-one-size",
+        "colour": "rust",
+        "size": "One size",
+        "stock": 0
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "cashmere",
+        "percentage": 100,
+        "origin": "Mongolia"
+      }
+    ],
+    "care": {
+      "en": "Hand wash cold with a mild wool detergent. Do not wring. Dry flat. Store folded.",
+      "nl": "Koud met de hand wassen met mild wolwasmiddel. Niet uitwringen. Liggend drogen. Opgevouwen bewaren."
+    },
+    "certifications": [
+      "oeko-tex-100",
+      "fair-wear"
+    ],
+    "madeIn": "United Kingdom",
+    "isNew": false,
+    "createdAt": "2026-10-02T00:00:00.000Z",
+    "popularity": 911,
+    "sizeChart": "one-size"
+  },
+  {
+    "id": "p-019",
+    "slug": "cashmere-wool-cardigan-navy",
+    "brandId": "b-kasjmier-noord",
+    "gender": "women",
+    "categoryId": "cardigans",
+    "name": {
+      "en": "Cashmere-wool cardigan",
+      "nl": "Vest van kasjmier en wol"
+    },
+    "description": {
+      "en": "Made by Kasjmier Noord from 70% wool and 30% cashmere. Warm, breathable and naturally odour-resistant. Easy fit, long enough to layer over shirts and dresses.",
+      "nl": "Gemaakt door Kasjmier Noord van 70% wol en 30% kasjmier. Warm, ademend en van nature geurwerend. Losse pasvorm, lang genoeg om over blouses en jurken te dragen."
+    },
+    "price": 19900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-019-1.jpg",
+      "/assets/products/p-019-2.jpg"
+    ],
+    "colours": [
+      "navy",
+      "oat"
+    ],
+    "variants": [
+      {
+        "sku": "p-019-navy-xs",
+        "colour": "navy",
+        "size": "XS",
+        "stock": 8
+      },
+      {
+        "sku": "p-019-navy-s",
+        "colour": "navy",
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "sku": "p-019-navy-m",
+        "colour": "navy",
+        "size": "M",
+        "stock": 1
+      },
+      {
+        "sku": "p-019-navy-l",
+        "colour": "navy",
+        "size": "L",
+        "stock": 9
+      },
+      {
+        "sku": "p-019-navy-xl",
+        "colour": "navy",
+        "size": "XL",
+        "stock": 12
+      },
+      {
+        "sku": "p-019-oat-xs",
+        "colour": "oat",
+        "size": "XS",
+        "stock": 0
+      },
+      {
+        "sku": "p-019-oat-s",
+        "colour": "oat",
+        "size": "S",
+        "stock": 7
+      },
+      {
+        "sku": "p-019-oat-m",
+        "colour": "oat",
+        "size": "M",
+        "stock": 7
+      },
+      {
+        "sku": "p-019-oat-l",
+        "colour": "oat",
+        "size": "L",
+        "stock": 7
+      },
+      {
+        "sku": "p-019-oat-xl",
+        "colour": "oat",
+        "size": "XL",
+        "stock": 3
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "wool",
+        "percentage": 70,
+        "origin": "Uruguay"
+      },
+      {
+        "fibreId": "cashmere",
+        "percentage": 30,
+        "origin": "Mongolia"
+      }
+    ],
+    "care": {
+      "en": "Air between wears. Hand wash cold with wool detergent and dry flat.",
+      "nl": "Lucht tussen het dragen door. Koud met de hand wassen met wolwasmiddel en liggend drogen."
+    },
+    "certifications": [
+      "oeko-tex-100",
+      "fair-wear"
+    ],
+    "madeIn": "United Kingdom",
+    "isNew": true,
+    "createdAt": "2026-11-23T00:00:00.000Z",
+    "popularity": 215,
+    "sizeChart": "women"
+  },
+  {
+    "id": "p-020",
+    "slug": "organic-cotton-boxy-t-shirt-white",
+    "brandId": "b-boomwol-studio",
+    "gender": "women",
+    "categoryId": "t-shirts",
+    "name": {
+      "en": "Organic cotton boxy T-shirt",
+      "nl": "Boxy T-shirt van biologisch katoen"
+    },
+    "description": {
+      "en": "Made by Boomwol Studio from 100% organic cotton. Soft and familiar, grown without synthetic pesticides. Regular fit, medium weight, with a ribbed neckline that keeps its shape.",
+      "nl": "Gemaakt door Boomwol Studio van 100% biologisch katoen. Zacht en vertrouwd, geteeld zonder synthetische bestrijdingsmiddelen. Normale pasvorm, middelzwaar, met een geribde hals die in vorm blijft."
+    },
+    "price": 3900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-020-1.jpg",
+      "/assets/products/p-020-2.jpg"
+    ],
+    "colours": [
+      "white",
+      "black",
+      "sage"
+    ],
+    "variants": [
+      {
+        "sku": "p-020-white-xs",
+        "colour": "white",
+        "size": "XS",
+        "stock": 3
+      },
+      {
+        "sku": "p-020-white-s",
+        "colour": "white",
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "sku": "p-020-white-m",
+        "colour": "white",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "sku": "p-020-white-l",
+        "colour": "white",
+        "size": "L",
+        "stock": 9
+      },
+      {
+        "sku": "p-020-white-xl",
+        "colour": "white",
+        "size": "XL",
+        "stock": 8
+      },
+      {
+        "sku": "p-020-black-xs",
+        "colour": "black",
+        "size": "XS",
+        "stock": 2
+      },
+      {
+        "sku": "p-020-black-s",
+        "colour": "black",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "sku": "p-020-black-m",
+        "colour": "black",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "sku": "p-020-black-l",
+        "colour": "black",
+        "size": "L",
+        "stock": 1
+      },
+      {
+        "sku": "p-020-black-xl",
+        "colour": "black",
+        "size": "XL",
+        "stock": 1
+      },
+      {
+        "sku": "p-020-sage-xs",
+        "colour": "sage",
+        "size": "XS",
+        "stock": 1
+      },
+      {
+        "sku": "p-020-sage-s",
+        "colour": "sage",
+        "size": "S",
+        "stock": 9
+      },
+      {
+        "sku": "p-020-sage-m",
+        "colour": "sage",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "sku": "p-020-sage-l",
+        "colour": "sage",
+        "size": "L",
+        "stock": 4
+      },
+      {
+        "sku": "p-020-sage-xl",
+        "colour": "sage",
+        "size": "XL",
+        "stock": 6
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "organic-cotton",
+        "percentage": 100,
+        "origin": "Turkey"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C with similar colours. Do not tumble dry. Iron on medium heat.",
+      "nl": "Machinewas op 30 °C met gelijke kleuren. Niet in de droger. Strijken op middelhoge temperatuur."
+    },
+    "certifications": [
+      "gots",
+      "oeko-tex-100",
+      "fair-wear"
+    ],
+    "madeIn": "Portugal",
+    "isNew": false,
+    "createdAt": "2026-10-23T00:00:00.000Z",
+    "popularity": 55,
+    "sizeChart": "women"
+  },
+  {
+    "id": "p-021",
+    "slug": "organic-cotton-lounge-trousers-oat",
+    "brandId": "b-boomwol-studio",
+    "gender": "women",
+    "categoryId": "loungewear",
+    "name": {
+      "en": "Organic cotton lounge trousers",
+      "nl": "Loungebroek van biologisch katoen"
+    },
+    "description": {
+      "en": "Made by Boomwol Studio from 100% organic cotton. Soft and familiar, grown without synthetic pesticides. Relaxed fit for home and weekend, with soft ribbed details.",
+      "nl": "Gemaakt door Boomwol Studio van 100% biologisch katoen. Zacht en vertrouwd, geteeld zonder synthetische bestrijdingsmiddelen. Ruime pasvorm voor thuis en het weekend, met zachte geribde details."
+    },
+    "price": 6900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-021-1.jpg",
+      "/assets/products/p-021-2.jpg"
+    ],
+    "colours": [
+      "oat",
+      "charcoal"
+    ],
+    "variants": [
+      {
+        "sku": "p-021-oat-xs",
+        "colour": "oat",
+        "size": "XS",
+        "stock": 9
+      },
+      {
+        "sku": "p-021-oat-s",
+        "colour": "oat",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "sku": "p-021-oat-m",
+        "colour": "oat",
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "sku": "p-021-oat-l",
+        "colour": "oat",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "p-021-oat-xl",
+        "colour": "oat",
+        "size": "XL",
+        "stock": 10
+      },
+      {
+        "sku": "p-021-charcoal-xs",
+        "colour": "charcoal",
+        "size": "XS",
+        "stock": 7
+      },
+      {
+        "sku": "p-021-charcoal-s",
+        "colour": "charcoal",
+        "size": "S",
+        "stock": 2
+      },
+      {
+        "sku": "p-021-charcoal-m",
+        "colour": "charcoal",
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "sku": "p-021-charcoal-l",
+        "colour": "charcoal",
+        "size": "L",
+        "stock": 7
+      },
+      {
+        "sku": "p-021-charcoal-xl",
+        "colour": "charcoal",
+        "size": "XL",
+        "stock": 10
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "organic-cotton",
+        "percentage": 100,
+        "origin": "India"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C with similar colours. Do not tumble dry. Iron on medium heat.",
+      "nl": "Machinewas op 30 °C met gelijke kleuren. Niet in de droger. Strijken op middelhoge temperatuur."
+    },
+    "certifications": [
+      "gots",
+      "oeko-tex-100",
+      "fair-wear"
+    ],
+    "madeIn": "Portugal",
+    "isNew": false,
+    "createdAt": "2026-07-10T00:00:00.000Z",
+    "popularity": 918,
+    "sizeChart": "women"
+  },
+  {
+    "id": "p-022",
+    "slug": "organic-cotton-pyjama-set-white",
+    "brandId": "b-boomwol-studio",
+    "gender": "women",
+    "categoryId": "sleepwear",
+    "name": {
+      "en": "Organic cotton pyjama set",
+      "nl": "Pyjamaset van biologisch katoen"
+    },
+    "description": {
+      "en": "Made by Boomwol Studio from 100% organic cotton. Soft and familiar, grown without synthetic pesticides. Loose fit with piped edges and mother-of-pearl buttons.",
+      "nl": "Gemaakt door Boomwol Studio van 100% biologisch katoen. Zacht en vertrouwd, geteeld zonder synthetische bestrijdingsmiddelen. Ruime pasvorm met biesjes en parelmoeren knopen."
+    },
+    "price": 8900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-022-1.jpg",
+      "/assets/products/p-022-2.jpg"
+    ],
+    "colours": [
+      "white",
+      "blue"
+    ],
+    "variants": [
+      {
+        "sku": "p-022-white-xs",
+        "colour": "white",
+        "size": "XS",
+        "stock": 1
+      },
+      {
+        "sku": "p-022-white-s",
+        "colour": "white",
+        "size": "S",
+        "stock": 12
+      },
+      {
+        "sku": "p-022-white-m",
+        "colour": "white",
+        "size": "M",
+        "stock": 1
+      },
+      {
+        "sku": "p-022-white-l",
+        "colour": "white",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "p-022-white-xl",
+        "colour": "white",
+        "size": "XL",
+        "stock": 2
+      },
+      {
+        "sku": "p-022-blue-xs",
+        "colour": "blue",
+        "size": "XS",
+        "stock": 2
+      },
+      {
+        "sku": "p-022-blue-s",
+        "colour": "blue",
+        "size": "S",
+        "stock": 2
+      },
+      {
+        "sku": "p-022-blue-m",
+        "colour": "blue",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "sku": "p-022-blue-l",
+        "colour": "blue",
+        "size": "L",
+        "stock": 1
+      },
+      {
+        "sku": "p-022-blue-xl",
+        "colour": "blue",
+        "size": "XL",
+        "stock": 2
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "organic-cotton",
+        "percentage": 100,
+        "origin": "Turkey"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C with similar colours. Do not tumble dry. Iron on medium heat.",
+      "nl": "Machinewas op 30 °C met gelijke kleuren. Niet in de droger. Strijken op middelhoge temperatuur."
+    },
+    "certifications": [
+      "gots",
+      "oeko-tex-100",
+      "fair-wear"
+    ],
+    "madeIn": "Portugal",
+    "isNew": false,
+    "createdAt": "2026-05-05T00:00:00.000Z",
+    "popularity": 951,
+    "sizeChart": "women"
+  },
+  {
+    "id": "p-023",
+    "slug": "modal-cotton-long-sleeve-top-black",
+    "brandId": "b-boomwol-studio",
+    "gender": "women",
+    "categoryId": "t-shirts",
+    "name": {
+      "en": "Modal-cotton long-sleeve top",
+      "nl": "Longsleeve van modal en katoen"
+    },
+    "description": {
+      "en": "Made by Boomwol Studio from 60% organic cotton and 40% modal. Soft and familiar, grown without synthetic pesticides. Regular fit, medium weight, with a ribbed neckline that keeps its shape.",
+      "nl": "Gemaakt door Boomwol Studio van 60% biologisch katoen en 40% modal. Zacht en vertrouwd, geteeld zonder synthetische bestrijdingsmiddelen. Normale pasvorm, middelzwaar, met een geribde hals die in vorm blijft."
+    },
+    "price": 4900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-023-1.jpg",
+      "/assets/products/p-023-2.jpg"
+    ],
+    "colours": [
+      "black",
+      "rose"
+    ],
+    "variants": [
+      {
+        "sku": "p-023-black-xs",
+        "colour": "black",
+        "size": "XS",
+        "stock": 10
+      },
+      {
+        "sku": "p-023-black-s",
+        "colour": "black",
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "sku": "p-023-black-m",
+        "colour": "black",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "sku": "p-023-black-l",
+        "colour": "black",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "sku": "p-023-black-xl",
+        "colour": "black",
+        "size": "XL",
+        "stock": 11
+      },
+      {
+        "sku": "p-023-rose-xs",
+        "colour": "rose",
+        "size": "XS",
+        "stock": 7
+      },
+      {
+        "sku": "p-023-rose-s",
+        "colour": "rose",
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "sku": "p-023-rose-m",
+        "colour": "rose",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "sku": "p-023-rose-l",
+        "colour": "rose",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "sku": "p-023-rose-xl",
+        "colour": "rose",
+        "size": "XL",
+        "stock": 5
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "organic-cotton",
+        "percentage": 60,
+        "origin": "India"
+      },
+      {
+        "fibreId": "modal",
+        "percentage": 40,
+        "origin": "Austria"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C with similar colours. Do not tumble dry. Iron on medium heat.",
+      "nl": "Machinewas op 30 °C met gelijke kleuren. Niet in de droger. Strijken op middelhoge temperatuur."
+    },
+    "certifications": [
+      "oeko-tex-100",
+      "fair-wear"
+    ],
+    "madeIn": "Portugal",
+    "isNew": false,
+    "createdAt": "2026-08-02T00:00:00.000Z",
+    "popularity": 843,
+    "sizeChart": "women"
+  },
+  {
+    "id": "p-024",
+    "slug": "unlined-ramie-blazer-sand",
+    "brandId": "b-ramie-atelier",
+    "gender": "women",
+    "categoryId": "blazers",
+    "name": {
+      "en": "Unlined ramie blazer",
+      "nl": "Ongevoerde blazer van ramee"
+    },
+    "description": {
+      "en": "Made by Ramie Atelier from 100% ramie. A lustrous nettle fibre, crisp like linen. Unlined and unstructured, with soft shoulders and patch pockets.",
+      "nl": "Gemaakt door Ramie Atelier van 100% ramee. Een glanzende brandnetelvezel, fris als linnen. Ongevoerd en ongestructureerd, met zachte schouders en opgestikte zakken."
+    },
+    "price": 23900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-024-1.jpg",
+      "/assets/products/p-024-2.jpg"
+    ],
+    "colours": [
+      "sand",
+      "black"
+    ],
+    "variants": [
+      {
+        "sku": "p-024-sand-xs",
+        "colour": "sand",
+        "size": "XS",
+        "stock": 1
+      },
+      {
+        "sku": "p-024-sand-s",
+        "colour": "sand",
+        "size": "S",
+        "stock": 2
+      },
+      {
+        "sku": "p-024-sand-m",
+        "colour": "sand",
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "sku": "p-024-sand-l",
+        "colour": "sand",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "sku": "p-024-sand-xl",
+        "colour": "sand",
+        "size": "XL",
+        "stock": 3
+      },
+      {
+        "sku": "p-024-black-xs",
+        "colour": "black",
+        "size": "XS",
+        "stock": 0
+      },
+      {
+        "sku": "p-024-black-s",
+        "colour": "black",
+        "size": "S",
+        "stock": 12
+      },
+      {
+        "sku": "p-024-black-m",
+        "colour": "black",
+        "size": "M",
+        "stock": 2
+      },
+      {
+        "sku": "p-024-black-l",
+        "colour": "black",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "sku": "p-024-black-xl",
+        "colour": "black",
+        "size": "XL",
+        "stock": 3
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "ramie",
+        "percentage": 100,
+        "origin": "China"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C on a gentle cycle or dry clean. Iron while damp.",
+      "nl": "Machinewas op 30 °C, fijnwasprogramma, of stomen. Vochtig strijken."
+    },
+    "certifications": [
+      "oeko-tex-100"
+    ],
+    "madeIn": "France",
+    "isNew": true,
+    "createdAt": "2026-11-28T00:00:00.000Z",
+    "popularity": 69,
+    "sizeChart": "women"
+  },
+  {
+    "id": "p-025",
+    "slug": "ramie-linen-pleated-trousers-ecru",
+    "brandId": "b-ramie-atelier",
+    "gender": "women",
+    "categoryId": "trousers",
+    "name": {
+      "en": "Ramie-linen pleated trousers",
+      "nl": "Bandplooibroek van ramee en linnen"
+    },
+    "description": {
+      "en": "Made by Ramie Atelier from 60% ramie and 40% linen. A lustrous nettle fibre, crisp like linen. High-rise waist, straight leg, with side and back pockets.",
+      "nl": "Gemaakt door Ramie Atelier van 60% ramee en 40% linnen. Een glanzende brandnetelvezel, fris als linnen. Hoge taille, rechte pijp, met steekzakken en achterzakken."
+    },
+    "price": 15900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-025-1.jpg",
+      "/assets/products/p-025-2.jpg"
+    ],
+    "colours": [
+      "ecru",
+      "navy"
+    ],
+    "variants": [
+      {
+        "sku": "p-025-ecru-xs",
+        "colour": "ecru",
+        "size": "XS",
+        "stock": 11
+      },
+      {
+        "sku": "p-025-ecru-s",
+        "colour": "ecru",
+        "size": "S",
+        "stock": 5
+      },
+      {
+        "sku": "p-025-ecru-m",
+        "colour": "ecru",
+        "size": "M",
+        "stock": 11
+      },
+      {
+        "sku": "p-025-ecru-l",
+        "colour": "ecru",
+        "size": "L",
+        "stock": 12
+      },
+      {
+        "sku": "p-025-ecru-xl",
+        "colour": "ecru",
+        "size": "XL",
+        "stock": 6
+      },
+      {
+        "sku": "p-025-navy-xs",
+        "colour": "navy",
+        "size": "XS",
+        "stock": 7
+      },
+      {
+        "sku": "p-025-navy-s",
+        "colour": "navy",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "sku": "p-025-navy-m",
+        "colour": "navy",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "sku": "p-025-navy-l",
+        "colour": "navy",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "sku": "p-025-navy-xl",
+        "colour": "navy",
+        "size": "XL",
+        "stock": 5
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "ramie",
+        "percentage": 60,
+        "origin": "China"
+      },
+      {
+        "fibreId": "linen",
+        "percentage": 40,
+        "origin": "France"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C on a gentle cycle or dry clean. Iron while damp.",
+      "nl": "Machinewas op 30 °C, fijnwasprogramma, of stomen. Vochtig strijken."
+    },
+    "certifications": [
+      "european-flax",
+      "oeko-tex-100"
+    ],
+    "madeIn": "France",
+    "isNew": false,
+    "createdAt": "2026-06-08T00:00:00.000Z",
+    "popularity": 346,
+    "sizeChart": "women"
+  },
+  {
+    "id": "p-026",
+    "slug": "lyocell-linen-shirt-dress-olive",
+    "brandId": "b-ramie-atelier",
+    "gender": "women",
+    "categoryId": "dresses",
+    "name": {
+      "en": "Lyocell-linen shirt dress",
+      "nl": "Hemdjurk van lyocell en linnen"
+    },
+    "description": {
+      "en": "Made by Ramie Atelier from 70% linen and 30% lyocell. Cool, strong and gets softer with every wash. Midi length with a defined waist and side pockets.",
+      "nl": "Gemaakt door Ramie Atelier van 70% linnen en 30% lyocell. Koel, sterk en wordt zachter bij elke wasbeurt. Midilengte met een getailleerde taille en steekzakken."
+    },
+    "price": 17900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-026-1.jpg",
+      "/assets/products/p-026-2.jpg"
+    ],
+    "colours": [
+      "olive",
+      "blue"
+    ],
+    "variants": [
+      {
+        "sku": "p-026-olive-xs",
+        "colour": "olive",
+        "size": "XS",
+        "stock": 8
+      },
+      {
+        "sku": "p-026-olive-s",
+        "colour": "olive",
+        "size": "S",
+        "stock": 7
+      },
+      {
+        "sku": "p-026-olive-m",
+        "colour": "olive",
+        "size": "M",
+        "stock": 2
+      },
+      {
+        "sku": "p-026-olive-l",
+        "colour": "olive",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "p-026-olive-xl",
+        "colour": "olive",
+        "size": "XL",
+        "stock": 6
+      },
+      {
+        "sku": "p-026-blue-xs",
+        "colour": "blue",
+        "size": "XS",
+        "stock": 1
+      },
+      {
+        "sku": "p-026-blue-s",
+        "colour": "blue",
+        "size": "S",
+        "stock": 1
+      },
+      {
+        "sku": "p-026-blue-m",
+        "colour": "blue",
+        "size": "M",
+        "stock": 12
+      },
+      {
+        "sku": "p-026-blue-l",
+        "colour": "blue",
+        "size": "L",
+        "stock": 10
+      },
+      {
+        "sku": "p-026-blue-xl",
+        "colour": "blue",
+        "size": "XL",
+        "stock": 0
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "linen",
+        "percentage": 70,
+        "origin": "France"
+      },
+      {
+        "fibreId": "lyocell",
+        "percentage": 30,
+        "origin": "Austria"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C on a gentle cycle. Line dry. Iron while slightly damp, or wear the creases.",
+      "nl": "Machinewas op 30 °C, fijnwasprogramma. Aan de lijn drogen. Strijken terwijl het nog licht vochtig is, of draag de kreukels."
+    },
+    "certifications": [
+      "european-flax",
+      "oeko-tex-100"
+    ],
+    "madeIn": "France",
+    "isNew": false,
+    "createdAt": "2026-05-11T00:00:00.000Z",
+    "popularity": 62,
+    "sizeChart": "women"
+  },
+  {
+    "id": "p-027",
+    "slug": "baby-alpaca-sweater-oat",
+    "brandId": "b-alpaca-andes",
+    "gender": "women",
+    "categoryId": "knitwear",
+    "name": {
+      "en": "Baby alpaca sweater",
+      "nl": "Trui van baby alpaca"
+    },
+    "description": {
+      "en": "Made by Alpaca Andes from 100% alpaca. Silky, warm and free of lanolin. Regular fit with ribbed cuffs and hem. Falls just below the hip.",
+      "nl": "Gemaakt door Alpaca Andes van 100% alpaca. Zijdeachtig, warm en vrij van lanoline. Normale pasvorm met geribde boorden. Valt net onder de heup."
+    },
+    "price": 17900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-027-1.jpg",
+      "/assets/products/p-027-2.jpg"
+    ],
+    "colours": [
+      "oat",
+      "rust",
+      "grey"
+    ],
+    "variants": [
+      {
+        "sku": "p-027-oat-xs",
+        "colour": "oat",
+        "size": "XS",
+        "stock": 5
+      },
+      {
+        "sku": "p-027-oat-s",
+        "colour": "oat",
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "sku": "p-027-oat-m",
+        "colour": "oat",
+        "size": "M",
+        "stock": 11
+      },
+      {
+        "sku": "p-027-oat-l",
+        "colour": "oat",
+        "size": "L",
+        "stock": 7
+      },
+      {
+        "sku": "p-027-oat-xl",
+        "colour": "oat",
+        "size": "XL",
+        "stock": 10
+      },
+      {
+        "sku": "p-027-rust-xs",
+        "colour": "rust",
+        "size": "XS",
+        "stock": 7
+      },
+      {
+        "sku": "p-027-rust-s",
+        "colour": "rust",
+        "size": "S",
+        "stock": 6
+      },
+      {
+        "sku": "p-027-rust-m",
+        "colour": "rust",
+        "size": "M",
+        "stock": 2
+      },
+      {
+        "sku": "p-027-rust-l",
+        "colour": "rust",
+        "size": "L",
+        "stock": 1
+      },
+      {
+        "sku": "p-027-rust-xl",
+        "colour": "rust",
+        "size": "XL",
+        "stock": 2
+      },
+      {
+        "sku": "p-027-grey-xs",
+        "colour": "grey",
+        "size": "XS",
+        "stock": 2
+      },
+      {
+        "sku": "p-027-grey-s",
+        "colour": "grey",
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "sku": "p-027-grey-m",
+        "colour": "grey",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "sku": "p-027-grey-l",
+        "colour": "grey",
+        "size": "L",
+        "stock": 9
+      },
+      {
+        "sku": "p-027-grey-xl",
+        "colour": "grey",
+        "size": "XL",
+        "stock": 12
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "alpaca",
+        "percentage": 100,
+        "origin": "Peru"
+      }
+    ],
+    "care": {
+      "en": "Air between wears. Hand wash cold and dry flat away from direct heat.",
+      "nl": "Lucht tussen het dragen door. Koud met de hand wassen en liggend drogen, uit de buurt van warmte."
+    },
+    "certifications": [
+      "fair-wear"
+    ],
+    "madeIn": "Peru",
+    "isNew": false,
+    "createdAt": "2026-09-22T00:00:00.000Z",
+    "popularity": 633,
+    "sizeChart": "women"
+  },
+  {
+    "id": "p-028",
+    "slug": "alpaca-merino-long-cardigan-camel",
+    "brandId": "b-alpaca-andes",
+    "gender": "women",
+    "categoryId": "cardigans",
+    "name": {
+      "en": "Alpaca-merino long cardigan",
+      "nl": "Lang vest van alpaca en merino"
+    },
+    "description": {
+      "en": "Made by Alpaca Andes from 70% alpaca and 30% merino wool. Silky, warm and free of lanolin. Easy fit, long enough to layer over shirts and dresses.",
+      "nl": "Gemaakt door Alpaca Andes van 70% alpaca en 30% merinowol. Zijdeachtig, warm en vrij van lanoline. Losse pasvorm, lang genoeg om over blouses en jurken te dragen."
+    },
+    "price": 20900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-028-1.jpg",
+      "/assets/products/p-028-2.jpg"
+    ],
+    "colours": [
+      "camel",
+      "charcoal"
+    ],
+    "variants": [
+      {
+        "sku": "p-028-camel-xs",
+        "colour": "camel",
+        "size": "XS",
+        "stock": 3
+      },
+      {
+        "sku": "p-028-camel-s",
+        "colour": "camel",
+        "size": "S",
+        "stock": 5
+      },
+      {
+        "sku": "p-028-camel-m",
+        "colour": "camel",
+        "size": "M",
+        "stock": 1
+      },
+      {
+        "sku": "p-028-camel-l",
+        "colour": "camel",
+        "size": "L",
+        "stock": 12
+      },
+      {
+        "sku": "p-028-camel-xl",
+        "colour": "camel",
+        "size": "XL",
+        "stock": 2
+      },
+      {
+        "sku": "p-028-charcoal-xs",
+        "colour": "charcoal",
+        "size": "XS",
+        "stock": 6
+      },
+      {
+        "sku": "p-028-charcoal-s",
+        "colour": "charcoal",
+        "size": "S",
+        "stock": 2
+      },
+      {
+        "sku": "p-028-charcoal-m",
+        "colour": "charcoal",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "sku": "p-028-charcoal-l",
+        "colour": "charcoal",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "p-028-charcoal-xl",
+        "colour": "charcoal",
+        "size": "XL",
+        "stock": 9
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "alpaca",
+        "percentage": 70,
+        "origin": "Peru"
+      },
+      {
+        "fibreId": "merino",
+        "percentage": 30,
+        "origin": "South Africa"
+      }
+    ],
+    "care": {
+      "en": "Air between wears. Hand wash cold and dry flat away from direct heat.",
+      "nl": "Lucht tussen het dragen door. Koud met de hand wassen en liggend drogen, uit de buurt van warmte."
+    },
+    "certifications": [
+      "fair-wear"
+    ],
+    "madeIn": "Peru",
+    "isNew": true,
+    "createdAt": "2026-11-15T00:00:00.000Z",
+    "popularity": 610,
+    "sizeChart": "women"
+  },
+  {
+    "id": "p-029",
+    "slug": "alpaca-rib-beanie-rust",
+    "brandId": "b-alpaca-andes",
+    "gender": "women",
+    "categoryId": "accessories",
+    "name": {
+      "en": "Alpaca rib beanie",
+      "nl": "Geribde alpaca muts"
+    },
+    "description": {
+      "en": "Made by Alpaca Andes from 100% alpaca. Silky, warm and free of lanolin. One size. Generous dimensions for wrapping or folding.",
+      "nl": "Gemaakt door Alpaca Andes van 100% alpaca. Zijdeachtig, warm en vrij van lanoline. One size. Ruim bemeten om om te slaan of te vouwen."
+    },
+    "price": 4900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-029-1.jpg",
+      "/assets/products/p-029-2.jpg"
+    ],
+    "colours": [
+      "rust",
+      "oat",
+      "forest"
+    ],
+    "variants": [
+      {
+        "sku": "p-029-rust-one-size",
+        "colour": "rust",
+        "size": "One size",
+        "stock": 0
+      },
+      {
+        "sku": "p-029-oat-one-size",
+        "colour": "oat",
+        "size": "One size",
+        "stock": 0
+      },
+      {
+        "sku": "p-029-forest-one-size",
+        "colour": "forest",
+        "size": "One size",
+        "stock": 12
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "alpaca",
+        "percentage": 100,
+        "origin": "Peru"
+      }
+    ],
+    "care": {
+      "en": "Air between wears. Hand wash cold and dry flat away from direct heat.",
+      "nl": "Lucht tussen het dragen door. Koud met de hand wassen en liggend drogen, uit de buurt van warmte."
+    },
+    "certifications": [
+      "fair-wear"
+    ],
+    "madeIn": "Peru",
+    "isNew": false,
+    "createdAt": "2026-07-25T00:00:00.000Z",
+    "popularity": 515,
+    "sizeChart": "one-size"
+  },
+  {
+    "id": "p-030",
+    "slug": "linen-nightdress-white",
+    "brandId": "b-linnenhuis",
+    "gender": "women",
+    "categoryId": "sleepwear",
+    "name": {
+      "en": "Linen nightdress",
+      "nl": "Linnen nachthemd"
+    },
+    "description": {
+      "en": "Made by Linnenhuis from 100% linen. Cool, strong and gets softer with every wash. Loose fit with piped edges and mother-of-pearl buttons.",
+      "nl": "Gemaakt door Linnenhuis van 100% linnen. Koel, sterk en wordt zachter bij elke wasbeurt. Ruime pasvorm met biesjes en parelmoeren knopen."
+    },
+    "price": 9500,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-030-1.jpg",
+      "/assets/products/p-030-2.jpg"
+    ],
+    "colours": [
+      "white",
+      "rose"
+    ],
+    "variants": [
+      {
+        "sku": "p-030-white-xs",
+        "colour": "white",
+        "size": "XS",
+        "stock": 0
+      },
+      {
+        "sku": "p-030-white-s",
+        "colour": "white",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "sku": "p-030-white-m",
+        "colour": "white",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "sku": "p-030-white-l",
+        "colour": "white",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "p-030-white-xl",
+        "colour": "white",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "sku": "p-030-rose-xs",
+        "colour": "rose",
+        "size": "XS",
+        "stock": 0
+      },
+      {
+        "sku": "p-030-rose-s",
+        "colour": "rose",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "sku": "p-030-rose-m",
+        "colour": "rose",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "sku": "p-030-rose-l",
+        "colour": "rose",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "p-030-rose-xl",
+        "colour": "rose",
+        "size": "XL",
+        "stock": 0
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "linen",
+        "percentage": 100,
+        "origin": "France"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C on a gentle cycle. Line dry. Iron while slightly damp, or wear the creases.",
+      "nl": "Machinewas op 30 °C, fijnwasprogramma. Aan de lijn drogen. Strijken terwijl het nog licht vochtig is, of draag de kreukels."
+    },
+    "certifications": [
+      "european-flax",
+      "oeko-tex-100"
+    ],
+    "madeIn": "Portugal",
+    "isNew": false,
+    "createdAt": "2026-05-27T00:00:00.000Z",
+    "popularity": 317,
+    "sizeChart": "women"
+  },
+  {
+    "id": "p-031",
+    "slug": "classic-linen-shirt-white",
+    "brandId": "b-linnenhuis",
+    "gender": "men",
+    "categoryId": "shirts",
+    "name": {
+      "en": "Classic linen shirt",
+      "nl": "Klassiek linnen overhemd"
+    },
+    "description": {
+      "en": "Made by Linnenhuis from 100% linen. Cool, strong and gets softer with every wash. Relaxed fit with a straight hem that can be worn tucked or loose.",
+      "nl": "Gemaakt door Linnenhuis van 100% linnen. Koel, sterk en wordt zachter bij elke wasbeurt. Ruime pasvorm met een rechte zoom, in of over de broek te dragen."
+    },
+    "price": 9500,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-031-1.jpg",
+      "/assets/products/p-031-2.jpg"
+    ],
+    "colours": [
+      "white",
+      "blue",
+      "sand"
+    ],
+    "variants": [
+      {
+        "sku": "p-031-white-s",
+        "colour": "white",
+        "size": "S",
+        "stock": 11
+      },
+      {
+        "sku": "p-031-white-m",
+        "colour": "white",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "sku": "p-031-white-l",
+        "colour": "white",
+        "size": "L",
+        "stock": 6
+      },
+      {
+        "sku": "p-031-white-xl",
+        "colour": "white",
+        "size": "XL",
+        "stock": 5
+      },
+      {
+        "sku": "p-031-white-xxl",
+        "colour": "white",
+        "size": "XXL",
+        "stock": 4
+      },
+      {
+        "sku": "p-031-blue-s",
+        "colour": "blue",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "sku": "p-031-blue-m",
+        "colour": "blue",
+        "size": "M",
+        "stock": 7
+      },
+      {
+        "sku": "p-031-blue-l",
+        "colour": "blue",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "sku": "p-031-blue-xl",
+        "colour": "blue",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "sku": "p-031-blue-xxl",
+        "colour": "blue",
+        "size": "XXL",
+        "stock": 12
+      },
+      {
+        "sku": "p-031-sand-s",
+        "colour": "sand",
+        "size": "S",
+        "stock": 7
+      },
+      {
+        "sku": "p-031-sand-m",
+        "colour": "sand",
+        "size": "M",
+        "stock": 7
+      },
+      {
+        "sku": "p-031-sand-l",
+        "colour": "sand",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "sku": "p-031-sand-xl",
+        "colour": "sand",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "sku": "p-031-sand-xxl",
+        "colour": "sand",
+        "size": "XXL",
+        "stock": 0
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "linen",
+        "percentage": 100,
+        "origin": "Belgium"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C on a gentle cycle. Line dry. Iron while slightly damp, or wear the creases.",
+      "nl": "Machinewas op 30 °C, fijnwasprogramma. Aan de lijn drogen. Strijken terwijl het nog licht vochtig is, of draag de kreukels."
+    },
+    "certifications": [
+      "european-flax",
+      "oeko-tex-100"
+    ],
+    "madeIn": "Portugal",
+    "isNew": true,
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "popularity": 889,
+    "sizeChart": "men"
+  },
+  {
+    "id": "p-032",
+    "slug": "linen-camp-collar-shirt-olive",
+    "brandId": "b-linnenhuis",
+    "gender": "men",
+    "categoryId": "shirts",
+    "name": {
+      "en": "Linen camp-collar shirt",
+      "nl": "Linnen overhemd met reverskraag"
+    },
+    "description": {
+      "en": "Made by Linnenhuis from 100% linen. Cool, strong and gets softer with every wash. Relaxed fit with a straight hem that can be worn tucked or loose.",
+      "nl": "Gemaakt door Linnenhuis van 100% linnen. Koel, sterk en wordt zachter bij elke wasbeurt. Ruime pasvorm met een rechte zoom, in of over de broek te dragen."
+    },
+    "price": 8900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-032-1.jpg",
+      "/assets/products/p-032-2.jpg"
+    ],
+    "colours": [
+      "olive",
+      "terracotta"
+    ],
+    "variants": [
+      {
+        "sku": "p-032-olive-s",
+        "colour": "olive",
+        "size": "S",
+        "stock": 2
+      },
+      {
+        "sku": "p-032-olive-m",
+        "colour": "olive",
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "sku": "p-032-olive-l",
+        "colour": "olive",
+        "size": "L",
+        "stock": 2
+      },
+      {
+        "sku": "p-032-olive-xl",
+        "colour": "olive",
+        "size": "XL",
+        "stock": 9
+      },
+      {
+        "sku": "p-032-olive-xxl",
+        "colour": "olive",
+        "size": "XXL",
+        "stock": 2
+      },
+      {
+        "sku": "p-032-terracotta-s",
+        "colour": "terracotta",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "sku": "p-032-terracotta-m",
+        "colour": "terracotta",
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "sku": "p-032-terracotta-l",
+        "colour": "terracotta",
+        "size": "L",
+        "stock": 1
+      },
+      {
+        "sku": "p-032-terracotta-xl",
+        "colour": "terracotta",
+        "size": "XL",
+        "stock": 7
+      },
+      {
+        "sku": "p-032-terracotta-xxl",
+        "colour": "terracotta",
+        "size": "XXL",
+        "stock": 5
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "linen",
+        "percentage": 100,
+        "origin": "France"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C on a gentle cycle. Line dry. Iron while slightly damp, or wear the creases.",
+      "nl": "Machinewas op 30 °C, fijnwasprogramma. Aan de lijn drogen. Strijken terwijl het nog licht vochtig is, of draag de kreukels."
+    },
+    "certifications": [
+      "european-flax",
+      "oeko-tex-100"
+    ],
+    "madeIn": "Portugal",
+    "isNew": false,
+    "createdAt": "2026-08-29T00:00:00.000Z",
+    "popularity": 720,
+    "sizeChart": "men"
+  },
+  {
+    "id": "p-033",
+    "slug": "linen-drawstring-trousers-sand",
+    "brandId": "b-linnenhuis",
+    "gender": "men",
+    "categoryId": "trousers",
+    "name": {
+      "en": "Linen drawstring trousers",
+      "nl": "Linnen broek met trekkoord"
+    },
+    "description": {
+      "en": "Made by Linnenhuis from 100% linen. Cool, strong and gets softer with every wash. High-rise waist, straight leg, with side and back pockets.",
+      "nl": "Gemaakt door Linnenhuis van 100% linnen. Koel, sterk en wordt zachter bij elke wasbeurt. Hoge taille, rechte pijp, met steekzakken en achterzakken."
+    },
+    "price": 10500,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-033-1.jpg",
+      "/assets/products/p-033-2.jpg"
+    ],
+    "colours": [
+      "sand",
+      "navy"
+    ],
+    "variants": [
+      {
+        "sku": "p-033-sand-s",
+        "colour": "sand",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "sku": "p-033-sand-m",
+        "colour": "sand",
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "sku": "p-033-sand-l",
+        "colour": "sand",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "sku": "p-033-sand-xl",
+        "colour": "sand",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "sku": "p-033-sand-xxl",
+        "colour": "sand",
+        "size": "XXL",
+        "stock": 0
+      },
+      {
+        "sku": "p-033-navy-s",
+        "colour": "navy",
+        "size": "S",
+        "stock": 7
+      },
+      {
+        "sku": "p-033-navy-m",
+        "colour": "navy",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "sku": "p-033-navy-l",
+        "colour": "navy",
+        "size": "L",
+        "stock": 2
+      },
+      {
+        "sku": "p-033-navy-xl",
+        "colour": "navy",
+        "size": "XL",
+        "stock": 8
+      },
+      {
+        "sku": "p-033-navy-xxl",
+        "colour": "navy",
+        "size": "XXL",
+        "stock": 5
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "linen",
+        "percentage": 100,
+        "origin": "Belgium"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C on a gentle cycle. Line dry. Iron while slightly damp, or wear the creases.",
+      "nl": "Machinewas op 30 °C, fijnwasprogramma. Aan de lijn drogen. Strijken terwijl het nog licht vochtig is, of draag de kreukels."
+    },
+    "certifications": [
+      "european-flax",
+      "oeko-tex-100"
+    ],
+    "madeIn": "Portugal",
+    "isNew": false,
+    "createdAt": "2026-08-04T00:00:00.000Z",
+    "popularity": 792,
+    "sizeChart": "men"
+  },
+  {
+    "id": "p-034",
+    "slug": "linen-shorts-ecru",
+    "brandId": "b-linnenhuis",
+    "gender": "men",
+    "categoryId": "shorts",
+    "name": {
+      "en": "Linen shorts",
+      "nl": "Linnen short"
+    },
+    "description": {
+      "en": "Made by Linnenhuis from 100% linen. Cool, strong and gets softer with every wash. Mid-thigh length with an elasticated drawstring waist.",
+      "nl": "Gemaakt door Linnenhuis van 100% linnen. Koel, sterk en wordt zachter bij elke wasbeurt. Halverwege de dij, met een elastische tailleband en trekkoord."
+    },
+    "price": 6900,
+    "compareAtPrice": 7900,
+    "images": [
+      "/assets/products/p-034-1.jpg",
+      "/assets/products/p-034-2.jpg"
+    ],
+    "colours": [
+      "ecru",
+      "olive"
+    ],
+    "variants": [
+      {
+        "sku": "p-034-ecru-s",
+        "colour": "ecru",
+        "size": "S",
+        "stock": 11
+      },
+      {
+        "sku": "p-034-ecru-m",
+        "colour": "ecru",
+        "size": "M",
+        "stock": 1
+      },
+      {
+        "sku": "p-034-ecru-l",
+        "colour": "ecru",
+        "size": "L",
+        "stock": 10
+      },
+      {
+        "sku": "p-034-ecru-xl",
+        "colour": "ecru",
+        "size": "XL",
+        "stock": 3
+      },
+      {
+        "sku": "p-034-ecru-xxl",
+        "colour": "ecru",
+        "size": "XXL",
+        "stock": 1
+      },
+      {
+        "sku": "p-034-olive-s",
+        "colour": "olive",
+        "size": "S",
+        "stock": 2
+      },
+      {
+        "sku": "p-034-olive-m",
+        "colour": "olive",
+        "size": "M",
+        "stock": 1
+      },
+      {
+        "sku": "p-034-olive-l",
+        "colour": "olive",
+        "size": "L",
+        "stock": 4
+      },
+      {
+        "sku": "p-034-olive-xl",
+        "colour": "olive",
+        "size": "XL",
+        "stock": 5
+      },
+      {
+        "sku": "p-034-olive-xxl",
+        "colour": "olive",
+        "size": "XXL",
+        "stock": 5
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "linen",
+        "percentage": 100,
+        "origin": "France"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C on a gentle cycle. Line dry. Iron while slightly damp, or wear the creases.",
+      "nl": "Machinewas op 30 °C, fijnwasprogramma. Aan de lijn drogen. Strijken terwijl het nog licht vochtig is, of draag de kreukels."
+    },
+    "certifications": [
+      "european-flax",
+      "oeko-tex-100"
+    ],
+    "madeIn": "Portugal",
+    "isNew": false,
+    "createdAt": "2026-10-28T00:00:00.000Z",
+    "popularity": 489,
+    "sizeChart": "men"
+  },
+  {
+    "id": "p-035",
+    "slug": "lambswool-crew-neck-sweater-forest",
+    "brandId": "b-atelier-wol",
+    "gender": "men",
+    "categoryId": "knitwear",
+    "name": {
+      "en": "Lambswool crew-neck sweater",
+      "nl": "Lamswollen trui met ronde hals"
+    },
+    "description": {
+      "en": "Made by Atelier Wol from 100% wool. Warm, breathable and naturally odour-resistant. Regular fit with ribbed cuffs and hem. Falls just below the hip.",
+      "nl": "Gemaakt door Atelier Wol van 100% wol. Warm, ademend en van nature geurwerend. Normale pasvorm met geribde boorden. Valt net onder de heup."
+    },
+    "price": 13900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-035-1.jpg",
+      "/assets/products/p-035-2.jpg"
+    ],
+    "colours": [
+      "forest",
+      "navy",
+      "oat"
+    ],
+    "variants": [
+      {
+        "sku": "p-035-forest-s",
+        "colour": "forest",
+        "size": "S",
+        "stock": 6
+      },
+      {
+        "sku": "p-035-forest-m",
+        "colour": "forest",
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "sku": "p-035-forest-l",
+        "colour": "forest",
+        "size": "L",
+        "stock": 6
+      },
+      {
+        "sku": "p-035-forest-xl",
+        "colour": "forest",
+        "size": "XL",
+        "stock": 6
+      },
+      {
+        "sku": "p-035-forest-xxl",
+        "colour": "forest",
+        "size": "XXL",
+        "stock": 5
+      },
+      {
+        "sku": "p-035-navy-s",
+        "colour": "navy",
+        "size": "S",
+        "stock": 1
+      },
+      {
+        "sku": "p-035-navy-m",
+        "colour": "navy",
+        "size": "M",
+        "stock": 3
+      },
+      {
+        "sku": "p-035-navy-l",
+        "colour": "navy",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "p-035-navy-xl",
+        "colour": "navy",
+        "size": "XL",
+        "stock": 9
+      },
+      {
+        "sku": "p-035-navy-xxl",
+        "colour": "navy",
+        "size": "XXL",
+        "stock": 2
+      },
+      {
+        "sku": "p-035-oat-s",
+        "colour": "oat",
+        "size": "S",
+        "stock": 1
+      },
+      {
+        "sku": "p-035-oat-m",
+        "colour": "oat",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "sku": "p-035-oat-l",
+        "colour": "oat",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "p-035-oat-xl",
+        "colour": "oat",
+        "size": "XL",
+        "stock": 2
+      },
+      {
+        "sku": "p-035-oat-xxl",
+        "colour": "oat",
+        "size": "XXL",
+        "stock": 2
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "wool",
+        "percentage": 100,
+        "origin": "Uruguay"
+      }
+    ],
+    "care": {
+      "en": "Air between wears. Hand wash cold with wool detergent and dry flat.",
+      "nl": "Lucht tussen het dragen door. Koud met de hand wassen met wolwasmiddel en liggend drogen."
+    },
+    "certifications": [
+      "rws",
+      "oeko-tex-100"
+    ],
+    "madeIn": "Belgium",
+    "isNew": false,
+    "createdAt": "2026-05-10T00:00:00.000Z",
+    "popularity": 405,
+    "sizeChart": "men"
+  },
+  {
+    "id": "p-036",
+    "slug": "merino-shawl-collar-cardigan-charcoal",
+    "brandId": "b-atelier-wol",
+    "gender": "men",
+    "categoryId": "cardigans",
+    "name": {
+      "en": "Merino shawl-collar cardigan",
+      "nl": "Merino vest met sjaalkraag"
+    },
+    "description": {
+      "en": "Made by Atelier Wol from 100% merino wool. Fine, soft wool that can be worn next to skin. Easy fit, long enough to layer over shirts and dresses.",
+      "nl": "Gemaakt door Atelier Wol van 100% merinowol. Fijne, zachte wol die je direct op de huid draagt. Losse pasvorm, lang genoeg om over blouses en jurken te dragen."
+    },
+    "price": 17900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-036-1.jpg",
+      "/assets/products/p-036-2.jpg"
+    ],
+    "colours": [
+      "charcoal",
+      "camel"
+    ],
+    "variants": [
+      {
+        "sku": "p-036-charcoal-s",
+        "colour": "charcoal",
+        "size": "S",
+        "stock": 1
+      },
+      {
+        "sku": "p-036-charcoal-m",
+        "colour": "charcoal",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "sku": "p-036-charcoal-l",
+        "colour": "charcoal",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "sku": "p-036-charcoal-xl",
+        "colour": "charcoal",
+        "size": "XL",
+        "stock": 2
+      },
+      {
+        "sku": "p-036-charcoal-xxl",
+        "colour": "charcoal",
+        "size": "XXL",
+        "stock": 6
+      },
+      {
+        "sku": "p-036-camel-s",
+        "colour": "camel",
+        "size": "S",
+        "stock": 12
+      },
+      {
+        "sku": "p-036-camel-m",
+        "colour": "camel",
+        "size": "M",
+        "stock": 1
+      },
+      {
+        "sku": "p-036-camel-l",
+        "colour": "camel",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "p-036-camel-xl",
+        "colour": "camel",
+        "size": "XL",
+        "stock": 3
+      },
+      {
+        "sku": "p-036-camel-xxl",
+        "colour": "camel",
+        "size": "XXL",
+        "stock": 9
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "merino",
+        "percentage": 100,
+        "origin": "South Africa"
+      }
+    ],
+    "care": {
+      "en": "Air between wears. Machine wash on the wool cycle at 30 °C and dry flat.",
+      "nl": "Lucht tussen het dragen door. Machinewas op het wolprogramma op 30 °C en liggend drogen."
+    },
+    "certifications": [
+      "rws",
+      "oeko-tex-100"
+    ],
+    "madeIn": "Belgium",
+    "isNew": false,
+    "createdAt": "2026-08-09T00:00:00.000Z",
+    "popularity": 466,
+    "sizeChart": "men"
+  },
+  {
+    "id": "p-037",
+    "slug": "boiled-wool-overshirt-brown",
+    "brandId": "b-atelier-wol",
+    "gender": "men",
+    "categoryId": "outerwear",
+    "name": {
+      "en": "Boiled wool overshirt",
+      "nl": "Overshirt van gekookte wol"
+    },
+    "description": {
+      "en": "Made by Atelier Wol from 100% wool. Warm, breathable and naturally odour-resistant. Boxy fit designed for layering, with patch pockets.",
+      "nl": "Gemaakt door Atelier Wol van 100% wol. Warm, ademend en van nature geurwerend. Rechte pasvorm om over andere lagen te dragen, met opgestikte zakken."
+    },
+    "price": 19900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-037-1.jpg",
+      "/assets/products/p-037-2.jpg"
+    ],
+    "colours": [
+      "brown",
+      "navy"
+    ],
+    "variants": [
+      {
+        "sku": "p-037-brown-s",
+        "colour": "brown",
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "sku": "p-037-brown-m",
+        "colour": "brown",
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "sku": "p-037-brown-l",
+        "colour": "brown",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "p-037-brown-xl",
+        "colour": "brown",
+        "size": "XL",
+        "stock": 1
+      },
+      {
+        "sku": "p-037-brown-xxl",
+        "colour": "brown",
+        "size": "XXL",
+        "stock": 0
+      },
+      {
+        "sku": "p-037-navy-s",
+        "colour": "navy",
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "sku": "p-037-navy-m",
+        "colour": "navy",
+        "size": "M",
+        "stock": 1
+      },
+      {
+        "sku": "p-037-navy-l",
+        "colour": "navy",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "p-037-navy-xl",
+        "colour": "navy",
+        "size": "XL",
+        "stock": 8
+      },
+      {
+        "sku": "p-037-navy-xxl",
+        "colour": "navy",
+        "size": "XXL",
+        "stock": 5
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "wool",
+        "percentage": 100,
+        "origin": "Uruguay"
+      }
+    ],
+    "care": {
+      "en": "Air between wears. Hand wash cold with wool detergent and dry flat.",
+      "nl": "Lucht tussen het dragen door. Koud met de hand wassen met wolwasmiddel en liggend drogen."
+    },
+    "certifications": [
+      "rws",
+      "oeko-tex-100"
+    ],
+    "madeIn": "Belgium",
+    "isNew": true,
+    "createdAt": "2026-11-22T00:00:00.000Z",
+    "popularity": 17,
+    "sizeChart": "men"
+  },
+  {
+    "id": "p-038",
+    "slug": "merino-rib-beanie-forest",
+    "brandId": "b-atelier-wol",
+    "gender": "men",
+    "categoryId": "accessories",
+    "name": {
+      "en": "Merino rib beanie",
+      "nl": "Geribde merino muts"
+    },
+    "description": {
+      "en": "Made by Atelier Wol from 100% merino wool. Fine, soft wool that can be worn next to skin. One size. Generous dimensions for wrapping or folding.",
+      "nl": "Gemaakt door Atelier Wol van 100% merinowol. Fijne, zachte wol die je direct op de huid draagt. One size. Ruim bemeten om om te slaan of te vouwen."
+    },
+    "price": 3900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-038-1.jpg",
+      "/assets/products/p-038-2.jpg"
+    ],
+    "colours": [
+      "forest",
+      "charcoal",
+      "rust"
+    ],
+    "variants": [
+      {
+        "sku": "p-038-forest-one-size",
+        "colour": "forest",
+        "size": "One size",
+        "stock": 0
+      },
+      {
+        "sku": "p-038-charcoal-one-size",
+        "colour": "charcoal",
+        "size": "One size",
+        "stock": 10
+      },
+      {
+        "sku": "p-038-rust-one-size",
+        "colour": "rust",
+        "size": "One size",
+        "stock": 1
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "merino",
+        "percentage": 100,
+        "origin": "South Africa"
+      }
+    ],
+    "care": {
+      "en": "Air between wears. Machine wash on the wool cycle at 30 °C and dry flat.",
+      "nl": "Lucht tussen het dragen door. Machinewas op het wolprogramma op 30 °C en liggend drogen."
+    },
+    "certifications": [
+      "rws",
+      "oeko-tex-100"
+    ],
+    "madeIn": "Belgium",
+    "isNew": false,
+    "createdAt": "2026-05-28T00:00:00.000Z",
+    "popularity": 51,
+    "sizeChart": "one-size"
+  },
+  {
+    "id": "p-039",
+    "slug": "hemp-work-trousers-olive",
+    "brandId": "b-hennep-co",
+    "gender": "men",
+    "categoryId": "trousers",
+    "name": {
+      "en": "Hemp work trousers",
+      "nl": "Hennep werkbroek"
+    },
+    "description": {
+      "en": "Made by Hennep & Co from 100% hemp. Robust, fast-growing and naturally UV-resistant. High-rise waist, straight leg, with side and back pockets.",
+      "nl": "Gemaakt door Hennep & Co van 100% hennep. Robuust, snelgroeiend en van nature UV-bestendig. Hoge taille, rechte pijp, met steekzakken en achterzakken."
+    },
+    "price": 11900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-039-1.jpg",
+      "/assets/products/p-039-2.jpg"
+    ],
+    "colours": [
+      "olive",
+      "black",
+      "sand"
+    ],
+    "variants": [
+      {
+        "sku": "p-039-olive-s",
+        "colour": "olive",
+        "size": "S",
+        "stock": 2
+      },
+      {
+        "sku": "p-039-olive-m",
+        "colour": "olive",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "sku": "p-039-olive-l",
+        "colour": "olive",
+        "size": "L",
+        "stock": 6
+      },
+      {
+        "sku": "p-039-olive-xl",
+        "colour": "olive",
+        "size": "XL",
+        "stock": 1
+      },
+      {
+        "sku": "p-039-olive-xxl",
+        "colour": "olive",
+        "size": "XXL",
+        "stock": 8
+      },
+      {
+        "sku": "p-039-black-s",
+        "colour": "black",
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "sku": "p-039-black-m",
+        "colour": "black",
+        "size": "M",
+        "stock": 10
+      },
+      {
+        "sku": "p-039-black-l",
+        "colour": "black",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "p-039-black-xl",
+        "colour": "black",
+        "size": "XL",
+        "stock": 5
+      },
+      {
+        "sku": "p-039-black-xxl",
+        "colour": "black",
+        "size": "XXL",
+        "stock": 5
+      },
+      {
+        "sku": "p-039-sand-s",
+        "colour": "sand",
+        "size": "S",
+        "stock": 7
+      },
+      {
+        "sku": "p-039-sand-m",
+        "colour": "sand",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "sku": "p-039-sand-l",
+        "colour": "sand",
+        "size": "L",
+        "stock": 1
+      },
+      {
+        "sku": "p-039-sand-xl",
+        "colour": "sand",
+        "size": "XL",
+        "stock": 3
+      },
+      {
+        "sku": "p-039-sand-xxl",
+        "colour": "sand",
+        "size": "XXL",
+        "stock": 11
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "hemp",
+        "percentage": 100,
+        "origin": "France"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C. Line dry. Softens with every wash.",
+      "nl": "Machinewas op 30 °C. Aan de lijn drogen. Wordt zachter bij elke wasbeurt."
+    },
+    "certifications": [
+      "gots",
+      "fair-wear"
+    ],
+    "madeIn": "Portugal",
+    "isNew": true,
+    "createdAt": "2026-12-02T00:00:00.000Z",
+    "popularity": 1000,
+    "sizeChart": "men"
+  },
+  {
+    "id": "p-040",
+    "slug": "hemp-cotton-oxford-shirt-blue",
+    "brandId": "b-hennep-co",
+    "gender": "men",
+    "categoryId": "shirts",
+    "name": {
+      "en": "Hemp-cotton oxford shirt",
+      "nl": "Oxford overhemd van hennep en katoen"
+    },
+    "description": {
+      "en": "Made by Hennep & Co from 50% hemp and 50% organic cotton. Robust, fast-growing and naturally UV-resistant. Relaxed fit with a straight hem that can be worn tucked or loose.",
+      "nl": "Gemaakt door Hennep & Co van 50% hennep en 50% biologisch katoen. Robuust, snelgroeiend en van nature UV-bestendig. Ruime pasvorm met een rechte zoom, in of over de broek te dragen."
+    },
+    "price": 9900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-040-1.jpg",
+      "/assets/products/p-040-2.jpg"
+    ],
+    "colours": [
+      "blue",
+      "white"
+    ],
+    "variants": [
+      {
+        "sku": "p-040-blue-s",
+        "colour": "blue",
+        "size": "S",
+        "stock": 1
+      },
+      {
+        "sku": "p-040-blue-m",
+        "colour": "blue",
+        "size": "M",
+        "stock": 1
+      },
+      {
+        "sku": "p-040-blue-l",
+        "colour": "blue",
+        "size": "L",
+        "stock": 2
+      },
+      {
+        "sku": "p-040-blue-xl",
+        "colour": "blue",
+        "size": "XL",
+        "stock": 7
+      },
+      {
+        "sku": "p-040-blue-xxl",
+        "colour": "blue",
+        "size": "XXL",
+        "stock": 0
+      },
+      {
+        "sku": "p-040-white-s",
+        "colour": "white",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "sku": "p-040-white-m",
+        "colour": "white",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "sku": "p-040-white-l",
+        "colour": "white",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "p-040-white-xl",
+        "colour": "white",
+        "size": "XL",
+        "stock": 9
+      },
+      {
+        "sku": "p-040-white-xxl",
+        "colour": "white",
+        "size": "XXL",
+        "stock": 1
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "hemp",
+        "percentage": 50,
+        "origin": "France"
+      },
+      {
+        "fibreId": "organic-cotton",
+        "percentage": 50,
+        "origin": "India"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C. Line dry. Softens with every wash.",
+      "nl": "Machinewas op 30 °C. Aan de lijn drogen. Wordt zachter bij elke wasbeurt."
+    },
+    "certifications": [
+      "gots",
+      "fair-wear"
+    ],
+    "madeIn": "Portugal",
+    "isNew": false,
+    "createdAt": "2026-08-05T00:00:00.000Z",
+    "popularity": 933,
+    "sizeChart": "men"
+  },
+  {
+    "id": "p-041",
+    "slug": "hemp-canvas-field-jacket-olive",
+    "brandId": "b-hennep-co",
+    "gender": "men",
+    "categoryId": "outerwear",
+    "name": {
+      "en": "Hemp canvas field jacket",
+      "nl": "Veldjas van hennep canvas"
+    },
+    "description": {
+      "en": "Made by Hennep & Co from 100% hemp. Robust, fast-growing and naturally UV-resistant. Boxy fit designed for layering, with patch pockets.",
+      "nl": "Gemaakt door Hennep & Co van 100% hennep. Robuust, snelgroeiend en van nature UV-bestendig. Rechte pasvorm om over andere lagen te dragen, met opgestikte zakken."
+    },
+    "price": 18900,
+    "compareAtPrice": 21900,
+    "images": [
+      "/assets/products/p-041-1.jpg",
+      "/assets/products/p-041-2.jpg"
+    ],
+    "colours": [
+      "olive",
+      "sand"
+    ],
+    "variants": [
+      {
+        "sku": "p-041-olive-s",
+        "colour": "olive",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "sku": "p-041-olive-m",
+        "colour": "olive",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "sku": "p-041-olive-l",
+        "colour": "olive",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "sku": "p-041-olive-xl",
+        "colour": "olive",
+        "size": "XL",
+        "stock": 2
+      },
+      {
+        "sku": "p-041-olive-xxl",
+        "colour": "olive",
+        "size": "XXL",
+        "stock": 0
+      },
+      {
+        "sku": "p-041-sand-s",
+        "colour": "sand",
+        "size": "S",
+        "stock": 2
+      },
+      {
+        "sku": "p-041-sand-m",
+        "colour": "sand",
+        "size": "M",
+        "stock": 7
+      },
+      {
+        "sku": "p-041-sand-l",
+        "colour": "sand",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "sku": "p-041-sand-xl",
+        "colour": "sand",
+        "size": "XL",
+        "stock": 10
+      },
+      {
+        "sku": "p-041-sand-xxl",
+        "colour": "sand",
+        "size": "XXL",
+        "stock": 9
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "hemp",
+        "percentage": 100,
+        "origin": "France"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C. Line dry. Softens with every wash.",
+      "nl": "Machinewas op 30 °C. Aan de lijn drogen. Wordt zachter bij elke wasbeurt."
+    },
+    "certifications": [
+      "gots",
+      "fair-wear"
+    ],
+    "madeIn": "Portugal",
+    "isNew": false,
+    "createdAt": "2026-08-25T00:00:00.000Z",
+    "popularity": 993,
+    "sizeChart": "men"
+  },
+  {
+    "id": "p-042",
+    "slug": "hemp-cotton-pocket-t-shirt-ecru",
+    "brandId": "b-hennep-co",
+    "gender": "men",
+    "categoryId": "t-shirts",
+    "name": {
+      "en": "Hemp-cotton pocket T-shirt",
+      "nl": "T-shirt met borstzak van hennep en katoen"
+    },
+    "description": {
+      "en": "Made by Hennep & Co from 55% hemp and 45% organic cotton. Robust, fast-growing and naturally UV-resistant. Regular fit, medium weight, with a ribbed neckline that keeps its shape.",
+      "nl": "Gemaakt door Hennep & Co van 55% hennep en 45% biologisch katoen. Robuust, snelgroeiend en van nature UV-bestendig. Normale pasvorm, middelzwaar, met een geribde hals die in vorm blijft."
+    },
+    "price": 4500,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-042-1.jpg",
+      "/assets/products/p-042-2.jpg"
+    ],
+    "colours": [
+      "ecru",
+      "forest",
+      "black"
+    ],
+    "variants": [
+      {
+        "sku": "p-042-ecru-s",
+        "colour": "ecru",
+        "size": "S",
+        "stock": 9
+      },
+      {
+        "sku": "p-042-ecru-m",
+        "colour": "ecru",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "sku": "p-042-ecru-l",
+        "colour": "ecru",
+        "size": "L",
+        "stock": 12
+      },
+      {
+        "sku": "p-042-ecru-xl",
+        "colour": "ecru",
+        "size": "XL",
+        "stock": 8
+      },
+      {
+        "sku": "p-042-ecru-xxl",
+        "colour": "ecru",
+        "size": "XXL",
+        "stock": 9
+      },
+      {
+        "sku": "p-042-forest-s",
+        "colour": "forest",
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "sku": "p-042-forest-m",
+        "colour": "forest",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "sku": "p-042-forest-l",
+        "colour": "forest",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "p-042-forest-xl",
+        "colour": "forest",
+        "size": "XL",
+        "stock": 10
+      },
+      {
+        "sku": "p-042-forest-xxl",
+        "colour": "forest",
+        "size": "XXL",
+        "stock": 3
+      },
+      {
+        "sku": "p-042-black-s",
+        "colour": "black",
+        "size": "S",
+        "stock": 6
+      },
+      {
+        "sku": "p-042-black-m",
+        "colour": "black",
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "sku": "p-042-black-l",
+        "colour": "black",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "p-042-black-xl",
+        "colour": "black",
+        "size": "XL",
+        "stock": 4
+      },
+      {
+        "sku": "p-042-black-xxl",
+        "colour": "black",
+        "size": "XXL",
+        "stock": 2
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "hemp",
+        "percentage": 55,
+        "origin": "France"
+      },
+      {
+        "fibreId": "organic-cotton",
+        "percentage": 45,
+        "origin": "India"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C. Line dry. Softens with every wash.",
+      "nl": "Machinewas op 30 °C. Aan de lijn drogen. Wordt zachter bij elke wasbeurt."
+    },
+    "certifications": [
+      "gots",
+      "fair-wear"
+    ],
+    "madeIn": "Portugal",
+    "isNew": false,
+    "createdAt": "2026-06-11T00:00:00.000Z",
+    "popularity": 735,
+    "sizeChart": "men"
+  },
+  {
+    "id": "p-043",
+    "slug": "silk-linen-resort-shirt-sand",
+    "brandId": "b-seda-lisboa",
+    "gender": "men",
+    "categoryId": "shirts",
+    "name": {
+      "en": "Silk-linen resort shirt",
+      "nl": "Resortoverhemd van zijde en linnen"
+    },
+    "description": {
+      "en": "Made by Seda Lisboa from 50% silk and 50% linen. Smooth, lustrous and gentle on the skin. Relaxed fit with a straight hem that can be worn tucked or loose.",
+      "nl": "Gemaakt door Seda Lisboa van 50% zijde en 50% linnen. Glad, glanzend en zacht voor de huid. Ruime pasvorm met een rechte zoom, in of over de broek te dragen."
+    },
+    "price": 16900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-043-1.jpg",
+      "/assets/products/p-043-2.jpg"
+    ],
+    "colours": [
+      "sand",
+      "navy"
+    ],
+    "variants": [
+      {
+        "sku": "p-043-sand-s",
+        "colour": "sand",
+        "size": "S",
+        "stock": 1
+      },
+      {
+        "sku": "p-043-sand-m",
+        "colour": "sand",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "sku": "p-043-sand-l",
+        "colour": "sand",
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "sku": "p-043-sand-xl",
+        "colour": "sand",
+        "size": "XL",
+        "stock": 12
+      },
+      {
+        "sku": "p-043-sand-xxl",
+        "colour": "sand",
+        "size": "XXL",
+        "stock": 11
+      },
+      {
+        "sku": "p-043-navy-s",
+        "colour": "navy",
+        "size": "S",
+        "stock": 2
+      },
+      {
+        "sku": "p-043-navy-m",
+        "colour": "navy",
+        "size": "M",
+        "stock": 3
+      },
+      {
+        "sku": "p-043-navy-l",
+        "colour": "navy",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "p-043-navy-xl",
+        "colour": "navy",
+        "size": "XL",
+        "stock": 3
+      },
+      {
+        "sku": "p-043-navy-xxl",
+        "colour": "navy",
+        "size": "XXL",
+        "stock": 8
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "silk",
+        "percentage": 50,
+        "origin": "China"
+      },
+      {
+        "fibreId": "linen",
+        "percentage": 50,
+        "origin": "France"
+      }
+    ],
+    "care": {
+      "en": "Hand wash cold or machine wash on the silk cycle in a laundry bag. Dry in the shade. Iron on low heat, inside out.",
+      "nl": "Koud met de hand wassen of in een waszak op het zijdeprogramma. In de schaduw drogen. Binnenstebuiten strijken op lage temperatuur."
+    },
+    "certifications": [
+      "oeko-tex-100"
+    ],
+    "madeIn": "Portugal",
+    "isNew": false,
+    "createdAt": "2026-08-26T00:00:00.000Z",
+    "popularity": 161,
+    "sizeChart": "men"
+  },
+  {
+    "id": "p-044",
+    "slug": "silk-pyjama-shirt-navy",
+    "brandId": "b-seda-lisboa",
+    "gender": "men",
+    "categoryId": "sleepwear",
+    "name": {
+      "en": "Silk pyjama shirt",
+      "nl": "Zijden pyjamashirt"
+    },
+    "description": {
+      "en": "Made by Seda Lisboa from 100% silk. Smooth, lustrous and gentle on the skin. Loose fit with piped edges and mother-of-pearl buttons.",
+      "nl": "Gemaakt door Seda Lisboa van 100% zijde. Glad, glanzend en zacht voor de huid. Ruime pasvorm met biesjes en parelmoeren knopen."
+    },
+    "price": 17900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-044-1.jpg",
+      "/assets/products/p-044-2.jpg"
+    ],
+    "colours": [
+      "navy",
+      "ecru"
+    ],
+    "variants": [
+      {
+        "sku": "p-044-navy-s",
+        "colour": "navy",
+        "size": "S",
+        "stock": 5
+      },
+      {
+        "sku": "p-044-navy-m",
+        "colour": "navy",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "sku": "p-044-navy-l",
+        "colour": "navy",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "sku": "p-044-navy-xl",
+        "colour": "navy",
+        "size": "XL",
+        "stock": 9
+      },
+      {
+        "sku": "p-044-navy-xxl",
+        "colour": "navy",
+        "size": "XXL",
+        "stock": 0
+      },
+      {
+        "sku": "p-044-ecru-s",
+        "colour": "ecru",
+        "size": "S",
+        "stock": 6
+      },
+      {
+        "sku": "p-044-ecru-m",
+        "colour": "ecru",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "sku": "p-044-ecru-l",
+        "colour": "ecru",
+        "size": "L",
+        "stock": 9
+      },
+      {
+        "sku": "p-044-ecru-xl",
+        "colour": "ecru",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "sku": "p-044-ecru-xxl",
+        "colour": "ecru",
+        "size": "XXL",
+        "stock": 9
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "silk",
+        "percentage": 100,
+        "origin": "China"
+      }
+    ],
+    "care": {
+      "en": "Hand wash cold or machine wash on the silk cycle in a laundry bag. Dry in the shade. Iron on low heat, inside out.",
+      "nl": "Koud met de hand wassen of in een waszak op het zijdeprogramma. In de schaduw drogen. Binnenstebuiten strijken op lage temperatuur."
+    },
+    "certifications": [
+      "oeko-tex-100"
+    ],
+    "madeIn": "Portugal",
+    "isNew": false,
+    "createdAt": "2026-06-22T00:00:00.000Z",
+    "popularity": 968,
+    "sizeChart": "men"
+  },
+  {
+    "id": "p-045",
+    "slug": "cashmere-crew-neck-sweater-grey",
+    "brandId": "b-kasjmier-noord",
+    "gender": "men",
+    "categoryId": "knitwear",
+    "name": {
+      "en": "Cashmere crew-neck sweater",
+      "nl": "Kasjmier trui met ronde hals"
+    },
+    "description": {
+      "en": "Made by Kasjmier Noord from 100% cashmere. Exceptionally soft and warm for its weight. Regular fit with ribbed cuffs and hem. Falls just below the hip.",
+      "nl": "Gemaakt door Kasjmier Noord van 100% kasjmier. Uitzonderlijk zacht en warm voor zijn gewicht. Normale pasvorm met geribde boorden. Valt net onder de heup."
+    },
+    "price": 24900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-045-1.jpg",
+      "/assets/products/p-045-2.jpg"
+    ],
+    "colours": [
+      "grey",
+      "navy",
+      "camel"
+    ],
+    "variants": [
+      {
+        "sku": "p-045-grey-s",
+        "colour": "grey",
+        "size": "S",
+        "stock": 2
+      },
+      {
+        "sku": "p-045-grey-m",
+        "colour": "grey",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "sku": "p-045-grey-l",
+        "colour": "grey",
+        "size": "L",
+        "stock": 1
+      },
+      {
+        "sku": "p-045-grey-xl",
+        "colour": "grey",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "sku": "p-045-grey-xxl",
+        "colour": "grey",
+        "size": "XXL",
+        "stock": 1
+      },
+      {
+        "sku": "p-045-navy-s",
+        "colour": "navy",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "sku": "p-045-navy-m",
+        "colour": "navy",
+        "size": "M",
+        "stock": 10
+      },
+      {
+        "sku": "p-045-navy-l",
+        "colour": "navy",
+        "size": "L",
+        "stock": 9
+      },
+      {
+        "sku": "p-045-navy-xl",
+        "colour": "navy",
+        "size": "XL",
+        "stock": 7
+      },
+      {
+        "sku": "p-045-navy-xxl",
+        "colour": "navy",
+        "size": "XXL",
+        "stock": 0
+      },
+      {
+        "sku": "p-045-camel-s",
+        "colour": "camel",
+        "size": "S",
+        "stock": 1
+      },
+      {
+        "sku": "p-045-camel-m",
+        "colour": "camel",
+        "size": "M",
+        "stock": 12
+      },
+      {
+        "sku": "p-045-camel-l",
+        "colour": "camel",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "sku": "p-045-camel-xl",
+        "colour": "camel",
+        "size": "XL",
+        "stock": 1
+      },
+      {
+        "sku": "p-045-camel-xxl",
+        "colour": "camel",
+        "size": "XXL",
+        "stock": 0
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "cashmere",
+        "percentage": 100,
+        "origin": "Mongolia"
+      }
+    ],
+    "care": {
+      "en": "Hand wash cold with a mild wool detergent. Do not wring. Dry flat. Store folded.",
+      "nl": "Koud met de hand wassen met mild wolwasmiddel. Niet uitwringen. Liggend drogen. Opgevouwen bewaren."
+    },
+    "certifications": [
+      "oeko-tex-100",
+      "fair-wear"
+    ],
+    "madeIn": "United Kingdom",
+    "isNew": true,
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "popularity": 840,
+    "sizeChart": "men"
+  },
+  {
+    "id": "p-046",
+    "slug": "cashmere-hoodie-charcoal",
+    "brandId": "b-kasjmier-noord",
+    "gender": "men",
+    "categoryId": "loungewear",
+    "name": {
+      "en": "Cashmere hoodie",
+      "nl": "Kasjmier hoodie"
+    },
+    "description": {
+      "en": "Made by Kasjmier Noord from 100% cashmere. Exceptionally soft and warm for its weight. Relaxed fit for home and weekend, with soft ribbed details.",
+      "nl": "Gemaakt door Kasjmier Noord van 100% kasjmier. Uitzonderlijk zacht en warm voor zijn gewicht. Ruime pasvorm voor thuis en het weekend, met zachte geribde details."
+    },
+    "price": 28900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-046-1.jpg",
+      "/assets/products/p-046-2.jpg"
+    ],
+    "colours": [
+      "charcoal",
+      "oat"
+    ],
+    "variants": [
+      {
+        "sku": "p-046-charcoal-s",
+        "colour": "charcoal",
+        "size": "S",
+        "stock": 11
+      },
+      {
+        "sku": "p-046-charcoal-m",
+        "colour": "charcoal",
+        "size": "M",
+        "stock": 2
+      },
+      {
+        "sku": "p-046-charcoal-l",
+        "colour": "charcoal",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "p-046-charcoal-xl",
+        "colour": "charcoal",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "sku": "p-046-charcoal-xxl",
+        "colour": "charcoal",
+        "size": "XXL",
+        "stock": 1
+      },
+      {
+        "sku": "p-046-oat-s",
+        "colour": "oat",
+        "size": "S",
+        "stock": 5
+      },
+      {
+        "sku": "p-046-oat-m",
+        "colour": "oat",
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "sku": "p-046-oat-l",
+        "colour": "oat",
+        "size": "L",
+        "stock": 10
+      },
+      {
+        "sku": "p-046-oat-xl",
+        "colour": "oat",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "sku": "p-046-oat-xxl",
+        "colour": "oat",
+        "size": "XXL",
+        "stock": 6
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "cashmere",
+        "percentage": 100,
+        "origin": "Mongolia"
+      }
+    ],
+    "care": {
+      "en": "Hand wash cold with a mild wool detergent. Do not wring. Dry flat. Store folded.",
+      "nl": "Koud met de hand wassen met mild wolwasmiddel. Niet uitwringen. Liggend drogen. Opgevouwen bewaren."
+    },
+    "certifications": [
+      "oeko-tex-100",
+      "fair-wear"
+    ],
+    "madeIn": "United Kingdom",
+    "isNew": false,
+    "createdAt": "2026-04-30T00:00:00.000Z",
+    "popularity": 771,
+    "sizeChart": "men"
+  },
+  {
+    "id": "p-047",
+    "slug": "cashmere-wool-scarf-navy",
+    "brandId": "b-kasjmier-noord",
+    "gender": "men",
+    "categoryId": "accessories",
+    "name": {
+      "en": "Cashmere-wool scarf",
+      "nl": "Sjaal van kasjmier en wol"
+    },
+    "description": {
+      "en": "Made by Kasjmier Noord from 50% cashmere and 50% wool. Exceptionally soft and warm for its weight. One size. Generous dimensions for wrapping or folding.",
+      "nl": "Gemaakt door Kasjmier Noord van 50% kasjmier en 50% wol. Uitzonderlijk zacht en warm voor zijn gewicht. One size. Ruim bemeten om om te slaan of te vouwen."
+    },
+    "price": 9900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-047-1.jpg",
+      "/assets/products/p-047-2.jpg"
+    ],
+    "colours": [
+      "navy",
+      "camel"
+    ],
+    "variants": [
+      {
+        "sku": "p-047-navy-one-size",
+        "colour": "navy",
+        "size": "One size",
+        "stock": 0
+      },
+      {
+        "sku": "p-047-camel-one-size",
+        "colour": "camel",
+        "size": "One size",
+        "stock": 11
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "cashmere",
+        "percentage": 50,
+        "origin": "Mongolia"
+      },
+      {
+        "fibreId": "wool",
+        "percentage": 50,
+        "origin": "Uruguay"
+      }
+    ],
+    "care": {
+      "en": "Hand wash cold with a mild wool detergent. Do not wring. Dry flat. Store folded.",
+      "nl": "Koud met de hand wassen met mild wolwasmiddel. Niet uitwringen. Liggend drogen. Opgevouwen bewaren."
+    },
+    "certifications": [
+      "oeko-tex-100",
+      "fair-wear"
+    ],
+    "madeIn": "United Kingdom",
+    "isNew": false,
+    "createdAt": "2026-04-30T00:00:00.000Z",
+    "popularity": 910,
+    "sizeChart": "one-size"
+  },
+  {
+    "id": "p-048",
+    "slug": "organic-cotton-heavy-t-shirt-white",
+    "brandId": "b-boomwol-studio",
+    "gender": "men",
+    "categoryId": "t-shirts",
+    "name": {
+      "en": "Organic cotton heavy T-shirt",
+      "nl": "Zwaar T-shirt van biologisch katoen"
+    },
+    "description": {
+      "en": "Made by Boomwol Studio from 100% organic cotton. Soft and familiar, grown without synthetic pesticides. Regular fit, medium weight, with a ribbed neckline that keeps its shape.",
+      "nl": "Gemaakt door Boomwol Studio van 100% biologisch katoen. Zacht en vertrouwd, geteeld zonder synthetische bestrijdingsmiddelen. Normale pasvorm, middelzwaar, met een geribde hals die in vorm blijft."
+    },
+    "price": 4200,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-048-1.jpg",
+      "/assets/products/p-048-2.jpg"
+    ],
+    "colours": [
+      "white",
+      "black",
+      "navy",
+      "sage"
+    ],
+    "variants": [
+      {
+        "sku": "p-048-white-s",
+        "colour": "white",
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "sku": "p-048-white-m",
+        "colour": "white",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "sku": "p-048-white-l",
+        "colour": "white",
+        "size": "L",
+        "stock": 4
+      },
+      {
+        "sku": "p-048-white-xl",
+        "colour": "white",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "sku": "p-048-white-xxl",
+        "colour": "white",
+        "size": "XXL",
+        "stock": 10
+      },
+      {
+        "sku": "p-048-black-s",
+        "colour": "black",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "sku": "p-048-black-m",
+        "colour": "black",
+        "size": "M",
+        "stock": 1
+      },
+      {
+        "sku": "p-048-black-l",
+        "colour": "black",
+        "size": "L",
+        "stock": 12
+      },
+      {
+        "sku": "p-048-black-xl",
+        "colour": "black",
+        "size": "XL",
+        "stock": 2
+      },
+      {
+        "sku": "p-048-black-xxl",
+        "colour": "black",
+        "size": "XXL",
+        "stock": 8
+      },
+      {
+        "sku": "p-048-navy-s",
+        "colour": "navy",
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "sku": "p-048-navy-m",
+        "colour": "navy",
+        "size": "M",
+        "stock": 7
+      },
+      {
+        "sku": "p-048-navy-l",
+        "colour": "navy",
+        "size": "L",
+        "stock": 10
+      },
+      {
+        "sku": "p-048-navy-xl",
+        "colour": "navy",
+        "size": "XL",
+        "stock": 1
+      },
+      {
+        "sku": "p-048-navy-xxl",
+        "colour": "navy",
+        "size": "XXL",
+        "stock": 1
+      },
+      {
+        "sku": "p-048-sage-s",
+        "colour": "sage",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "sku": "p-048-sage-m",
+        "colour": "sage",
+        "size": "M",
+        "stock": 7
+      },
+      {
+        "sku": "p-048-sage-l",
+        "colour": "sage",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "p-048-sage-xl",
+        "colour": "sage",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "sku": "p-048-sage-xxl",
+        "colour": "sage",
+        "size": "XXL",
+        "stock": 1
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "organic-cotton",
+        "percentage": 100,
+        "origin": "Turkey"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C with similar colours. Do not tumble dry. Iron on medium heat.",
+      "nl": "Machinewas op 30 °C met gelijke kleuren. Niet in de droger. Strijken op middelhoge temperatuur."
+    },
+    "certifications": [
+      "gots",
+      "oeko-tex-100",
+      "fair-wear"
+    ],
+    "madeIn": "Portugal",
+    "isNew": false,
+    "createdAt": "2026-08-20T00:00:00.000Z",
+    "popularity": 762,
+    "sizeChart": "men"
+  },
+  {
+    "id": "p-049",
+    "slug": "organic-cotton-sweatshirt-grey",
+    "brandId": "b-boomwol-studio",
+    "gender": "men",
+    "categoryId": "loungewear",
+    "name": {
+      "en": "Organic cotton sweatshirt",
+      "nl": "Sweater van biologisch katoen"
+    },
+    "description": {
+      "en": "Made by Boomwol Studio from 100% organic cotton. Soft and familiar, grown without synthetic pesticides. Relaxed fit for home and weekend, with soft ribbed details.",
+      "nl": "Gemaakt door Boomwol Studio van 100% biologisch katoen. Zacht en vertrouwd, geteeld zonder synthetische bestrijdingsmiddelen. Ruime pasvorm voor thuis en het weekend, met zachte geribde details."
+    },
+    "price": 7900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-049-1.jpg",
+      "/assets/products/p-049-2.jpg"
+    ],
+    "colours": [
+      "grey",
+      "forest",
+      "oat"
+    ],
+    "variants": [
+      {
+        "sku": "p-049-grey-s",
+        "colour": "grey",
+        "size": "S",
+        "stock": 6
+      },
+      {
+        "sku": "p-049-grey-m",
+        "colour": "grey",
+        "size": "M",
+        "stock": 2
+      },
+      {
+        "sku": "p-049-grey-l",
+        "colour": "grey",
+        "size": "L",
+        "stock": 7
+      },
+      {
+        "sku": "p-049-grey-xl",
+        "colour": "grey",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "sku": "p-049-grey-xxl",
+        "colour": "grey",
+        "size": "XXL",
+        "stock": 11
+      },
+      {
+        "sku": "p-049-forest-s",
+        "colour": "forest",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "sku": "p-049-forest-m",
+        "colour": "forest",
+        "size": "M",
+        "stock": 1
+      },
+      {
+        "sku": "p-049-forest-l",
+        "colour": "forest",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "sku": "p-049-forest-xl",
+        "colour": "forest",
+        "size": "XL",
+        "stock": 7
+      },
+      {
+        "sku": "p-049-forest-xxl",
+        "colour": "forest",
+        "size": "XXL",
+        "stock": 9
+      },
+      {
+        "sku": "p-049-oat-s",
+        "colour": "oat",
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "sku": "p-049-oat-m",
+        "colour": "oat",
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "sku": "p-049-oat-l",
+        "colour": "oat",
+        "size": "L",
+        "stock": 2
+      },
+      {
+        "sku": "p-049-oat-xl",
+        "colour": "oat",
+        "size": "XL",
+        "stock": 5
+      },
+      {
+        "sku": "p-049-oat-xxl",
+        "colour": "oat",
+        "size": "XXL",
+        "stock": 4
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "organic-cotton",
+        "percentage": 100,
+        "origin": "India"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C with similar colours. Do not tumble dry. Iron on medium heat.",
+      "nl": "Machinewas op 30 °C met gelijke kleuren. Niet in de droger. Strijken op middelhoge temperatuur."
+    },
+    "certifications": [
+      "gots",
+      "oeko-tex-100",
+      "fair-wear"
+    ],
+    "madeIn": "Portugal",
+    "isNew": false,
+    "createdAt": "2026-05-06T00:00:00.000Z",
+    "popularity": 39,
+    "sizeChart": "men"
+  },
+  {
+    "id": "p-050",
+    "slug": "organic-cotton-pyjama-trousers-blue",
+    "brandId": "b-boomwol-studio",
+    "gender": "men",
+    "categoryId": "sleepwear",
+    "name": {
+      "en": "Organic cotton pyjama trousers",
+      "nl": "Pyjamabroek van biologisch katoen"
+    },
+    "description": {
+      "en": "Made by Boomwol Studio from 100% organic cotton. Soft and familiar, grown without synthetic pesticides. Loose fit with piped edges and mother-of-pearl buttons.",
+      "nl": "Gemaakt door Boomwol Studio van 100% biologisch katoen. Zacht en vertrouwd, geteeld zonder synthetische bestrijdingsmiddelen. Ruime pasvorm met biesjes en parelmoeren knopen."
+    },
+    "price": 5500,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-050-1.jpg",
+      "/assets/products/p-050-2.jpg"
+    ],
+    "colours": [
+      "blue",
+      "charcoal"
+    ],
+    "variants": [
+      {
+        "sku": "p-050-blue-s",
+        "colour": "blue",
+        "size": "S",
+        "stock": 1
+      },
+      {
+        "sku": "p-050-blue-m",
+        "colour": "blue",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "sku": "p-050-blue-l",
+        "colour": "blue",
+        "size": "L",
+        "stock": 4
+      },
+      {
+        "sku": "p-050-blue-xl",
+        "colour": "blue",
+        "size": "XL",
+        "stock": 6
+      },
+      {
+        "sku": "p-050-blue-xxl",
+        "colour": "blue",
+        "size": "XXL",
+        "stock": 7
+      },
+      {
+        "sku": "p-050-charcoal-s",
+        "colour": "charcoal",
+        "size": "S",
+        "stock": 5
+      },
+      {
+        "sku": "p-050-charcoal-m",
+        "colour": "charcoal",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "sku": "p-050-charcoal-l",
+        "colour": "charcoal",
+        "size": "L",
+        "stock": 4
+      },
+      {
+        "sku": "p-050-charcoal-xl",
+        "colour": "charcoal",
+        "size": "XL",
+        "stock": 12
+      },
+      {
+        "sku": "p-050-charcoal-xxl",
+        "colour": "charcoal",
+        "size": "XXL",
+        "stock": 11
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "organic-cotton",
+        "percentage": 100,
+        "origin": "Turkey"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C with similar colours. Do not tumble dry. Iron on medium heat.",
+      "nl": "Machinewas op 30 °C met gelijke kleuren. Niet in de droger. Strijken op middelhoge temperatuur."
+    },
+    "certifications": [
+      "gots",
+      "oeko-tex-100",
+      "fair-wear"
+    ],
+    "madeIn": "Portugal",
+    "isNew": false,
+    "createdAt": "2026-04-28T00:00:00.000Z",
+    "popularity": 44,
+    "sizeChart": "men"
+  },
+  {
+    "id": "p-051",
+    "slug": "organic-cotton-joggers-charcoal",
+    "brandId": "b-boomwol-studio",
+    "gender": "men",
+    "categoryId": "loungewear",
+    "name": {
+      "en": "Organic cotton joggers",
+      "nl": "Joggingbroek van biologisch katoen"
+    },
+    "description": {
+      "en": "Made by Boomwol Studio from 100% organic cotton. Soft and familiar, grown without synthetic pesticides. Relaxed fit for home and weekend, with soft ribbed details.",
+      "nl": "Gemaakt door Boomwol Studio van 100% biologisch katoen. Zacht en vertrouwd, geteeld zonder synthetische bestrijdingsmiddelen. Ruime pasvorm voor thuis en het weekend, met zachte geribde details."
+    },
+    "price": 7500,
+    "compareAtPrice": 8500,
+    "images": [
+      "/assets/products/p-051-1.jpg",
+      "/assets/products/p-051-2.jpg"
+    ],
+    "colours": [
+      "charcoal",
+      "oat"
+    ],
+    "variants": [
+      {
+        "sku": "p-051-charcoal-s",
+        "colour": "charcoal",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "sku": "p-051-charcoal-m",
+        "colour": "charcoal",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "sku": "p-051-charcoal-l",
+        "colour": "charcoal",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "sku": "p-051-charcoal-xl",
+        "colour": "charcoal",
+        "size": "XL",
+        "stock": 1
+      },
+      {
+        "sku": "p-051-charcoal-xxl",
+        "colour": "charcoal",
+        "size": "XXL",
+        "stock": 6
+      },
+      {
+        "sku": "p-051-oat-s",
+        "colour": "oat",
+        "size": "S",
+        "stock": 9
+      },
+      {
+        "sku": "p-051-oat-m",
+        "colour": "oat",
+        "size": "M",
+        "stock": 1
+      },
+      {
+        "sku": "p-051-oat-l",
+        "colour": "oat",
+        "size": "L",
+        "stock": 2
+      },
+      {
+        "sku": "p-051-oat-xl",
+        "colour": "oat",
+        "size": "XL",
+        "stock": 12
+      },
+      {
+        "sku": "p-051-oat-xxl",
+        "colour": "oat",
+        "size": "XXL",
+        "stock": 1
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "organic-cotton",
+        "percentage": 100,
+        "origin": "India"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C with similar colours. Do not tumble dry. Iron on medium heat.",
+      "nl": "Machinewas op 30 °C met gelijke kleuren. Niet in de droger. Strijken op middelhoge temperatuur."
+    },
+    "certifications": [
+      "gots",
+      "oeko-tex-100",
+      "fair-wear"
+    ],
+    "madeIn": "Portugal",
+    "isNew": false,
+    "createdAt": "2026-07-05T00:00:00.000Z",
+    "popularity": 795,
+    "sizeChart": "men"
+  },
+  {
+    "id": "p-052",
+    "slug": "ramie-travel-blazer-navy",
+    "brandId": "b-ramie-atelier",
+    "gender": "men",
+    "categoryId": "blazers",
+    "name": {
+      "en": "Ramie travel blazer",
+      "nl": "Reisblazer van ramee"
+    },
+    "description": {
+      "en": "Made by Ramie Atelier from 100% ramie. A lustrous nettle fibre, crisp like linen. Unlined and unstructured, with soft shoulders and patch pockets.",
+      "nl": "Gemaakt door Ramie Atelier van 100% ramee. Een glanzende brandnetelvezel, fris als linnen. Ongevoerd en ongestructureerd, met zachte schouders en opgestikte zakken."
+    },
+    "price": 25900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-052-1.jpg",
+      "/assets/products/p-052-2.jpg"
+    ],
+    "colours": [
+      "navy",
+      "sand"
+    ],
+    "variants": [
+      {
+        "sku": "p-052-navy-s",
+        "colour": "navy",
+        "size": "S",
+        "stock": 5
+      },
+      {
+        "sku": "p-052-navy-m",
+        "colour": "navy",
+        "size": "M",
+        "stock": 11
+      },
+      {
+        "sku": "p-052-navy-l",
+        "colour": "navy",
+        "size": "L",
+        "stock": 4
+      },
+      {
+        "sku": "p-052-navy-xl",
+        "colour": "navy",
+        "size": "XL",
+        "stock": 6
+      },
+      {
+        "sku": "p-052-navy-xxl",
+        "colour": "navy",
+        "size": "XXL",
+        "stock": 2
+      },
+      {
+        "sku": "p-052-sand-s",
+        "colour": "sand",
+        "size": "S",
+        "stock": 9
+      },
+      {
+        "sku": "p-052-sand-m",
+        "colour": "sand",
+        "size": "M",
+        "stock": 12
+      },
+      {
+        "sku": "p-052-sand-l",
+        "colour": "sand",
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "sku": "p-052-sand-xl",
+        "colour": "sand",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "sku": "p-052-sand-xxl",
+        "colour": "sand",
+        "size": "XXL",
+        "stock": 11
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "ramie",
+        "percentage": 100,
+        "origin": "China"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C on a gentle cycle or dry clean. Iron while damp.",
+      "nl": "Machinewas op 30 °C, fijnwasprogramma, of stomen. Vochtig strijken."
+    },
+    "certifications": [
+      "oeko-tex-100"
+    ],
+    "madeIn": "France",
+    "isNew": false,
+    "createdAt": "2026-09-19T00:00:00.000Z",
+    "popularity": 752,
+    "sizeChart": "men"
+  },
+  {
+    "id": "p-053",
+    "slug": "ramie-pleated-trousers-ecru",
+    "brandId": "b-ramie-atelier",
+    "gender": "men",
+    "categoryId": "trousers",
+    "name": {
+      "en": "Ramie pleated trousers",
+      "nl": "Ramee bandplooibroek"
+    },
+    "description": {
+      "en": "Made by Ramie Atelier from 100% ramie. A lustrous nettle fibre, crisp like linen. High-rise waist, straight leg, with side and back pockets.",
+      "nl": "Gemaakt door Ramie Atelier van 100% ramee. Een glanzende brandnetelvezel, fris als linnen. Hoge taille, rechte pijp, met steekzakken en achterzakken."
+    },
+    "price": 14900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-053-1.jpg",
+      "/assets/products/p-053-2.jpg"
+    ],
+    "colours": [
+      "ecru",
+      "charcoal"
+    ],
+    "variants": [
+      {
+        "sku": "p-053-ecru-s",
+        "colour": "ecru",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "sku": "p-053-ecru-m",
+        "colour": "ecru",
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "sku": "p-053-ecru-l",
+        "colour": "ecru",
+        "size": "L",
+        "stock": 12
+      },
+      {
+        "sku": "p-053-ecru-xl",
+        "colour": "ecru",
+        "size": "XL",
+        "stock": 6
+      },
+      {
+        "sku": "p-053-ecru-xxl",
+        "colour": "ecru",
+        "size": "XXL",
+        "stock": 1
+      },
+      {
+        "sku": "p-053-charcoal-s",
+        "colour": "charcoal",
+        "size": "S",
+        "stock": 11
+      },
+      {
+        "sku": "p-053-charcoal-m",
+        "colour": "charcoal",
+        "size": "M",
+        "stock": 3
+      },
+      {
+        "sku": "p-053-charcoal-l",
+        "colour": "charcoal",
+        "size": "L",
+        "stock": 10
+      },
+      {
+        "sku": "p-053-charcoal-xl",
+        "colour": "charcoal",
+        "size": "XL",
+        "stock": 9
+      },
+      {
+        "sku": "p-053-charcoal-xxl",
+        "colour": "charcoal",
+        "size": "XXL",
+        "stock": 9
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "ramie",
+        "percentage": 100,
+        "origin": "China"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C on a gentle cycle or dry clean. Iron while damp.",
+      "nl": "Machinewas op 30 °C, fijnwasprogramma, of stomen. Vochtig strijken."
+    },
+    "certifications": [
+      "oeko-tex-100"
+    ],
+    "madeIn": "France",
+    "isNew": false,
+    "createdAt": "2026-06-20T00:00:00.000Z",
+    "popularity": 353,
+    "sizeChart": "men"
+  },
+  {
+    "id": "p-054",
+    "slug": "ramie-linen-band-collar-shirt-white",
+    "brandId": "b-ramie-atelier",
+    "gender": "men",
+    "categoryId": "shirts",
+    "name": {
+      "en": "Ramie-linen band-collar shirt",
+      "nl": "Overhemd met opstaande kraag van ramee en linnen"
+    },
+    "description": {
+      "en": "Made by Ramie Atelier from 55% ramie and 45% linen. A lustrous nettle fibre, crisp like linen. Relaxed fit with a straight hem that can be worn tucked or loose.",
+      "nl": "Gemaakt door Ramie Atelier van 55% ramee en 45% linnen. Een glanzende brandnetelvezel, fris als linnen. Ruime pasvorm met een rechte zoom, in of over de broek te dragen."
+    },
+    "price": 12900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-054-1.jpg",
+      "/assets/products/p-054-2.jpg"
+    ],
+    "colours": [
+      "white",
+      "sage"
+    ],
+    "variants": [
+      {
+        "sku": "p-054-white-s",
+        "colour": "white",
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "sku": "p-054-white-m",
+        "colour": "white",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "sku": "p-054-white-l",
+        "colour": "white",
+        "size": "L",
+        "stock": 11
+      },
+      {
+        "sku": "p-054-white-xl",
+        "colour": "white",
+        "size": "XL",
+        "stock": 12
+      },
+      {
+        "sku": "p-054-white-xxl",
+        "colour": "white",
+        "size": "XXL",
+        "stock": 3
+      },
+      {
+        "sku": "p-054-sage-s",
+        "colour": "sage",
+        "size": "S",
+        "stock": 11
+      },
+      {
+        "sku": "p-054-sage-m",
+        "colour": "sage",
+        "size": "M",
+        "stock": 10
+      },
+      {
+        "sku": "p-054-sage-l",
+        "colour": "sage",
+        "size": "L",
+        "stock": 7
+      },
+      {
+        "sku": "p-054-sage-xl",
+        "colour": "sage",
+        "size": "XL",
+        "stock": 12
+      },
+      {
+        "sku": "p-054-sage-xxl",
+        "colour": "sage",
+        "size": "XXL",
+        "stock": 11
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "ramie",
+        "percentage": 55,
+        "origin": "China"
+      },
+      {
+        "fibreId": "linen",
+        "percentage": 45,
+        "origin": "Belgium"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C on a gentle cycle or dry clean. Iron while damp.",
+      "nl": "Machinewas op 30 °C, fijnwasprogramma, of stomen. Vochtig strijken."
+    },
+    "certifications": [
+      "european-flax",
+      "oeko-tex-100"
+    ],
+    "madeIn": "France",
+    "isNew": true,
+    "createdAt": "2026-11-14T00:00:00.000Z",
+    "popularity": 872,
+    "sizeChart": "men"
+  },
+  {
+    "id": "p-055",
+    "slug": "alpaca-cable-sweater-ecru",
+    "brandId": "b-alpaca-andes",
+    "gender": "men",
+    "categoryId": "knitwear",
+    "name": {
+      "en": "Alpaca cable sweater",
+      "nl": "Alpaca kabeltrui"
+    },
+    "description": {
+      "en": "Made by Alpaca Andes from 100% alpaca. Silky, warm and free of lanolin. Regular fit with ribbed cuffs and hem. Falls just below the hip.",
+      "nl": "Gemaakt door Alpaca Andes van 100% alpaca. Zijdeachtig, warm en vrij van lanoline. Normale pasvorm met geribde boorden. Valt net onder de heup."
+    },
+    "price": 19900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-055-1.jpg",
+      "/assets/products/p-055-2.jpg"
+    ],
+    "colours": [
+      "ecru",
+      "brown"
+    ],
+    "variants": [
+      {
+        "sku": "p-055-ecru-s",
+        "colour": "ecru",
+        "size": "S",
+        "stock": 7
+      },
+      {
+        "sku": "p-055-ecru-m",
+        "colour": "ecru",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "sku": "p-055-ecru-l",
+        "colour": "ecru",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "p-055-ecru-xl",
+        "colour": "ecru",
+        "size": "XL",
+        "stock": 5
+      },
+      {
+        "sku": "p-055-ecru-xxl",
+        "colour": "ecru",
+        "size": "XXL",
+        "stock": 1
+      },
+      {
+        "sku": "p-055-brown-s",
+        "colour": "brown",
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "sku": "p-055-brown-m",
+        "colour": "brown",
+        "size": "M",
+        "stock": 11
+      },
+      {
+        "sku": "p-055-brown-l",
+        "colour": "brown",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "p-055-brown-xl",
+        "colour": "brown",
+        "size": "XL",
+        "stock": 6
+      },
+      {
+        "sku": "p-055-brown-xxl",
+        "colour": "brown",
+        "size": "XXL",
+        "stock": 2
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "alpaca",
+        "percentage": 100,
+        "origin": "Peru"
+      }
+    ],
+    "care": {
+      "en": "Air between wears. Hand wash cold and dry flat away from direct heat.",
+      "nl": "Lucht tussen het dragen door. Koud met de hand wassen en liggend drogen, uit de buurt van warmte."
+    },
+    "certifications": [
+      "fair-wear"
+    ],
+    "madeIn": "Peru",
+    "isNew": false,
+    "createdAt": "2026-07-23T00:00:00.000Z",
+    "popularity": 161,
+    "sizeChart": "men"
+  },
+  {
+    "id": "p-056",
+    "slug": "alpaca-blanket-scarf-grey",
+    "brandId": "b-alpaca-andes",
+    "gender": "men",
+    "categoryId": "accessories",
+    "name": {
+      "en": "Alpaca blanket scarf",
+      "nl": "Alpaca omslagsjaal"
+    },
+    "description": {
+      "en": "Made by Alpaca Andes from 100% alpaca. Silky, warm and free of lanolin. One size. Generous dimensions for wrapping or folding.",
+      "nl": "Gemaakt door Alpaca Andes van 100% alpaca. Zijdeachtig, warm en vrij van lanoline. One size. Ruim bemeten om om te slaan of te vouwen."
+    },
+    "price": 8900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-056-1.jpg",
+      "/assets/products/p-056-2.jpg"
+    ],
+    "colours": [
+      "grey",
+      "camel"
+    ],
+    "variants": [
+      {
+        "sku": "p-056-grey-one-size",
+        "colour": "grey",
+        "size": "One size",
+        "stock": 8
+      },
+      {
+        "sku": "p-056-camel-one-size",
+        "colour": "camel",
+        "size": "One size",
+        "stock": 1
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "alpaca",
+        "percentage": 100,
+        "origin": "Peru"
+      }
+    ],
+    "care": {
+      "en": "Air between wears. Hand wash cold and dry flat away from direct heat.",
+      "nl": "Lucht tussen het dragen door. Koud met de hand wassen en liggend drogen, uit de buurt van warmte."
+    },
+    "certifications": [
+      "fair-wear"
+    ],
+    "madeIn": "Peru",
+    "isNew": false,
+    "createdAt": "2026-05-11T00:00:00.000Z",
+    "popularity": 626,
+    "sizeChart": "one-size"
+  },
+  {
+    "id": "p-057",
+    "slug": "alpaca-zip-cardigan-charcoal",
+    "brandId": "b-alpaca-andes",
+    "gender": "men",
+    "categoryId": "cardigans",
+    "name": {
+      "en": "Alpaca zip cardigan",
+      "nl": "Alpaca vest met rits"
+    },
+    "description": {
+      "en": "Made by Alpaca Andes from 80% alpaca and 20% merino wool. Silky, warm and free of lanolin. Easy fit, long enough to layer over shirts and dresses.",
+      "nl": "Gemaakt door Alpaca Andes van 80% alpaca en 20% merinowol. Zijdeachtig, warm en vrij van lanoline. Losse pasvorm, lang genoeg om over blouses en jurken te dragen."
+    },
+    "price": 21900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-057-1.jpg",
+      "/assets/products/p-057-2.jpg"
+    ],
+    "colours": [
+      "charcoal",
+      "oat"
+    ],
+    "variants": [
+      {
+        "sku": "p-057-charcoal-s",
+        "colour": "charcoal",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "sku": "p-057-charcoal-m",
+        "colour": "charcoal",
+        "size": "M",
+        "stock": 1
+      },
+      {
+        "sku": "p-057-charcoal-l",
+        "colour": "charcoal",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "sku": "p-057-charcoal-xl",
+        "colour": "charcoal",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "sku": "p-057-charcoal-xxl",
+        "colour": "charcoal",
+        "size": "XXL",
+        "stock": 12
+      },
+      {
+        "sku": "p-057-oat-s",
+        "colour": "oat",
+        "size": "S",
+        "stock": 7
+      },
+      {
+        "sku": "p-057-oat-m",
+        "colour": "oat",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "sku": "p-057-oat-l",
+        "colour": "oat",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "sku": "p-057-oat-xl",
+        "colour": "oat",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "sku": "p-057-oat-xxl",
+        "colour": "oat",
+        "size": "XXL",
+        "stock": 1
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "alpaca",
+        "percentage": 80,
+        "origin": "Peru"
+      },
+      {
+        "fibreId": "merino",
+        "percentage": 20,
+        "origin": "South Africa"
+      }
+    ],
+    "care": {
+      "en": "Air between wears. Hand wash cold and dry flat away from direct heat.",
+      "nl": "Lucht tussen het dragen door. Koud met de hand wassen en liggend drogen, uit de buurt van warmte."
+    },
+    "certifications": [
+      "fair-wear"
+    ],
+    "madeIn": "Peru",
+    "isNew": false,
+    "createdAt": "2026-07-26T00:00:00.000Z",
+    "popularity": 150,
+    "sizeChart": "men"
+  },
+  {
+    "id": "p-058",
+    "slug": "linen-overshirt-sage",
+    "brandId": "b-linnenhuis",
+    "gender": "men",
+    "categoryId": "outerwear",
+    "name": {
+      "en": "Linen overshirt",
+      "nl": "Linnen overshirt"
+    },
+    "description": {
+      "en": "Made by Linnenhuis from 100% linen. Cool, strong and gets softer with every wash. Boxy fit designed for layering, with patch pockets.",
+      "nl": "Gemaakt door Linnenhuis van 100% linnen. Koel, sterk en wordt zachter bij elke wasbeurt. Rechte pasvorm om over andere lagen te dragen, met opgestikte zakken."
+    },
+    "price": 12900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-058-1.jpg",
+      "/assets/products/p-058-2.jpg"
+    ],
+    "colours": [
+      "sage",
+      "black"
+    ],
+    "variants": [
+      {
+        "sku": "p-058-sage-s",
+        "colour": "sage",
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "sku": "p-058-sage-m",
+        "colour": "sage",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "sku": "p-058-sage-l",
+        "colour": "sage",
+        "size": "L",
+        "stock": 6
+      },
+      {
+        "sku": "p-058-sage-xl",
+        "colour": "sage",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "sku": "p-058-sage-xxl",
+        "colour": "sage",
+        "size": "XXL",
+        "stock": 9
+      },
+      {
+        "sku": "p-058-black-s",
+        "colour": "black",
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "sku": "p-058-black-m",
+        "colour": "black",
+        "size": "M",
+        "stock": 10
+      },
+      {
+        "sku": "p-058-black-l",
+        "colour": "black",
+        "size": "L",
+        "stock": 2
+      },
+      {
+        "sku": "p-058-black-xl",
+        "colour": "black",
+        "size": "XL",
+        "stock": 12
+      },
+      {
+        "sku": "p-058-black-xxl",
+        "colour": "black",
+        "size": "XXL",
+        "stock": 9
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "linen",
+        "percentage": 100,
+        "origin": "France"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C on a gentle cycle. Line dry. Iron while slightly damp, or wear the creases.",
+      "nl": "Machinewas op 30 °C, fijnwasprogramma. Aan de lijn drogen. Strijken terwijl het nog licht vochtig is, of draag de kreukels."
+    },
+    "certifications": [
+      "european-flax",
+      "oeko-tex-100"
+    ],
+    "madeIn": "Portugal",
+    "isNew": true,
+    "createdAt": "2026-11-15T00:00:00.000Z",
+    "popularity": 423,
+    "sizeChart": "men"
+  },
+  {
+    "id": "p-059",
+    "slug": "hemp-chino-shorts-sand",
+    "brandId": "b-hennep-co",
+    "gender": "men",
+    "categoryId": "shorts",
+    "name": {
+      "en": "Hemp chino shorts",
+      "nl": "Hennep chinoshort"
+    },
+    "description": {
+      "en": "Made by Hennep & Co from 55% hemp and 45% organic cotton. Robust, fast-growing and naturally UV-resistant. Mid-thigh length with an elasticated drawstring waist.",
+      "nl": "Gemaakt door Hennep & Co van 55% hennep en 45% biologisch katoen. Robuust, snelgroeiend en van nature UV-bestendig. Halverwege de dij, met een elastische tailleband en trekkoord."
+    },
+    "price": 6900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-059-1.jpg",
+      "/assets/products/p-059-2.jpg"
+    ],
+    "colours": [
+      "sand",
+      "navy"
+    ],
+    "variants": [
+      {
+        "sku": "p-059-sand-s",
+        "colour": "sand",
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "sku": "p-059-sand-m",
+        "colour": "sand",
+        "size": "M",
+        "stock": 10
+      },
+      {
+        "sku": "p-059-sand-l",
+        "colour": "sand",
+        "size": "L",
+        "stock": 2
+      },
+      {
+        "sku": "p-059-sand-xl",
+        "colour": "sand",
+        "size": "XL",
+        "stock": 12
+      },
+      {
+        "sku": "p-059-sand-xxl",
+        "colour": "sand",
+        "size": "XXL",
+        "stock": 2
+      },
+      {
+        "sku": "p-059-navy-s",
+        "colour": "navy",
+        "size": "S",
+        "stock": 3
+      },
+      {
+        "sku": "p-059-navy-m",
+        "colour": "navy",
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "sku": "p-059-navy-l",
+        "colour": "navy",
+        "size": "L",
+        "stock": 2
+      },
+      {
+        "sku": "p-059-navy-xl",
+        "colour": "navy",
+        "size": "XL",
+        "stock": 2
+      },
+      {
+        "sku": "p-059-navy-xxl",
+        "colour": "navy",
+        "size": "XXL",
+        "stock": 2
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "hemp",
+        "percentage": 55,
+        "origin": "France"
+      },
+      {
+        "fibreId": "organic-cotton",
+        "percentage": 45,
+        "origin": "Turkey"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C. Line dry. Softens with every wash.",
+      "nl": "Machinewas op 30 °C. Aan de lijn drogen. Wordt zachter bij elke wasbeurt."
+    },
+    "certifications": [
+      "gots",
+      "fair-wear"
+    ],
+    "madeIn": "Portugal",
+    "isNew": false,
+    "createdAt": "2026-07-04T00:00:00.000Z",
+    "popularity": 299,
+    "sizeChart": "men"
+  },
+  {
+    "id": "p-060",
+    "slug": "silk-cotton-knit-t-shirt-ecru",
+    "brandId": "b-seda-lisboa",
+    "gender": "men",
+    "categoryId": "t-shirts",
+    "name": {
+      "en": "Silk-cotton knit T-shirt",
+      "nl": "Gebreid T-shirt van zijde en katoen"
+    },
+    "description": {
+      "en": "Made by Seda Lisboa from 70% organic cotton and 30% silk. Soft and familiar, grown without synthetic pesticides. Regular fit, medium weight, with a ribbed neckline that keeps its shape.",
+      "nl": "Gemaakt door Seda Lisboa van 70% biologisch katoen en 30% zijde. Zacht en vertrouwd, geteeld zonder synthetische bestrijdingsmiddelen. Normale pasvorm, middelzwaar, met een geribde hals die in vorm blijft."
+    },
+    "price": 9900,
+    "compareAtPrice": null,
+    "images": [
+      "/assets/products/p-060-1.jpg",
+      "/assets/products/p-060-2.jpg"
+    ],
+    "colours": [
+      "ecru",
+      "black"
+    ],
+    "variants": [
+      {
+        "sku": "p-060-ecru-s",
+        "colour": "ecru",
+        "size": "S",
+        "stock": 12
+      },
+      {
+        "sku": "p-060-ecru-m",
+        "colour": "ecru",
+        "size": "M",
+        "stock": 2
+      },
+      {
+        "sku": "p-060-ecru-l",
+        "colour": "ecru",
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "sku": "p-060-ecru-xl",
+        "colour": "ecru",
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "sku": "p-060-ecru-xxl",
+        "colour": "ecru",
+        "size": "XXL",
+        "stock": 0
+      },
+      {
+        "sku": "p-060-black-s",
+        "colour": "black",
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "sku": "p-060-black-m",
+        "colour": "black",
+        "size": "M",
+        "stock": 3
+      },
+      {
+        "sku": "p-060-black-l",
+        "colour": "black",
+        "size": "L",
+        "stock": 11
+      },
+      {
+        "sku": "p-060-black-xl",
+        "colour": "black",
+        "size": "XL",
+        "stock": 12
+      },
+      {
+        "sku": "p-060-black-xxl",
+        "colour": "black",
+        "size": "XXL",
+        "stock": 3
+      }
+    ],
+    "fibres": [
+      {
+        "fibreId": "organic-cotton",
+        "percentage": 70,
+        "origin": "Turkey"
+      },
+      {
+        "fibreId": "silk",
+        "percentage": 30,
+        "origin": "China"
+      }
+    ],
+    "care": {
+      "en": "Machine wash at 30 °C with similar colours. Do not tumble dry. Iron on medium heat.",
+      "nl": "Machinewas op 30 °C met gelijke kleuren. Niet in de droger. Strijken op middelhoge temperatuur."
+    },
+    "certifications": [
+      "oeko-tex-100"
+    ],
+    "madeIn": "Portugal",
+    "isNew": false,
+    "createdAt": "2026-05-13T00:00:00.000Z",
+    "popularity": 139,
+    "sizeChart": "men"
+  }
+]

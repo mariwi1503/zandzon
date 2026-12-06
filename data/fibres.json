@@ -1,0 +1,214 @@
+[
+  {
+    "id": "linen",
+    "name": { "en": "Linen", "nl": "Linnen" },
+    "type": "plant",
+    "rule": "allowed",
+    "short": { "en": "Cool, strong and gets softer with every wash.", "nl": "Koel, sterk en wordt zachter bij elke wasbeurt." },
+    "description": {
+      "en": "Linen is spun from the stalks of the flax plant, which grows well in the cool, damp climate of Belgium, northern France and the Netherlands. Flax needs little water and few pesticides. The fibre is long and strong, which makes linen hard-wearing. It absorbs moisture and dries quickly, so it feels cool on warm days. Linen creases easily and softens over years of wear.",
+      "nl": "Linnen wordt gesponnen uit de stengels van de vlasplant, die goed groeit in het koele, vochtige klimaat van België, Noord-Frankrijk en Nederland. Vlas heeft weinig water en weinig bestrijdingsmiddelen nodig. De vezel is lang en sterk, waardoor linnen slijtvast is. Het neemt vocht op en droogt snel, zodat het koel aanvoelt op warme dagen. Linnen kreukt snel en wordt na jaren dragen steeds zachter."
+    },
+    "properties": [
+      { "en": "Breathable and moisture-wicking", "nl": "Ademend en vochtregulerend" },
+      { "en": "Very durable", "nl": "Zeer slijtvast" },
+      { "en": "Creases naturally", "nl": "Kreukt van nature" }
+    ],
+    "synonyms": ["linen", "linnen", "flax", "vlas", "lin"],
+    "image": "/assets/fibres/linen.svg"
+  },
+  {
+    "id": "organic-cotton",
+    "name": { "en": "Organic cotton", "nl": "Biologisch katoen" },
+    "type": "plant",
+    "rule": "allowed",
+    "short": { "en": "Soft and familiar, grown without synthetic pesticides.", "nl": "Zacht en vertrouwd, geteeld zonder synthetische bestrijdingsmiddelen." },
+    "description": {
+      "en": "Organic cotton is grown from non-GMO seeds without synthetic pesticides or fertilisers. Most of it is rain-fed and certified to the Global Organic Textile Standard (GOTS), which also covers dyeing and working conditions. It is soft, breathable and easy to care for, which makes it a good choice for sensitive skin.",
+      "nl": "Biologisch katoen wordt geteeld uit niet-genetisch gemodificeerde zaden, zonder synthetische bestrijdingsmiddelen of kunstmest. Het meeste wordt met regenwater bevloeid en gecertificeerd volgens de Global Organic Textile Standard (GOTS), die ook verven en arbeidsomstandigheden omvat. Het is zacht, ademend en makkelijk in onderhoud, en daardoor geschikt voor een gevoelige huid."
+    },
+    "properties": [
+      { "en": "Soft on sensitive skin", "nl": "Zacht voor een gevoelige huid" },
+      { "en": "Machine washable", "nl": "Machinewasbaar" },
+      { "en": "Breathable", "nl": "Ademend" }
+    ],
+    "synonyms": ["cotton", "katoen", "organic cotton", "biologisch katoen", "bio katoen", "gots"],
+    "image": "/assets/fibres/organic-cotton.svg"
+  },
+  {
+    "id": "hemp",
+    "name": { "en": "Hemp", "nl": "Hennep" },
+    "type": "plant",
+    "rule": "allowed",
+    "short": { "en": "Robust, fast-growing and naturally UV-resistant.", "nl": "Robuust, snelgroeiend en van nature UV-bestendig." },
+    "description": {
+      "en": "Hemp grows quickly, needs little water and no pesticides, and improves the soil it grows in. Its fibre is coarser than linen at first and softens with washing. Hemp fabric is strong, breathable and naturally resistant to UV light.",
+      "nl": "Hennep groeit snel, heeft weinig water en geen bestrijdingsmiddelen nodig en verbetert de bodem waarop het groeit. De vezel is in het begin grover dan linnen en wordt zachter door wassen. Hennepstof is sterk, ademend en van nature bestand tegen UV-licht."
+    },
+    "properties": [
+      { "en": "Very strong fibre", "nl": "Zeer sterke vezel" },
+      { "en": "Low water use", "nl": "Weinig waterverbruik" },
+      { "en": "Softens over time", "nl": "Wordt zachter met de tijd" }
+    ],
+    "synonyms": ["hemp", "hennep", "canvas"],
+    "image": "/assets/fibres/hemp.svg"
+  },
+  {
+    "id": "ramie",
+    "name": { "en": "Ramie", "nl": "Ramee" },
+    "type": "plant",
+    "rule": "allowed",
+    "short": { "en": "A lustrous nettle fibre, crisp like linen.", "nl": "Een glanzende brandnetelvezel, fris als linnen." },
+    "description": {
+      "en": "Ramie comes from the stalks of a plant in the nettle family. It has a natural lustre, holds its shape well and feels crisp and cool, much like linen. It is often blended with linen or cotton.",
+      "nl": "Ramee komt uit de stengels van een plant uit de brandnetelfamilie. De vezel heeft een natuurlijke glans, houdt goed zijn vorm en voelt fris en koel aan, net als linnen. Ramee wordt vaak gemengd met linnen of katoen."
+    },
+    "properties": [
+      { "en": "Natural lustre", "nl": "Natuurlijke glans" },
+      { "en": "Keeps its shape", "nl": "Behoudt zijn vorm" },
+      { "en": "Cool to the touch", "nl": "Koel aanvoelend" }
+    ],
+    "synonyms": ["ramie", "ramee", "nettle", "brandnetel"],
+    "image": "/assets/fibres/ramie.svg"
+  },
+  {
+    "id": "wool",
+    "name": { "en": "Wool", "nl": "Wol" },
+    "type": "animal",
+    "rule": "allowed",
+    "short": { "en": "Warm, breathable and naturally odour-resistant.", "nl": "Warm, ademend en van nature geurwerend." },
+    "description": {
+      "en": "Wool is the fleece of sheep, shorn once a year. It insulates even when damp, regulates temperature and resists odours, so it needs washing less often. Our brands use wool certified to the Responsible Wool Standard (RWS), which protects animal welfare and the land.",
+      "nl": "Wol is de vacht van schapen, die eenmaal per jaar wordt geschoren. Wol isoleert zelfs als het vochtig is, reguleert de temperatuur en gaat geurtjes tegen, zodat je het minder vaak hoeft te wassen. Onze merken gebruiken wol met het Responsible Wool Standard (RWS)-certificaat, dat dierenwelzijn en het land beschermt."
+    },
+    "properties": [
+      { "en": "Insulates when damp", "nl": "Isoleert ook als het vochtig is" },
+      { "en": "Odour-resistant", "nl": "Geurwerend" },
+      { "en": "Air instead of wash", "nl": "Luchten in plaats van wassen" }
+    ],
+    "synonyms": ["wool", "wol", "lambswool", "lamswol", "rws"],
+    "image": "/assets/fibres/wool.svg"
+  },
+  {
+    "id": "merino",
+    "name": { "en": "Merino wool", "nl": "Merinowol" },
+    "type": "animal",
+    "rule": "allowed",
+    "short": { "en": "Fine, soft wool that can be worn next to skin.", "nl": "Fijne, zachte wol die je direct op de huid draagt." },
+    "description": {
+      "en": "Merino wool comes from merino sheep and is much finer than regular wool, so it does not itch. It is light, regulates temperature year-round and resists odours, which makes it ideal for base layers and knitwear.",
+      "nl": "Merinowol komt van merinoschapen en is veel fijner dan gewone wol, waardoor het niet kriebelt. Het is licht, reguleert het hele jaar de temperatuur en gaat geurtjes tegen, ideaal voor basislagen en breiwerk."
+    },
+    "properties": [
+      { "en": "Does not itch", "nl": "Kriebelt niet" },
+      { "en": "Year-round comfort", "nl": "Het hele jaar comfortabel" },
+      { "en": "Lightweight", "nl": "Lichtgewicht" }
+    ],
+    "synonyms": ["merino", "merinowol", "merino wool"],
+    "image": "/assets/fibres/merino.svg"
+  },
+  {
+    "id": "cashmere",
+    "name": { "en": "Cashmere", "nl": "Kasjmier" },
+    "type": "animal",
+    "rule": "allowed",
+    "short": { "en": "Exceptionally soft and warm for its weight.", "nl": "Uitzonderlijk zacht en warm voor zijn gewicht." },
+    "description": {
+      "en": "Cashmere is the fine undercoat of cashmere goats, combed out in spring when the animals moult. One goat gives around 150 grams a year. The fibre is very soft and warm while weighing little. With gentle care, a cashmere sweater lasts for many years.",
+      "nl": "Kasjmier is de fijne ondervacht van kasjmiergeiten, die in het voorjaar wordt uitgekamd wanneer de dieren verharen. Eén geit levert ongeveer 150 gram per jaar. De vezel is zeer zacht en warm en weegt weinig. Met goede zorg gaat een kasjmier trui vele jaren mee."
+    },
+    "properties": [
+      { "en": "Very soft", "nl": "Zeer zacht" },
+      { "en": "Warm yet light", "nl": "Warm en toch licht" },
+      { "en": "Hand wash", "nl": "Handwas" }
+    ],
+    "synonyms": ["cashmere", "kasjmier", "kashmir"],
+    "image": "/assets/fibres/cashmere.svg"
+  },
+  {
+    "id": "alpaca",
+    "name": { "en": "Alpaca", "nl": "Alpaca" },
+    "type": "animal",
+    "rule": "allowed",
+    "short": { "en": "Silky, warm and free of lanolin.", "nl": "Zijdeachtig, warm en vrij van lanoline." },
+    "description": {
+      "en": "Alpaca fibre comes from alpacas in the Andes, shorn once a year. The fibre is hollow, which makes it warmer than sheep's wool, and it contains no lanolin, so it is often suitable for people who react to regular wool.",
+      "nl": "Alpacavezel komt van alpaca's in de Andes, die eenmaal per jaar worden geschoren. De vezel is hol, waardoor hij warmer is dan schapenwol, en bevat geen lanoline, zodat hij vaak geschikt is voor mensen die op gewone wol reageren."
+    },
+    "properties": [
+      { "en": "Lanolin-free", "nl": "Vrij van lanoline" },
+      { "en": "Warmer than wool", "nl": "Warmer dan wol" },
+      { "en": "Silky handle", "nl": "Zijdezacht" }
+    ],
+    "synonyms": ["alpaca", "alpaka"],
+    "image": "/assets/fibres/alpaca.svg"
+  },
+  {
+    "id": "silk",
+    "name": { "en": "Silk", "nl": "Zijde" },
+    "type": "animal",
+    "rule": "allowed",
+    "short": { "en": "Smooth, lustrous and gentle on the skin.", "nl": "Glad, glanzend en zacht voor de huid." },
+    "description": {
+      "en": "Silk is a protein fibre spun by silkworms. It is smooth, strong and has a natural sheen. Silk regulates temperature and is gentle on sensitive skin. Some of our brands use peace silk, where the moth leaves the cocoon before it is processed.",
+      "nl": "Zijde is een eiwitvezel die door zijderupsen wordt gesponnen. Het is glad, sterk en heeft een natuurlijke glans. Zijde reguleert de temperatuur en is zacht voor een gevoelige huid. Sommige van onze merken gebruiken vredeszijde, waarbij de vlinder de cocon verlaat voordat die wordt verwerkt."
+    },
+    "properties": [
+      { "en": "Natural sheen", "nl": "Natuurlijke glans" },
+      { "en": "Temperature regulating", "nl": "Temperatuurregulerend" },
+      { "en": "Gentle on skin", "nl": "Zacht voor de huid" }
+    ],
+    "synonyms": ["silk", "zijde", "zijden", "mulberry"],
+    "image": "/assets/fibres/silk.svg"
+  },
+  {
+    "id": "lyocell",
+    "name": { "en": "Lyocell", "nl": "Lyocell" },
+    "type": "regenerated",
+    "rule": "manual_review",
+    "short": { "en": "Regenerated wood cellulose, reviewed per product.", "nl": "Geregenereerde houtcellulose, per product beoordeeld." },
+    "description": {
+      "en": "Lyocell is made by dissolving wood pulp and spinning it into a fibre in a closed-loop process. It is plant-based but industrially processed. Zand & Zon reviews every product with lyocell manually before it can go live.",
+      "nl": "Lyocell wordt gemaakt door houtpulp op te lossen en in een gesloten proces tot vezel te spinnen. Het is plantaardig, maar industrieel bewerkt. Zand & Zon beoordeelt elk product met lyocell handmatig voordat het online mag."
+    },
+    "properties": [
+      { "en": "Plant-based, industrially processed", "nl": "Plantaardig, industrieel bewerkt" },
+      { "en": "Manual review required", "nl": "Handmatige beoordeling vereist" }
+    ],
+    "synonyms": ["lyocell", "tencel"],
+    "image": "/assets/fibres/lyocell.svg"
+  },
+  {
+    "id": "viscose",
+    "name": { "en": "Viscose", "nl": "Viscose" },
+    "type": "regenerated",
+    "rule": "manual_review",
+    "short": { "en": "Regenerated cellulose, reviewed per product.", "nl": "Geregenereerde cellulose, per product beoordeeld." },
+    "description": {
+      "en": "Viscose is a regenerated cellulose fibre made from wood pulp using chemical solvents. Because the process varies a lot between producers, Zand & Zon reviews every product with viscose manually.",
+      "nl": "Viscose is een geregenereerde cellulosevezel die met chemische oplosmiddelen uit houtpulp wordt gemaakt. Omdat het proces sterk verschilt per producent, beoordeelt Zand & Zon elk product met viscose handmatig."
+    },
+    "properties": [
+      { "en": "Manual review required", "nl": "Handmatige beoordeling vereist" }
+    ],
+    "synonyms": ["viscose", "rayon"],
+    "image": "/assets/fibres/viscose.svg"
+  },
+  {
+    "id": "modal",
+    "name": { "en": "Modal", "nl": "Modal" },
+    "type": "regenerated",
+    "rule": "manual_review",
+    "short": { "en": "Soft regenerated beech cellulose, reviewed per product.", "nl": "Zachte geregenereerde beukencellulose, per product beoordeeld." },
+    "description": {
+      "en": "Modal is a regenerated cellulose fibre, usually from beech wood. It is very soft and drapes well. Zand & Zon reviews every product with modal manually before it can go live.",
+      "nl": "Modal is een geregenereerde cellulosevezel, meestal van beukenhout. Het is erg zacht en valt mooi. Zand & Zon beoordeelt elk product met modal handmatig voordat het online mag."
+    },
+    "properties": [
+      { "en": "Very soft drape", "nl": "Zeer zachte val" },
+      { "en": "Manual review required", "nl": "Handmatige beoordeling vereist" }
+    ],
+    "synonyms": ["modal"],
+    "image": "/assets/fibres/modal.svg"
+  }
+]

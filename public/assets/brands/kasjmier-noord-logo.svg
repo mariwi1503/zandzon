@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <rect width="240" height="240" fill="#CFC3B5"/>
+  <circle cx="120" cy="104" r="58" fill="none" stroke="#4A4F5A" stroke-width="2"/>
+  <text x="120" y="122" text-anchor="middle" font-family="Georgia, serif" font-size="50" fill="#4A4F5A" letter-spacing="2">KN</text>
+  <text x="120" y="200" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#4A4F5A" letter-spacing="4">KASJMIER NOORD</text>
+</svg>

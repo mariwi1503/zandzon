@@ -1,0 +1,37 @@
+{
+  "users": [
+    {
+      "id": "u-emma",
+      "email": "emma@example.com",
+      "password": "demo1234",
+      "firstName": "Emma",
+      "lastName": "de Vries",
+      "phone": "+31 6 12345678",
+      "language": "en",
+      "newsletter": true,
+      "addresses": [
+        {
+          "id": "a-emma-home",
+          "name": "Emma de Vries",
+          "street": "Prinsengracht",
+          "houseNumber": "263",
+          "postcode": "1016 GV",
+          "city": "Amsterdam",
+          "country": "NL",
+          "isDefault": true
+        },
+        {
+          "id": "a-emma-antwerp",
+          "name": "Emma de Vries",
+          "street": "Kloosterstraat",
+          "houseNumber": "45",
+          "postcode": "2000",
+          "city": "Antwerpen",
+          "country": "BE",
+          "isDefault": false
+        }
+      ],
+      "createdAt": "2026-05-20T10:00:00.000Z"
+    }
+  ]
+}

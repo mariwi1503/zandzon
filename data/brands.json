@@ -1,0 +1,217 @@
+[
+  {
+    "id": "b-linnenhuis",
+    "slug": "linnenhuis",
+    "name": "Linnenhuis",
+    "country": "NL",
+    "city": "Haarlem",
+    "logo": "/assets/brands/linnenhuis-logo.svg",
+    "heroImage": "/assets/brands/linnenhuis-hero.svg",
+    "tagline": { "en": "Everyday linen from Flemish flax", "nl": "Dagelijks linnen van Vlaams vlas" },
+    "story": {
+      "en": "Linnenhuis was founded in Haarlem in 2016 by two sisters who could not find a linen shirt that lasted more than one summer. They started working directly with a family weaving mill in Flanders and now make a compact collection of shirts, trousers and dresses that is restocked rather than replaced each season.",
+      "nl": "Linnenhuis werd in 2016 in Haarlem opgericht door twee zussen die geen linnen overhemd konden vinden dat langer dan één zomer meeging. Ze gingen direct samenwerken met een familieweverij in Vlaanderen en maken nu een compacte collectie overhemden, broeken en jurken die elk seizoen wordt aangevuld in plaats van vervangen."
+    },
+    "production": {
+      "en": "Flax is grown and scutched in Normandy and Flanders, woven in Kortrijk and sewn in a small atelier near Porto. Every fabric is garment-washed for softness. Offcuts are turned into napkins and hair ties.",
+      "nl": "Het vlas wordt geteeld en gezwingeld in Normandië en Vlaanderen, geweven in Kortrijk en genaaid in een klein atelier bij Porto. Elke stof wordt na het naaien gewassen voor extra zachtheid. Restjes worden servetten en haarelastiekjes."
+    },
+    "location": { "en": "Studio in Haarlem, the Netherlands", "nl": "Studio in Haarlem, Nederland" },
+    "certifications": [
+      { "certId": "european-flax", "number": "EF-2024-0817", "validUntil": "2027-09-30" },
+      { "certId": "oeko-tex-100", "number": "21.HNL.48291", "validUntil": "2027-03-31" }
+    ],
+    "mainFibres": ["linen"],
+    "shippingDays": [1, 3],
+    "verifiedSince": "2026-03-12",
+    "featured": true
+  },
+  {
+    "id": "b-atelier-wol",
+    "slug": "atelier-wol",
+    "name": "Atelier Wol",
+    "country": "BE",
+    "city": "Gent",
+    "logo": "/assets/brands/atelier-wol-logo.svg",
+    "heroImage": "/assets/brands/atelier-wol-hero.svg",
+    "tagline": { "en": "Knitwear from traceable wool", "nl": "Breiwerk van traceerbare wol" },
+    "story": {
+      "en": "Atelier Wol is a knitwear label from Ghent. Founder Lotte Claes trained as a knitter in Scotland and returned to Belgium to make sweaters and cardigans that can be repaired rather than replaced. Every piece comes with a darning kit.",
+      "nl": "Atelier Wol is een breimerk uit Gent. Oprichter Lotte Claes leerde breien in Schotland en keerde terug naar België om truien en vesten te maken die je kunt repareren in plaats van vervangen. Bij elk stuk hoort een stopset."
+    },
+    "production": {
+      "en": "Wool and merino come from RWS-certified farms in Uruguay and South Africa, spun in Italy and knitted in a family workshop in Ghent on restored flatbed machines.",
+      "nl": "De wol en merino komen van RWS-gecertificeerde boerderijen in Uruguay en Zuid-Afrika, worden in Italië gesponnen en in een familiewerkplaats in Gent gebreid op gerestaureerde vlakbreimachines."
+    },
+    "location": { "en": "Workshop in Ghent, Belgium", "nl": "Werkplaats in Gent, België" },
+    "certifications": [
+      { "certId": "rws", "number": "CU-RWS-886241", "validUntil": "2027-06-30" },
+      { "certId": "oeko-tex-100", "number": "19.BE.20734", "validUntil": "2026-12-31" }
+    ],
+    "mainFibres": ["wool", "merino"],
+    "shippingDays": [2, 4],
+    "verifiedSince": "2026-04-02",
+    "featured": true
+  },
+  {
+    "id": "b-hennep-co",
+    "slug": "hennep-co",
+    "name": "Hennep & Co",
+    "country": "NL",
+    "city": "Utrecht",
+    "logo": "/assets/brands/hennep-co-logo.svg",
+    "heroImage": "/assets/brands/hennep-co-hero.svg",
+    "tagline": { "en": "Hard-wearing hemp basics", "nl": "Slijtvaste basics van hennep" },
+    "story": {
+      "en": "Hennep & Co started as a workwear project for gardeners in Utrecht. The trousers and overshirts proved so durable that they became a full collection of hemp and organic cotton basics for everyday wear.",
+      "nl": "Hennep & Co begon als werkkledingproject voor tuiniers in Utrecht. De broeken en overshirts bleken zo sterk dat er een volledige collectie basics van hennep en biologisch katoen uit voortkwam."
+    },
+    "production": {
+      "en": "Hemp is grown in northern France and blended with GOTS organic cotton in Portugal, where all garments are cut and sewn in a Fair Wear audited factory.",
+      "nl": "De hennep wordt in Noord-Frankrijk geteeld en in Portugal gemengd met GOTS-biologisch katoen, waar alle kledingstukken worden gesneden en genaaid in een door Fair Wear gecontroleerde fabriek."
+    },
+    "location": { "en": "Studio in Utrecht, the Netherlands", "nl": "Studio in Utrecht, Nederland" },
+    "certifications": [
+      { "certId": "gots", "number": "CU-GOTS-1029384", "validUntil": "2027-05-31" },
+      { "certId": "fair-wear", "number": "FWF-MBR-2231", "validUntil": "2027-12-31" }
+    ],
+    "mainFibres": ["hemp", "organic-cotton"],
+    "shippingDays": [2, 3],
+    "verifiedSince": "2026-02-20",
+    "featured": true
+  },
+  {
+    "id": "b-seda-lisboa",
+    "slug": "seda-lisboa",
+    "name": "Seda Lisboa",
+    "country": "PT",
+    "city": "Lisbon",
+    "logo": "/assets/brands/seda-lisboa-logo.svg",
+    "heroImage": "/assets/brands/seda-lisboa-hero.svg",
+    "tagline": { "en": "Washable silk for everyday", "nl": "Wasbare zijde voor elke dag" },
+    "story": {
+      "en": "Seda Lisboa makes silk you can actually wear: sand-washed, machine-washable on a gentle cycle and cut in relaxed shapes. The studio sits above a former tram depot in Lisbon.",
+      "nl": "Seda Lisboa maakt zijde die je echt draagt: zandgewassen, wasbaar op een fijnwasprogramma en in ontspannen modellen. De studio zit boven een voormalig tramdepot in Lissabon."
+    },
+    "production": {
+      "en": "Mulberry and peace silk are woven in Como, then sand-washed and sewn in Lisbon. Silk-linen blends use Portuguese-woven European Flax linen.",
+      "nl": "Moerbei- en vredeszijde worden in Como geweven en daarna in Lissabon zandgewassen en genaaid. De zijde-linnenmixen gebruiken in Portugal geweven European Flax-linnen."
+    },
+    "location": { "en": "Studio in Lisbon, Portugal", "nl": "Studio in Lissabon, Portugal" },
+    "certifications": [
+      { "certId": "oeko-tex-100", "number": "22.PT.66120", "validUntil": "2027-08-31" }
+    ],
+    "mainFibres": ["silk", "linen"],
+    "shippingDays": [3, 5],
+    "verifiedSince": "2026-05-15",
+    "featured": true
+  },
+  {
+    "id": "b-kasjmier-noord",
+    "slug": "kasjmier-noord",
+    "name": "Kasjmier Noord",
+    "country": "NL",
+    "city": "Groningen",
+    "logo": "/assets/brands/kasjmier-noord-logo.svg",
+    "heroImage": "/assets/brands/kasjmier-noord-hero.svg",
+    "tagline": { "en": "Cashmere made to be mended", "nl": "Kasjmier gemaakt om te herstellen" },
+    "story": {
+      "en": "Kasjmier Noord was founded in Groningen with one idea: buy fewer, warmer things. The brand makes a small range of cashmere sweaters, beanies and scarves and offers free repairs for the life of every piece.",
+      "nl": "Kasjmier Noord werd opgericht in Groningen met één idee: koop minder, warmere dingen. Het merk maakt een kleine collectie kasjmier truien, mutsen en sjaals en biedt gratis reparaties zolang het stuk meegaat."
+    },
+    "production": {
+      "en": "Cashmere is sourced from herder cooperatives in Inner Mongolia and spun and knitted in a Fair Wear audited mill in Scotland.",
+      "nl": "Het kasjmier komt van herderscoöperaties in Binnen-Mongolië en wordt gesponnen en gebreid in een door Fair Wear gecontroleerde spinnerij in Schotland."
+    },
+    "location": { "en": "Studio in Groningen, the Netherlands", "nl": "Studio in Groningen, Nederland" },
+    "certifications": [
+      { "certId": "fair-wear", "number": "FWF-MBR-3108", "validUntil": "2027-12-31" },
+      { "certId": "oeko-tex-100", "number": "20.NL.37719", "validUntil": "2027-02-28" }
+    ],
+    "mainFibres": ["cashmere"],
+    "shippingDays": [2, 4],
+    "verifiedSince": "2026-03-28",
+    "featured": true
+  },
+  {
+    "id": "b-boomwol-studio",
+    "slug": "boomwol-studio",
+    "name": "Boomwol Studio",
+    "country": "BE",
+    "city": "Antwerp",
+    "logo": "/assets/brands/boomwol-studio-logo.svg",
+    "heroImage": "/assets/brands/boomwol-studio-hero.svg",
+    "tagline": { "en": "Organic cotton for sensitive skin", "nl": "Biologisch katoen voor een gevoelige huid" },
+    "story": {
+      "en": "Boomwol is the old Dutch word for cotton. The Antwerp studio makes T-shirts, loungewear and pyjamas in organic cotton without optical brighteners or softeners, designed for people with sensitive skin and eczema.",
+      "nl": "Boomwol is het oude Nederlandse woord voor katoen. De Antwerpse studio maakt T-shirts, loungewear en pyjama's van biologisch katoen zonder optische witmakers of verzachters, ontworpen voor mensen met een gevoelige huid en eczeem."
+    },
+    "production": {
+      "en": "GOTS organic cotton from India and Turkey is knitted, dyed with low-impact dyes and sewn in Portugal. All labels are printed instead of stitched to avoid itching.",
+      "nl": "GOTS-biologisch katoen uit India en Turkije wordt in Portugal gebreid, met milieuvriendelijke kleurstoffen geverfd en genaaid. Alle labels zijn geprint in plaats van genaaid om jeuk te voorkomen."
+    },
+    "location": { "en": "Studio in Antwerp, Belgium", "nl": "Studio in Antwerpen, België" },
+    "certifications": [
+      { "certId": "gots", "number": "CU-GOTS-2210457", "validUntil": "2027-04-30" },
+      { "certId": "fair-wear", "number": "FWF-MBR-2984", "validUntil": "2027-12-31" },
+      { "certId": "oeko-tex-100", "number": "23.BE.11802", "validUntil": "2027-10-31" }
+    ],
+    "mainFibres": ["organic-cotton"],
+    "shippingDays": [1, 2],
+    "verifiedSince": "2026-01-30",
+    "featured": false
+  },
+  {
+    "id": "b-ramie-atelier",
+    "slug": "ramie-atelier",
+    "name": "Ramie Atelier",
+    "country": "FR",
+    "city": "Lyon",
+    "logo": "/assets/brands/ramie-atelier-logo.svg",
+    "heroImage": "/assets/brands/ramie-atelier-hero.svg",
+    "tagline": { "en": "Crisp plant fibres, tailored", "nl": "Frisse plantenvezels, op maat gesneden" },
+    "story": {
+      "en": "Ramie Atelier is a small tailoring studio in Lyon that works with ramie, linen and hemp. Its blazers, trousers and shirts are unlined so they breathe, and cut to be worn on warm days in the city.",
+      "nl": "Ramie Atelier is een kleine kleermakersstudio in Lyon die werkt met ramee, linnen en hennep. De blazers, broeken en overhemden zijn ongevoerd zodat ze ademen, en gesneden voor warme dagen in de stad."
+    },
+    "production": {
+      "en": "Ramie and linen are woven in northern Italy and France. All garments are made in the Lyon atelier in runs of 30 to 60 pieces.",
+      "nl": "Ramee en linnen worden in Noord-Italië en Frankrijk geweven. Alle kledingstukken worden in het atelier in Lyon gemaakt in series van 30 tot 60 stuks."
+    },
+    "location": { "en": "Atelier in Lyon, France", "nl": "Atelier in Lyon, Frankrijk" },
+    "certifications": [
+      { "certId": "european-flax", "number": "EF-2023-0521", "validUntil": "2027-01-31" },
+      { "certId": "oeko-tex-100", "number": "18.FR.55093", "validUntil": "2027-07-31" }
+    ],
+    "mainFibres": ["ramie", "linen"],
+    "shippingDays": [3, 4],
+    "verifiedSince": "2026-06-10",
+    "featured": true
+  },
+  {
+    "id": "b-alpaca-andes",
+    "slug": "alpaca-andes",
+    "name": "Alpaca Andes",
+    "country": "NL",
+    "city": "Amsterdam",
+    "logo": "/assets/brands/alpaca-andes-logo.svg",
+    "heroImage": "/assets/brands/alpaca-andes-hero.svg",
+    "tagline": { "en": "Alpaca knits, made with Andean cooperatives", "nl": "Alpaca breiwerk, gemaakt met coöperaties in de Andes" },
+    "story": {
+      "en": "Alpaca Andes is an Amsterdam brand that works with two knitting cooperatives near Arequipa, Peru. The cooperatives set their own prices and the brand publishes what each knitter earns per piece.",
+      "nl": "Alpaca Andes is een Amsterdams merk dat samenwerkt met twee breicoöperaties bij Arequipa, Peru. De coöperaties bepalen zelf hun prijzen en het merk publiceert wat elke breister per stuk verdient."
+    },
+    "production": {
+      "en": "Baby alpaca is sheared once a year, sorted by hand and spun in Arequipa. Pieces are knitted by hand or on hand-operated machines by cooperative members.",
+      "nl": "Baby alpaca wordt eenmaal per jaar geschoren, met de hand gesorteerd en in Arequipa gesponnen. De stukken worden met de hand of op handbediende machines gebreid door leden van de coöperatie."
+    },
+    "location": { "en": "Office in Amsterdam, made in Arequipa, Peru", "nl": "Kantoor in Amsterdam, gemaakt in Arequipa, Peru" },
+    "certifications": [
+      { "certId": "fair-wear", "number": "FWF-MBR-3355", "validUntil": "2027-12-31" }
+    ],
+    "mainFibres": ["alpaca"],
+    "shippingDays": [3, 5],
+    "verifiedSince": "2026-07-01",
+    "featured": false
+  }
+]

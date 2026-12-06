@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <rect width="240" height="240" fill="#D8C1A0"/>
+  <circle cx="120" cy="104" r="58" fill="none" stroke="#5B3B2C" stroke-width="2"/>
+  <text x="120" y="122" text-anchor="middle" font-family="Georgia, serif" font-size="50" fill="#5B3B2C" letter-spacing="2">AA</text>
+  <text x="120" y="200" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#5B3B2C" letter-spacing="4">ALPACA ANDES</text>
+</svg>

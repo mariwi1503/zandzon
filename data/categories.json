@@ -1,0 +1,16 @@
+[
+  { "id": "shirts", "name": { "en": "Shirts & blouses", "nl": "Overhemden & blouses" }, "genders": ["women", "men"], "synonyms": ["shirt", "shirts", "blouse", "blouses", "overhemd", "overhemden", "hemd"] },
+  { "id": "t-shirts", "name": { "en": "T-shirts & tops", "nl": "T-shirts & tops" }, "genders": ["women", "men"], "synonyms": ["t-shirt", "tshirt", "tee", "top", "tops", "shirtje"] },
+  { "id": "knitwear", "name": { "en": "Knitwear", "nl": "Truien" }, "genders": ["women", "men"], "synonyms": ["knit", "knitwear", "sweater", "jumper", "pullover", "trui", "truien", "gebreid"] },
+  { "id": "cardigans", "name": { "en": "Cardigans", "nl": "Vesten" }, "genders": ["women", "men"], "synonyms": ["cardigan", "vest", "vesten"] },
+  { "id": "trousers", "name": { "en": "Trousers", "nl": "Broeken" }, "genders": ["women", "men"], "synonyms": ["trousers", "pants", "chino", "chinos", "broek", "broeken", "pantalon"] },
+  { "id": "shorts", "name": { "en": "Shorts", "nl": "Korte broeken" }, "genders": ["women", "men"], "synonyms": ["shorts", "short", "korte broek"] },
+  { "id": "dresses", "name": { "en": "Dresses", "nl": "Jurken" }, "genders": ["women"], "synonyms": ["dress", "dresses", "jurk", "jurken"] },
+  { "id": "skirts", "name": { "en": "Skirts", "nl": "Rokken" }, "genders": ["women"], "synonyms": ["skirt", "skirts", "rok", "rokken"] },
+  { "id": "jumpsuits", "name": { "en": "Jumpsuits", "nl": "Jumpsuits" }, "genders": ["women"], "synonyms": ["jumpsuit", "overall", "playsuit"] },
+  { "id": "outerwear", "name": { "en": "Coats & jackets", "nl": "Jassen" }, "genders": ["women", "men"], "synonyms": ["coat", "coats", "jacket", "jackets", "jas", "jassen", "outerwear", "overshirt"] },
+  { "id": "blazers", "name": { "en": "Blazers", "nl": "Blazers" }, "genders": ["women", "men"], "synonyms": ["blazer", "blazers", "colbert", "jasje"] },
+  { "id": "loungewear", "name": { "en": "Loungewear", "nl": "Loungewear" }, "genders": ["women", "men"], "synonyms": ["lounge", "loungewear", "joggers", "hoodie", "sweatshirt", "trui"] },
+  { "id": "sleepwear", "name": { "en": "Pyjamas & sleepwear", "nl": "Pyjama's & nachtkleding" }, "genders": ["women", "men"], "synonyms": ["pyjama", "pyjamas", "pajama", "sleepwear", "nachtkleding", "nachthemd"] },
+  { "id": "accessories", "name": { "en": "Scarves & accessories", "nl": "Sjaals & accessoires" }, "genders": ["women", "men"], "synonyms": ["scarf", "scarves", "sjaal", "sjaals", "beanie", "muts", "accessories", "accessoires"] }
+]
