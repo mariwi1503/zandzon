@@ -75,7 +75,7 @@ export function ProductListing({ query, hideFacets = [] }: { query: api.ProductQ
         <div className="sticky top-24 max-h-[calc(100vh-7rem)] overflow-auto pb-8 pr-2">{panel}</div>
       </aside>
       <div>
-        <div className="sticky top-16 z-30 -mx-4 mb-4 flex items-center gap-2 border-b border-linen-300 bg-linen/95 px-4 py-2 backdrop-blur md:top-[72px] md:-mx-8 md:px-8 lg:static lg:mx-0 lg:border-0 lg:bg-transparent lg:px-0 lg:py-0">
+        <div className="sticky top-14 z-30 -mx-4 mb-4 flex items-center gap-2 border-b border-linen-300 bg-linen/95 px-4 py-2 backdrop-blur md:top-[72px] md:-mx-8 md:px-8 lg:static lg:mx-0 lg:border-0 lg:bg-transparent lg:px-0 lg:py-0">
           <button onClick={() => setDrawer(true)} className="btn btn-outline h-10 min-h-0 px-4 lg:hidden">
             <FilterIcon size={18} /> {t("plp.filter")} {activeCount > 0 && <span className="grid h-5 min-w-5 place-items-center rounded-full bg-forest px-1 text-[10px] text-linen">{activeCount}</span>}
           </button>

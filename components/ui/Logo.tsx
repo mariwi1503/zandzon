@@ -11,11 +11,11 @@ export function LogoMark({ size = 32, tone = "forest" }: { size?: number; tone?:
 
 export function Logo({ tone = "forest", compact = false }: { tone?: "forest" | "linen"; compact?: boolean }) {
   return (
-    <span className={`inline-flex items-center ${compact ? "gap-2" : "gap-2.5"}`}>
-      <LogoMark size={compact ? 28 : 34} tone={tone} />
+    <span className={`inline-flex items-center ${compact ? "gap-2" : "gap-3"}`}>
+      <LogoMark size={compact ? 26 : 34} tone={tone} />
       <span
-        className={`whitespace-nowrap font-serif ${compact ? "text-[14px] tracking-[0.2em]" : "text-lg tracking-[0.32em]"} ${tone === "forest" ? "text-forest" : "text-linen"}`}
-        style={{ fontWeight: 500 }}
+        className={`whitespace-nowrap font-serif leading-none ${compact ? "text-[17px] tracking-[0.18em]" : "text-[22px] tracking-[0.24em] xl:text-2xl"} ${tone === "forest" ? "text-forest" : "text-linen"}`}
+        style={{ fontWeight: 700 }}
       >
         ZAND &amp; ZON
       </span>

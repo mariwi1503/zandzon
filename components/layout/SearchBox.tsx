@@ -8,7 +8,7 @@ import { formatMoney } from "@/lib/format";
 import { navigate as goHref } from "@/lib/router";
 import { ClockIcon, CloseIcon, SearchIcon } from "@/components/ui/icons";
 
-export function SearchBox({ autoFocus = false, onDone }: { autoFocus?: boolean; onDone?: () => void }) {
+export function SearchBox({ autoFocus = false, compact = false, onDone }: { autoFocus?: boolean; compact?: boolean; onDone?: () => void }) {
   useStoreVersion();
   const { t, tl, href, navigate, route } = useApp();
   const [q, setQ] = useState(route.path === "/search" ? (route.query.get("q") ?? "") : "");
@@ -95,7 +95,7 @@ export function SearchBox({ autoFocus = false, onDone }: { autoFocus?: boolean; 
         <label htmlFor={`${listId}-input`} className="sr-only">
           {t("search.label")}
         </label>
-        <div className="flex h-11 items-center border border-linen-300 bg-linen-50 focus-within:border-forest">
+        <div className={`flex items-center border border-linen-300 bg-white/75 transition-colors hover:border-forest/40 focus-within:border-forest focus-within:bg-linen-50 ${compact ? "h-9" : "h-10 md:h-11"}`}>
           <SearchIcon className="ml-3 shrink-0 text-muted" size={18} />
           <input
             ref={inputRef}

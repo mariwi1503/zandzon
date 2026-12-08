@@ -52,7 +52,7 @@ export function WishlistButton({ product, className = "" }: { product: Product; 
       }}
       aria-pressed={saved}
       aria-label={saved ? t("card.unsave", { name: tl(product.name) }) : t("card.save", { name: tl(product.name) })}
-      className={`grid h-10 w-10 place-items-center rounded-full bg-linen-50/90 backdrop-blur transition hover:bg-linen-50 ${saved ? "text-terracotta" : "text-forest"} ${className}`}
+      className={`grid h-10 w-10 place-items-center rounded-full bg-linen-50/90 shadow-sm backdrop-blur transition hover:scale-105 hover:bg-linen-50 ${saved ? "text-terracotta" : "text-forest"} ${className}`}
     >
       <HeartIcon filled={saved} size={19} />
     </button>
@@ -66,6 +66,9 @@ export function ProductCard({ product, priority = false }: { product: Product; p
   const fibreName = useFibreName();
   const soldOut = isSoldOut(product);
   const low = isLowStock(product);
+  const colours = Array.from(new Set(product.variants.map((v) => v.colour)))
+    .map((id) => catalog.colours.find((c) => c.id === id))
+    .filter((c): c is NonNullable<typeof c> => !!c);
   return (
     <article className="group relative">
       <a href={href(`/p/${product.slug}`)} className="block focus-visible:outline-offset-4">
@@ -96,7 +99,17 @@ export function ProductCard({ product, priority = false }: { product: Product; p
         <div className="mt-3 space-y-0.5 pr-1">
           <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted">{brand?.name}</p>
           <h3 className="font-sans text-[15px] font-normal leading-snug tracking-normal">{tl(product.name)}</h3>
-          <Price price={product.price} compareAt={product.compareAtPrice} className="text-[15px] font-medium" />
+          <div className="flex items-center justify-between gap-2 pt-0.5">
+            <Price price={product.price} compareAt={product.compareAtPrice} className="text-[15px] font-medium" />
+            {colours.length > 1 && (
+              <span className="flex shrink-0 items-center gap-1" aria-label={t("card.colours", { count: colours.length })}>
+                {colours.slice(0, 4).map((c) => (
+                  <span key={c.id} className="h-2.5 w-2.5 rounded-full border border-forest/20" style={{ backgroundColor: c.hex }} title={tl(c.name)} />
+                ))}
+                {colours.length > 4 && <span className="text-[10px] text-muted">+{colours.length - 4}</span>}
+              </span>
+            )}
+          </div>
           <p className="pt-1 text-xs text-gold-700">{primaryFibreLabel(product, fibreName)}</p>
         </div>
       </a>
@@ -136,17 +149,25 @@ export function Carousel({ products, label }: { products: Product[]; label: stri
   const scroll = (dir: number) => ref.current?.scrollBy({ left: dir * ref.current.clientWidth * 0.8, behavior: "smooth" });
   return (
     <div className="relative">
-      <div className="absolute -top-14 right-0 hidden gap-2 md:flex">
-        <button onClick={() => scroll(-1)} className="grid h-10 w-10 place-items-center border border-forest/20 hover:border-forest" aria-label={`${t("home.prev")}: ${label}`}>
-          <ChevronLeft />
-        </button>
-        <button onClick={() => scroll(1)} className="grid h-10 w-10 place-items-center border border-forest/20 hover:border-forest" aria-label={`${t("home.next")}: ${label}`}>
-          <ChevronRight />
-        </button>
-      </div>
-      <div ref={ref} className="no-scrollbar -mx-4 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 md:mx-0 md:gap-5 md:px-0" role="list" aria-label={label}>
+      <button
+        type="button"
+        onClick={() => scroll(-1)}
+        className="absolute left-2 top-[38%] z-10 hidden h-10 w-10 -translate-y-1/2 place-items-center border border-linen-300 bg-linen-50/90 shadow-sm backdrop-blur transition hover:border-forest hover:bg-linen-50 md:grid"
+        aria-label={`${t("home.prev")}: ${label}`}
+      >
+        <ChevronLeft />
+      </button>
+      <button
+        type="button"
+        onClick={() => scroll(1)}
+        className="absolute right-2 top-[38%] z-10 hidden h-10 w-10 -translate-y-1/2 place-items-center border border-linen-300 bg-linen-50/90 shadow-sm backdrop-blur transition hover:border-forest hover:bg-linen-50 md:grid"
+        aria-label={`${t("home.next")}: ${label}`}
+      >
+        <ChevronRight />
+      </button>
+      <div ref={ref} className="no-scrollbar flex snap-x snap-mandatory gap-3 overflow-x-auto md:gap-5" role="list" aria-label={label}>
         {products.map((p) => (
-          <div key={p.id} role="listitem" className="w-[46%] shrink-0 snap-start md:w-[31%] lg:w-[23.5%]">
+          <div key={p.id} role="listitem" className="w-[44%] shrink-0 snap-start md:w-[31%] lg:w-[23.5%]">
             <ProductCard product={p} />
           </div>
         ))}

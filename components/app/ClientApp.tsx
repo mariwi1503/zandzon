@@ -7,7 +7,8 @@ import { installRouter, parseHash, useHash } from "@/lib/router";
 import { makeT } from "@/lib/i18n";
 import type { Lang } from "@/lib/types";
 import { AppProvider, useApp, type ConfirmRequest, type Toast, type UI } from "./context";
-import { Header } from "@/components/layout/Header";
+import { Header, LangSwitch } from "@/components/layout/Header";
+import { SearchBox } from "@/components/layout/SearchBox";
 import { Footer } from "@/components/layout/Footer";
 import { ConfirmDialog, CookieBanner, MiniCart, Toasts } from "@/components/layout/Overlays";
 import { Routes } from "./Routes";
@@ -17,7 +18,14 @@ function DemoStrip() {
   const { t, persistent } = useApp();
   return (
     <>
-      <div className="bg-forest px-4 py-1.5 text-center text-[11px] font-medium uppercase tracking-[0.18em] text-gold">{t("demo.strip")}</div>
+      <div className="bg-forest text-linen">
+        <div className="relative mx-auto flex max-w-[1440px] items-center justify-between gap-3 px-3 py-1.5 md:justify-center md:px-8 xl:px-12">
+          <p className="min-w-0 truncate text-[10px] font-medium uppercase tracking-[0.14em] text-gold md:text-[11px] md:tracking-[0.18em]">
+            {t("demo.strip")}
+          </p>
+          <LangSwitch className="md:absolute md:right-8 xl:right-12" />
+        </div>
+      </div>
       {!persistent && <div className="bg-terracotta px-4 py-2 text-center text-xs text-linen">{t("demo.storageOff")}</div>}
     </>
   );
@@ -44,6 +52,11 @@ function Shell({ miniCartOpen, setMiniCartOpen, cookieSettings, setCookieSetting
       </a>
       <DemoStrip />
       {!minimal && <Header />}
+      {!minimal && route.path !== "/checkout" && (
+        <div className="border-b border-linen-300 bg-linen px-3 py-1.5 md:hidden">
+          <SearchBox compact />
+        </div>
+      )}
       <main id="main" tabIndex={-1} className="min-h-[60vh] outline-none">
         <Routes />
       </main>
