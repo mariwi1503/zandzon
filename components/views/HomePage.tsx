@@ -313,7 +313,7 @@ export function HomePage() {
                 <A key={b.id} to={`/b/${b.slug}`} className="group flex flex-col border border-linen-300 border-t-2 border-t-gold bg-linen-50 transition-colors hover:border-forest/40">
                   <div className="aspect-[16/9] overflow-hidden bg-linen-200">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={b.heroImage} alt="" loading="lazy" className="h-full w-full object-cover transition duration-700 group-hover:scale-105" />
+                    <img src={b.heroImage} alt={b.heroPhoto?.alt ?? ""} loading="lazy" className="h-full w-full object-cover transition duration-700 group-hover:scale-105" />
                   </div>
                   <div className="flex flex-1 flex-col p-4 md:p-5">
                     <div className="flex items-center gap-3">

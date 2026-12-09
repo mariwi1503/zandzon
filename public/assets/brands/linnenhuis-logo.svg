@@ -1,6 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
-  <rect width="240" height="240" fill="#D9CBB0"/>
-  <circle cx="120" cy="104" r="58" fill="none" stroke="#6F7D63" stroke-width="2"/>
-  <text x="120" y="122" text-anchor="middle" font-family="Georgia, serif" font-size="50" fill="#6F7D63" letter-spacing="2">L</text>
-  <text x="120" y="200" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#6F7D63" letter-spacing="4">LINNENHUIS</text>
+  <rect width="240" height="240" fill="#F1EADB"/>
+  
+  <g transform="translate(120 82)">
+    <path d="M0 18 C2 34 -2 48 0 62" stroke="#2F3B32" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <path d="M0 44 C8 38 16 38 22 40 C16 46 8 48 0 44 Z" fill="#6F7D63"/>
+    <ellipse cx="0" cy="-17" rx="10" ry="17" fill="#6B7FA6" opacity="0.92" transform="rotate(0)"/><ellipse cx="0" cy="-17" rx="10" ry="17" fill="#6B7FA6" opacity="0.92" transform="rotate(72)"/><ellipse cx="0" cy="-17" rx="10" ry="17" fill="#6B7FA6" opacity="0.92" transform="rotate(144)"/><ellipse cx="0" cy="-17" rx="10" ry="17" fill="#6B7FA6" opacity="0.92" transform="rotate(216)"/><ellipse cx="0" cy="-17" rx="10" ry="17" fill="#6B7FA6" opacity="0.92" transform="rotate(288)"/>
+    <line x1="0" y1="-4" x2="0" y2="-22" stroke="#F1EADB" stroke-width="0.9" opacity="0.7" transform="rotate(0)"/><line x1="0" y1="-4" x2="0" y2="-22" stroke="#F1EADB" stroke-width="0.9" opacity="0.7" transform="rotate(72)"/><line x1="0" y1="-4" x2="0" y2="-22" stroke="#F1EADB" stroke-width="0.9" opacity="0.7" transform="rotate(144)"/><line x1="0" y1="-4" x2="0" y2="-22" stroke="#F1EADB" stroke-width="0.9" opacity="0.7" transform="rotate(216)"/><line x1="0" y1="-4" x2="0" y2="-22" stroke="#F1EADB" stroke-width="0.9" opacity="0.7" transform="rotate(288)"/>
+    <circle r="5" fill="#E2C46E"/>
+  </g>
+  <text x="120" y="182" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="400" font-style="normal" letter-spacing="0" fill="#2F3B32">Linnenhuis</text>
+  <text x="121.5" y="206" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" font-weight="400" font-style="normal" letter-spacing="3" fill="#6F7D63">HAARLEM · SINDS 2016</text>
 </svg>

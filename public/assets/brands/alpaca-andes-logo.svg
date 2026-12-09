@@ -1,6 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
-  <rect width="240" height="240" fill="#D8C1A0"/>
-  <circle cx="120" cy="104" r="58" fill="none" stroke="#5B3B2C" stroke-width="2"/>
-  <text x="120" y="122" text-anchor="middle" font-family="Georgia, serif" font-size="50" fill="#5B3B2C" letter-spacing="2">AA</text>
-  <text x="120" y="200" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#5B3B2C" letter-spacing="4">ALPACA ANDES</text>
+  <rect width="240" height="240" fill="#5B3B2C"/>
+  
+  <g transform="translate(120 98)">
+    <circle cx="26" cy="-40" r="14" fill="#D9A15B"/>
+    <path d="M-62 20 L-22 -34 L4 2 L26 -22 L62 20 Z" fill="#E8D6BC"/>
+    <path d="M-22 -34 L-32 -21 L-25 -24 L-19 -18 L-13 -22 Z" fill="#FFFFFF"/>
+    <path d="M26 -22 L18 -13 L24 -15 L29 -10 L33 -14 Z" fill="#FFFFFF"/>
+    <path d="M-62 20 L-38 4 L-20 14 L0 6 L22 16 L40 8 L62 20 Z" fill="#A0704C"/>
+  </g>
+  <text x="123.5" y="168" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="300" font-style="normal" letter-spacing="7" fill="#E8D6BC">ALPACA</text>
+  <text x="126" y="194" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" font-style="normal" letter-spacing="12" fill="#D8C1A0">ANDES</text>
 </svg>

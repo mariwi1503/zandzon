@@ -1,6 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
-  <rect width="240" height="240" fill="#E1D7C2"/>
-  <circle cx="120" cy="104" r="58" fill="none" stroke="#5C5A4C" stroke-width="2"/>
-  <text x="120" y="122" text-anchor="middle" font-family="Georgia, serif" font-size="50" fill="#5C5A4C" letter-spacing="2">RA</text>
-  <text x="120" y="200" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#5C5A4C" letter-spacing="4">RAMIE ATELIER</text>
+  <rect width="240" height="240" fill="#E5DCC8"/>
+  
+  <g transform="translate(120 82)">
+    <rect x="-46" y="-46" width="92" height="92" fill="none" stroke="#3D3B32" stroke-width="1.5"/>
+    <rect x="-40" y="-40" width="80" height="80" fill="none" stroke="#3D3B32" stroke-width="1.2" stroke-dasharray="5 4"/>
+    <text x="0.5" y="16" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="400" font-style="normal" letter-spacing="1" fill="#3D3B32">RA</text>
+    <line x1="-54" y1="34" x2="54" y2="-34" stroke="#A0704C" stroke-width="2" stroke-linecap="round"/>
+    <ellipse cx="49" cy="-31" rx="3.2" ry="1.2" fill="#E5DCC8" transform="rotate(-32 49 -31)"/>
+  </g>
+  <text x="122" y="178" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" font-style="normal" letter-spacing="4" fill="#3D3B32">RAMIE ATELIER</text>
+  <text x="122" y="202" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9" font-weight="400" font-style="normal" letter-spacing="4" fill="#7A705C">TAILLEUR · LYON</text>
 </svg>

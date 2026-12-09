@@ -1,6 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
-  <rect width="240" height="240" fill="#B6AE86"/>
-  <circle cx="120" cy="104" r="58" fill="none" stroke="#3F4734" stroke-width="2"/>
-  <text x="120" y="122" text-anchor="middle" font-family="Georgia, serif" font-size="50" fill="#3F4734" letter-spacing="2">HC</text>
-  <text x="120" y="200" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#3F4734" letter-spacing="4">HENNEP &amp; CO</text>
+  <rect width="240" height="240" fill="#4A5238"/>
+  
+  <g transform="translate(120 106) scale(1.35)">
+    <line x1="0" y1="0" x2="0" y2="16" stroke="#D9D2B0" stroke-width="3" stroke-linecap="round"/>
+    <path d="M0 0 C7.36 -16.099999999999998 5.52 -36.800000000000004 0 -46 C-5.52 -36.800000000000004 -7.36 -16.099999999999998 0 0 Z" fill="#D9D2B0" transform="rotate(0)"/><path d="M0 0 C6.08 -13.299999999999999 4.56 -30.400000000000002 0 -38 C-4.56 -30.400000000000002 -6.08 -13.299999999999999 0 0 Z" fill="#D9D2B0" transform="rotate(-26)"/><path d="M0 0 C6.08 -13.299999999999999 4.56 -30.400000000000002 0 -38 C-4.56 -30.400000000000002 -6.08 -13.299999999999999 0 0 Z" fill="#D9D2B0" transform="rotate(26)"/><path d="M0 0 C4.48 -9.799999999999999 3.36 -22.400000000000002 0 -28 C-3.36 -22.400000000000002 -4.48 -9.799999999999999 0 0 Z" fill="#D9D2B0" transform="rotate(-52)"/><path d="M0 0 C4.48 -9.799999999999999 3.36 -22.400000000000002 0 -28 C-3.36 -22.400000000000002 -4.48 -9.799999999999999 0 0 Z" fill="#D9D2B0" transform="rotate(52)"/><path d="M0 0 C2.88 -6.3 2.16 -14.4 0 -18 C-2.16 -14.4 -2.88 -6.3 0 0 Z" fill="#D9D2B0" transform="rotate(-78)"/><path d="M0 0 C2.88 -6.3 2.16 -14.4 0 -18 C-2.16 -14.4 -2.88 -6.3 0 0 Z" fill="#D9D2B0" transform="rotate(78)"/>
+  </g>
+  <line x1="40" y1="148" x2="200" y2="148" stroke="#D9D2B0" stroke-width="1" opacity="0.5"/>
+  <text x="121" y="180" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="25" font-weight="700" font-style="normal" letter-spacing="2" fill="#D9D2B0">HENNEP &amp; CO</text>
+  <text x="121.5" y="204" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9" font-weight="400" font-style="normal" letter-spacing="3" fill="#B6AE86">WERKKLEDING · UTRECHT</text>
 </svg>

@@ -6,7 +6,8 @@
     "country": "NL",
     "city": "Haarlem",
     "logo": "/assets/brands/linnenhuis-logo.svg",
-    "heroImage": "/assets/brands/linnenhuis-hero.svg",
+    "heroImage": "/assets/brands/linnenhuis-hero.jpg",
+    "heroPhoto": {"source": "Unsplash", "photo": "https://unsplash.com/photos/mwa_nzFpnJw", "photographer": "Thom Bradley", "profile": null, "alt": "Clothing racks with neutral-toned garments in a bright studio"},
     "tagline": { "en": "Everyday linen from Flemish flax", "nl": "Dagelijks linnen van Vlaams vlas" },
     "story": {
       "en": "Linnenhuis was founded in Haarlem in 2016 by two sisters who could not find a linen shirt that lasted more than one summer. They started working directly with a family weaving mill in Flanders and now make a compact collection of shirts, trousers and dresses that is restocked rather than replaced each season.",
@@ -33,7 +34,8 @@
     "country": "BE",
     "city": "Gent",
     "logo": "/assets/brands/atelier-wol-logo.svg",
-    "heroImage": "/assets/brands/atelier-wol-hero.svg",
+    "heroImage": "/assets/brands/atelier-wol-hero.jpg",
+    "heroPhoto": {"source": "Unsplash", "photo": "https://unsplash.com/photos/TVzXR7USygU", "photographer": "towel.studio", "profile": null, "alt": "Close-up of an industrial knitting machine at work"},
     "tagline": { "en": "Knitwear from traceable wool", "nl": "Breiwerk van traceerbare wol" },
     "story": {
       "en": "Atelier Wol is a knitwear label from Ghent. Founder Lotte Claes trained as a knitter in Scotland and returned to Belgium to make sweaters and cardigans that can be repaired rather than replaced. Every piece comes with a darning kit.",
@@ -60,7 +62,8 @@
     "country": "NL",
     "city": "Utrecht",
     "logo": "/assets/brands/hennep-co-logo.svg",
-    "heroImage": "/assets/brands/hennep-co-hero.svg",
+    "heroImage": "/assets/brands/hennep-co-hero.jpg",
+    "heroPhoto": {"source": "Unsplash", "photo": "https://unsplash.com/photos/KBE_Bvq1U30", "photographer": "Suad Kamardeen", "profile": null, "alt": "Jackets hanging on wall hooks"},
     "tagline": { "en": "Hard-wearing hemp basics", "nl": "Slijtvaste basics van hennep" },
     "story": {
       "en": "Hennep & Co started as a workwear project for gardeners in Utrecht. The trousers and overshirts proved so durable that they became a full collection of hemp and organic cotton basics for everyday wear.",
@@ -87,7 +90,8 @@
     "country": "PT",
     "city": "Lisbon",
     "logo": "/assets/brands/seda-lisboa-logo.svg",
-    "heroImage": "/assets/brands/seda-lisboa-hero.svg",
+    "heroImage": "/assets/brands/seda-lisboa-hero.jpg",
+    "heroPhoto": {"source": "Unsplash", "photo": "https://unsplash.com/photos/vvzrQvuN6Gc", "photographer": "Fabio Gibin", "profile": null, "alt": "Tiled rooftops of Lisbon with the river behind"},
     "tagline": { "en": "Washable silk for everyday", "nl": "Wasbare zijde voor elke dag" },
     "story": {
       "en": "Seda Lisboa makes silk you can actually wear: sand-washed, machine-washable on a gentle cycle and cut in relaxed shapes. The studio sits above a former tram depot in Lisbon.",
@@ -113,7 +117,8 @@
     "country": "NL",
     "city": "Groningen",
     "logo": "/assets/brands/kasjmier-noord-logo.svg",
-    "heroImage": "/assets/brands/kasjmier-noord-hero.svg",
+    "heroImage": "/assets/brands/kasjmier-noord-hero.jpg",
+    "heroPhoto": {"source": "Unsplash", "photo": "https://unsplash.com/photos/oJxoDn1NfZQ", "photographer": "Martin Bennie", "profile": null, "alt": "Misty hills in the Scottish Highlands"},
     "tagline": { "en": "Cashmere made to be mended", "nl": "Kasjmier gemaakt om te herstellen" },
     "story": {
       "en": "Kasjmier Noord was founded in Groningen with one idea: buy fewer, warmer things. The brand makes a small range of cashmere sweaters, beanies and scarves and offers free repairs for the life of every piece.",
@@ -140,7 +145,8 @@
     "country": "BE",
     "city": "Antwerp",
     "logo": "/assets/brands/boomwol-studio-logo.svg",
-    "heroImage": "/assets/brands/boomwol-studio-hero.svg",
+    "heroImage": "/assets/brands/boomwol-studio-hero.jpg",
+    "heroPhoto": {"source": "Unsplash", "photo": "https://unsplash.com/photos/8ACmRoleM24", "photographer": "Avtar Singh", "profile": null, "alt": "A plain white T-shirt on a wooden hanger"},
     "tagline": { "en": "Organic cotton for sensitive skin", "nl": "Biologisch katoen voor een gevoelige huid" },
     "story": {
       "en": "Boomwol is the old Dutch word for cotton. The Antwerp studio makes T-shirts, loungewear and pyjamas in organic cotton without optical brighteners or softeners, designed for people with sensitive skin and eczema.",
@@ -168,7 +174,8 @@
     "country": "FR",
     "city": "Lyon",
     "logo": "/assets/brands/ramie-atelier-logo.svg",
-    "heroImage": "/assets/brands/ramie-atelier-hero.svg",
+    "heroImage": "/assets/brands/ramie-atelier-hero.jpg",
+    "heroPhoto": {"source": "Unsplash", "photo": "https://unsplash.com/photos/QGNGnXLJDTQ", "photographer": "همَّام", "profile": "https://unsplash.com/@pkseva", "alt": "Stacked bolts of woven fabric"},
     "tagline": { "en": "Crisp plant fibres, tailored", "nl": "Frisse plantenvezels, op maat gesneden" },
     "story": {
       "en": "Ramie Atelier is a small tailoring studio in Lyon that works with ramie, linen and hemp. Its blazers, trousers and shirts are unlined so they breathe, and cut to be worn on warm days in the city.",
@@ -195,7 +202,8 @@
     "country": "NL",
     "city": "Amsterdam",
     "logo": "/assets/brands/alpaca-andes-logo.svg",
-    "heroImage": "/assets/brands/alpaca-andes-hero.svg",
+    "heroImage": "/assets/brands/alpaca-andes-hero.jpg",
+    "heroPhoto": {"source": "Unsplash", "photo": "https://unsplash.com/photos/7DFsPfD_0gs", "photographer": "Willian Reis", "profile": null, "alt": "Snow-capped Andes mountains in Peru"},
     "tagline": { "en": "Alpaca knits, made with Andean cooperatives", "nl": "Alpaca breiwerk, gemaakt met coöperaties in de Andes" },
     "story": {
       "en": "Alpaca Andes is an Amsterdam brand that works with two knitting cooperatives near Arequipa, Peru. The cooperatives set their own prices and the brand publishes what each knitter earns per piece.",

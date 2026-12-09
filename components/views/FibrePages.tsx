@@ -5,6 +5,7 @@ import * as api from "@/lib/api";
 import { A, Breadcrumbs, PageContainer } from "@/components/shop/common";
 import { ProductListing } from "@/components/shop/ProductListing";
 import { CheckIcon, CloseIcon, ClockIcon } from "@/components/ui/icons";
+import { PhotoCredit } from "@/components/shop/PhotoCredit";
 import { NotFoundPage } from "./NotFoundPage";
 import type { Fibre } from "@/lib/types";
 
@@ -16,24 +17,6 @@ function RuleBadge({ rule }: { rule: Fibre["rule"] }) {
     <span className={`inline-flex items-center gap-1.5 px-2.5 py-1 text-xs font-medium ${style}`}>
       <Icon size={14} /> {t(`fibre.${rule}`)}
     </span>
-  );
-}
-
-const utm = (url: string) => `${url}?utm_source=zand_en_zon&utm_medium=referral`;
-
-function PhotoCredit({ credit }: { credit: NonNullable<Fibre["photo"]> }) {
-  const { t } = useApp();
-  return (
-    <p className="absolute bottom-2 right-2 bg-linen-50/85 px-2 py-0.5 text-[11px] text-muted">
-      {t("pdp.photoBy")}:{" "}
-      {credit.profile ? (
-        <a href={utm(credit.profile)} target="_blank" rel="noopener noreferrer" className="underline-offset-2 hover:underline">{credit.photographer}</a>
-      ) : (
-        credit.photographer
-      )}{" "}
-      {t("pdp.photoOn")}{" "}
-      <a href={utm(credit.photo)} target="_blank" rel="noopener noreferrer" className="underline-offset-2 hover:underline">{credit.source}</a>
-    </p>
   );
 }
 

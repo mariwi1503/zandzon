@@ -5,6 +5,7 @@
 import { mkdirSync, writeFileSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { brandLogo } from "./brand-logos.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const readJson = (p) => JSON.parse(readFileSync(join(root, p), "utf8"));
@@ -538,19 +539,13 @@ const brandPalette = {
 };
 for (const b of brands) {
   const [c1, c2, c3] = brandPalette[b.id];
-  const initials = b.name.replace("&", "").split(/\s+/).filter(Boolean).map((w) => w[0]).join("").slice(0, 2);
-  out(`public/assets/brands/${b.slug}-logo.svg`, `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
-  <rect width="240" height="240" fill="${c1}"/>
-  <circle cx="120" cy="104" r="58" fill="none" stroke="${c3}" stroke-width="2"/>
-  <text x="120" y="122" text-anchor="middle" font-family="Georgia, serif" font-size="50" fill="${c3}" letter-spacing="2">${initials}</text>
-  <text x="120" y="200" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="${c3}" letter-spacing="4">${b.name.toUpperCase().replace("&", "&amp;")}</text>
-</svg>`);
+  out(`public/assets/brands/${b.slug}-logo.svg`, brandLogo(b.slug));
   const r = rng(b.id.length * 131 + b.name.charCodeAt(0));
   const hill = (y, amp, col, op) => {
     const p1 = y - amp * r(), p2 = y + amp * r(), p3 = y - amp * r();
     return `<path d="M0 ${y} C300 ${p1} 500 ${p2} 800 ${y} S1300 ${p3} 1600 ${y} L1600 700 L0 700 Z" fill="${col}" opacity="${op}"/>`;
   };
-  out(`public/assets/brands/${b.slug}-hero.svg`, `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" width="1600" height="700" preserveAspectRatio="xMidYMid slice">
+  if (b.heroImage.endsWith(".svg")) out(`public/assets/brands/${b.slug}-hero.svg`, `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" width="1600" height="700" preserveAspectRatio="xMidYMid slice">
   <defs>${texturePattern("tex", b.mainFibres[0], "#1f2a24", 2)}
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${shade(c1, 0.35)}"/><stop offset="1" stop-color="${c1}"/></linearGradient>
     <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0.6"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.3"/><stop offset="0.6" stop-color="#fff" stop-opacity="0"/></linearGradient>

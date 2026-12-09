@@ -1,6 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
-  <rect width="240" height="240" fill="#E6CFC0"/>
-  <circle cx="120" cy="104" r="58" fill="none" stroke="#7C4F45" stroke-width="2"/>
-  <text x="120" y="122" text-anchor="middle" font-family="Georgia, serif" font-size="50" fill="#7C4F45" letter-spacing="2">SL</text>
-  <text x="120" y="200" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#7C4F45" letter-spacing="4">SEDA LISBOA</text>
+  <rect width="240" height="240" fill="#F6EFE7"/>
+  
+  <g transform="translate(120 78)">
+    <rect x="-40" y="-40" width="80" height="80" fill="none" stroke="#2E4A7A" stroke-width="2.5"/>
+    <rect x="-34" y="-34" width="68" height="68" fill="none" stroke="#2E4A7A" stroke-width="0.8"/>
+    <circle cx="0" cy="-15" r="15" fill="none" stroke="#2E4A7A" stroke-width="2.2" transform="rotate(0)"/><circle cx="0" cy="-15" r="15" fill="none" stroke="#2E4A7A" stroke-width="2.2" transform="rotate(90)"/><circle cx="0" cy="-15" r="15" fill="none" stroke="#2E4A7A" stroke-width="2.2" transform="rotate(180)"/><circle cx="0" cy="-15" r="15" fill="none" stroke="#2E4A7A" stroke-width="2.2" transform="rotate(270)"/>
+    <path d="M-40 -40 L-26 -40 C-30 -34 -34 -30 -40 -26 Z" fill="#2E4A7A" transform="rotate(0)"/><path d="M-40 -40 L-26 -40 C-30 -34 -34 -30 -40 -26 Z" fill="#2E4A7A" transform="rotate(90)"/><path d="M-40 -40 L-26 -40 C-30 -34 -34 -30 -40 -26 Z" fill="#2E4A7A" transform="rotate(180)"/><path d="M-40 -40 L-26 -40 C-30 -34 -34 -30 -40 -26 Z" fill="#2E4A7A" transform="rotate(270)"/>
+    <rect x="-6" y="-6" width="12" height="12" fill="#2E4A7A" transform="rotate(45)"/>
+  </g>
+  <text x="120" y="172" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="400" font-style="italic" letter-spacing="0" fill="#7C4F45">Seda</text>
+  <text x="124.5" y="198" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" font-style="normal" letter-spacing="9" fill="#2E4A7A">LISBOA</text>
 </svg>

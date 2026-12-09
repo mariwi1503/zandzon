@@ -8,6 +8,7 @@ import { ProductListing } from "@/components/shop/ProductListing";
 import { CertificateList } from "@/components/shop/Certificates";
 import { PinIcon, ShieldIcon, TruckIcon } from "@/components/ui/icons";
 import { NotFoundPage } from "./NotFoundPage";
+import { PhotoCredit } from "@/components/shop/PhotoCredit";
 
 export function BrandsPage() {
   useStoreVersion();
@@ -37,11 +38,11 @@ export function BrandsPage() {
           <A key={b.id} to={`/b/${b.slug}`} className="group block bg-linen-50">
             <div className="relative aspect-[16/9] overflow-hidden">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={b.heroImage} alt="" loading="lazy" className="h-full w-full object-cover transition duration-700 group-hover:scale-105" />
+              <img src={b.heroImage} alt={b.heroPhoto?.alt ?? ""} loading="lazy" className="h-full w-full object-cover transition duration-700 group-hover:scale-105" />
             </div>
             <div className="flex gap-4 p-4">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={b.logo} alt={`${b.name} logo`} className="-mt-10 h-16 w-16 shrink-0 shadow" />
+              <img src={b.logo} alt={`${b.name} logo`} className="relative z-10 -mt-10 h-16 w-16 shrink-0 shadow" />
               <div className="min-w-0">
                 <p className="font-serif text-2xl group-hover:underline">{b.name}</p>
                 <p className="text-xs text-muted">{b.city}, {t(`countries.${b.country}`)}</p>
@@ -74,8 +75,9 @@ export function BrandPage({ slug }: { slug: string }) {
       <section className="relative">
         <div className="relative h-56 md:h-[380px]">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={brand.heroImage} alt="" className="absolute inset-0 h-full w-full object-cover" />
+          <img src={brand.heroImage} alt={brand.heroPhoto?.alt ?? ""} className="absolute inset-0 h-full w-full object-cover" />
           <div className="absolute inset-0 bg-gradient-to-t from-forest/60 to-transparent" />
+          {brand.heroPhoto && <PhotoCredit credit={brand.heroPhoto} className="right-2 top-2" />}
         </div>
         <PageContainer className="relative -mt-20 md:-mt-24">
           <div className="flex flex-col gap-5 bg-linen p-5 md:flex-row md:items-end md:p-8">

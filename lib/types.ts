@@ -63,6 +63,8 @@ export interface Brand {
   city: string;
   logo: string;
   heroImage: string;
+  /** Credit for a real (e.g. Unsplash) hero photo; absent for generated artwork. */
+  heroPhoto?: PhotoCredit;
   tagline: L;
   story: L;
   production: L;

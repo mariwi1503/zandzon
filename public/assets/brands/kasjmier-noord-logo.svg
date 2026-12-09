@@ -1,6 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
-  <rect width="240" height="240" fill="#CFC3B5"/>
-  <circle cx="120" cy="104" r="58" fill="none" stroke="#4A4F5A" stroke-width="2"/>
-  <text x="120" y="122" text-anchor="middle" font-family="Georgia, serif" font-size="50" fill="#4A4F5A" letter-spacing="2">KN</text>
-  <text x="120" y="200" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#4A4F5A" letter-spacing="4">KASJMIER NOORD</text>
+  <rect width="240" height="240" fill="#3D434F"/>
+  
+  <g transform="translate(120 82)">
+    <circle r="44" fill="none" stroke="#E8DFD2" stroke-width="1" opacity="0.6"/>
+    <path d="M0 -40 L7 -7 L40 0 L7 7 L0 40 L-7 7 L-40 0 L-7 -7 Z" fill="#E8DFD2"/>
+    <path d="M0 -24 L4 -4 L24 0 L4 4 L0 24 L-4 4 L-24 0 L-4 -4 Z" fill="#9B8C7E" transform="rotate(45)"/>
+    <text x="0" y="-50" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9" font-weight="400" font-style="normal" letter-spacing="0" fill="#E8DFD2">N</text>
+  </g>
+  <text x="123" y="172" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="300" font-style="normal" letter-spacing="6" fill="#E8DFD2">KASJMIER</text>
+  <text x="125" y="198" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" font-style="normal" letter-spacing="10" fill="#CFC3B5">NOORD</text>
 </svg>

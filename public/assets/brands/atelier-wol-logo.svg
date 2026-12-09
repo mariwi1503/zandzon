@@ -1,6 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
-  <rect width="240" height="240" fill="#C8B79A"/>
-  <circle cx="120" cy="104" r="58" fill="none" stroke="#3E4A42" stroke-width="2"/>
-  <text x="120" y="122" text-anchor="middle" font-family="Georgia, serif" font-size="50" fill="#3E4A42" letter-spacing="2">AW</text>
-  <text x="120" y="200" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#3E4A42" letter-spacing="4">ATELIER WOL</text>
+  <rect width="240" height="240" fill="#3E4A42"/>
+  
+  <path d="M93 27 L106 43 L119 27" stroke="#EFE6D6" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M93 49 L106 65 L119 49" stroke="#EFE6D6" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M93 71 L106 87 L119 71" stroke="#EFE6D6" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M93 93 L106 109 L119 93" stroke="#EFE6D6" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M121 27 L134 43 L147 27" stroke="#EFE6D6" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M121 49 L134 65 L147 49" stroke="#EFE6D6" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M121 71 L134 87 L147 71" stroke="#EFE6D6" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M121 93 L134 109 L147 93" stroke="#EFE6D6" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="123.5" y="158" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" font-style="normal" letter-spacing="7" fill="#C8B79A">ATELIER</text>
+  <text x="120" y="196" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="400" font-style="italic" letter-spacing="0" fill="#EFE6D6">Wol</text>
+  <text x="121.5" y="218" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9" font-weight="400" font-style="normal" letter-spacing="3" fill="#C8B79A">GENT · BREIWERK</text>
 </svg>
