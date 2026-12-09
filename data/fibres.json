@@ -15,7 +15,8 @@
       { "en": "Creases naturally", "nl": "Kreukt van nature" }
     ],
     "synonyms": ["linen", "linnen", "flax", "vlas", "lin"],
-    "image": "/assets/fibres/linen.svg"
+    "image": "/assets/fibres/linen.jpg",
+    "photo": {"source": "Unsplash", "photo": "https://unsplash.com/photos/4nrID6pAqaI", "photographer": "Carl Tronders", "profile": null, "alt": "Bundles of dried flax plants hanging indoors"}
   },
   {
     "id": "organic-cotton",
@@ -33,7 +34,8 @@
       { "en": "Breathable", "nl": "Ademend" }
     ],
     "synonyms": ["cotton", "katoen", "organic cotton", "biologisch katoen", "bio katoen", "gots"],
-    "image": "/assets/fibres/organic-cotton.svg"
+    "image": "/assets/fibres/organic-cotton.jpg",
+    "photo": {"source": "Unsplash", "photo": "https://unsplash.com/photos/kSdi_gqbGGs", "photographer": "Ranurte", "profile": null, "alt": "Cotton stem with white bolls"}
   },
   {
     "id": "hemp",
@@ -51,7 +53,8 @@
       { "en": "Softens over time", "nl": "Wordt zachter met de tijd" }
     ],
     "synonyms": ["hemp", "hennep", "canvas"],
-    "image": "/assets/fibres/hemp.svg"
+    "image": "/assets/fibres/hemp.jpg",
+    "photo": {"source": "Unsplash", "photo": "https://unsplash.com/photos/KPoxs_DA500", "photographer": "Eir Health", "profile": "https://unsplash.com/@eirhealth", "alt": "Young hemp plants in a field at golden hour"}
   },
   {
     "id": "ramie",
@@ -69,7 +72,8 @@
       { "en": "Cool to the touch", "nl": "Koel aanvoelend" }
     ],
     "synonyms": ["ramie", "ramee", "nettle", "brandnetel"],
-    "image": "/assets/fibres/ramie.svg"
+    "image": "/assets/fibres/ramie.jpg",
+    "photo": {"source": "Unsplash", "photo": "https://unsplash.com/photos/WobZwq4ogDg", "photographer": "xyqswt", "profile": null, "alt": "Leaves of a nettle-family plant, the family ramie belongs to"}
   },
   {
     "id": "wool",
@@ -87,7 +91,8 @@
       { "en": "Air instead of wash", "nl": "Luchten in plaats van wassen" }
     ],
     "synonyms": ["wool", "wol", "lambswool", "lamswol", "rws"],
-    "image": "/assets/fibres/wool.svg"
+    "image": "/assets/fibres/wool.jpg",
+    "photo": {"source": "Unsplash", "photo": "https://unsplash.com/photos/cgv64NsRWmM", "photographer": "Carl Beech", "profile": null, "alt": "Close-up of a sheep's wool"}
   },
   {
     "id": "merino",
@@ -105,7 +110,8 @@
       { "en": "Lightweight", "nl": "Lichtgewicht" }
     ],
     "synonyms": ["merino", "merinowol", "merino wool"],
-    "image": "/assets/fibres/merino.svg"
+    "image": "/assets/fibres/merino.jpg",
+    "photo": {"source": "Unsplash", "photo": "https://unsplash.com/photos/cg0MgMBdtoc", "photographer": "Agnieszka Stankiewicz", "profile": null, "alt": "Close-up of white sheep's fleece"}
   },
   {
     "id": "cashmere",
@@ -123,7 +129,8 @@
       { "en": "Hand wash", "nl": "Handwas" }
     ],
     "synonyms": ["cashmere", "kasjmier", "kashmir"],
-    "image": "/assets/fibres/cashmere.svg"
+    "image": "/assets/fibres/cashmere.jpg",
+    "photo": {"source": "Unsplash", "photo": "https://unsplash.com/photos/Ds4TsdS095U", "photographer": "Tijana Drndarski", "profile": null, "alt": "A stack of soft knitted sweaters in neutral tones"}
   },
   {
     "id": "alpaca",
@@ -141,7 +148,8 @@
       { "en": "Silky handle", "nl": "Zijdezacht" }
     ],
     "synonyms": ["alpaca", "alpaka"],
-    "image": "/assets/fibres/alpaca.svg"
+    "image": "/assets/fibres/alpaca.jpg",
+    "photo": {"source": "Unsplash", "photo": "https://unsplash.com/photos/6WqezAPIEGg", "photographer": "Edo", "profile": null, "alt": "A skein of undyed cream wool yarn"}
   },
   {
     "id": "silk",
@@ -159,7 +167,8 @@
       { "en": "Gentle on skin", "nl": "Zacht voor de huid" }
     ],
     "synonyms": ["silk", "zijde", "zijden", "mulberry"],
-    "image": "/assets/fibres/silk.svg"
+    "image": "/assets/fibres/silk.jpg",
+    "photo": {"source": "Unsplash", "photo": "https://unsplash.com/photos/zp6wHVSm-0c", "photographer": "Susan Wilkinson", "profile": null, "alt": "White silk fabric with soft folds"}
   },
   {
     "id": "lyocell",
@@ -176,7 +185,8 @@
       { "en": "Manual review required", "nl": "Handmatige beoordeling vereist" }
     ],
     "synonyms": ["lyocell", "tencel"],
-    "image": "/assets/fibres/lyocell.svg"
+    "image": "/assets/fibres/lyocell.jpg",
+    "photo": {"source": "Unsplash", "photo": "https://unsplash.com/photos/_xL1-x2Bu1k", "photographer": "Matt L", "profile": null, "alt": "Eucalyptus trees in a sunlit forest"}
   },
   {
     "id": "viscose",
@@ -192,7 +202,8 @@
       { "en": "Manual review required", "nl": "Handmatige beoordeling vereist" }
     ],
     "synonyms": ["viscose", "rayon"],
-    "image": "/assets/fibres/viscose.svg"
+    "image": "/assets/fibres/viscose.jpg",
+    "photo": {"source": "Unsplash", "photo": "https://unsplash.com/photos/VL-qqRaMFok", "photographer": "Annie Spratt", "profile": "https://unsplash.com/@anniespratt", "alt": "Cut logs in a forest"}
   },
   {
     "id": "modal",
@@ -209,6 +220,7 @@
       { "en": "Manual review required", "nl": "Handmatige beoordeling vereist" }
     ],
     "synonyms": ["modal"],
-    "image": "/assets/fibres/modal.svg"
+    "image": "/assets/fibres/modal.jpg",
+    "photo": {"source": "Unsplash", "photo": "https://unsplash.com/photos/EsB7M2QG6kY", "photographer": "M Polinder", "profile": null, "alt": "Looking up into the canopy of a beech tree"}
   }
 ]

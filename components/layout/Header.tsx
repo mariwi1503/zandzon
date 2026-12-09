@@ -117,7 +117,7 @@ function MegaMenu({ menu, onClose, onEnter, onLeave }: { menu: MenuKey; onClose:
         </div>
         <A to={`/fibre/linen`} onClick={onClose} className="group relative block self-start overflow-hidden">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/assets/fibres/linen.svg" alt="" className="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105" />
+          <img src="/assets/fibres/linen.jpg" alt="" className="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105" />
           <span className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-forest/80 to-transparent p-4 font-serif text-2xl text-linen">{t("home.heroCtaLinen")}</span>
         </A>
       </div>

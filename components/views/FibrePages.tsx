@@ -19,6 +19,24 @@ function RuleBadge({ rule }: { rule: Fibre["rule"] }) {
   );
 }
 
+const utm = (url: string) => `${url}?utm_source=zand_en_zon&utm_medium=referral`;
+
+function PhotoCredit({ credit }: { credit: NonNullable<Fibre["photo"]> }) {
+  const { t } = useApp();
+  return (
+    <p className="absolute bottom-2 right-2 bg-linen-50/85 px-2 py-0.5 text-[11px] text-muted">
+      {t("pdp.photoBy")}:{" "}
+      {credit.profile ? (
+        <a href={utm(credit.profile)} target="_blank" rel="noopener noreferrer" className="underline-offset-2 hover:underline">{credit.photographer}</a>
+      ) : (
+        credit.photographer
+      )}{" "}
+      {t("pdp.photoOn")}{" "}
+      <a href={utm(credit.photo)} target="_blank" rel="noopener noreferrer" className="underline-offset-2 hover:underline">{credit.source}</a>
+    </p>
+  );
+}
+
 export function FibrePage({ fibreId }: { fibreId: string }) {
   useStoreVersion();
   const { t, tl } = useApp();
@@ -48,7 +66,8 @@ export function FibrePage({ fibreId }: { fibreId: string }) {
           </div>
           <div className="relative min-h-56">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={fibre.image} alt="" className="absolute inset-0 h-full w-full object-cover" />
+            <img src={fibre.image} alt={fibre.photo?.alt ?? ""} className="absolute inset-0 h-full w-full object-cover" />
+            {fibre.photo && <PhotoCredit credit={fibre.photo} />}
           </div>
         </div>
       </section>

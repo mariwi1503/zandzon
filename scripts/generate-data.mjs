@@ -496,6 +496,7 @@ const fibreColour = {
   viscose: "#D1CCD0", modal: "#DAD3CB",
 };
 for (const f of fibres) {
+  if (!f.image.endsWith(".svg")) continue; // has a real photo
   const c = fibreColour[f.id];
   out(`public/assets/fibres/${f.id}.svg`, `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
   <defs>${texturePattern("tex", f.id, "#1f2a24", 2.4)}

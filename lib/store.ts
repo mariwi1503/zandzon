@@ -3,7 +3,7 @@
 "use client";
 
 export const PREFIX = "zz:";
-export const SCHEMA_VERSION = "4";
+export const SCHEMA_VERSION = "5";
 
 const memory = new Map<string, string>();
 const cache = new Map<string, unknown>();

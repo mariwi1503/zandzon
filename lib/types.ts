@@ -16,6 +16,16 @@ export interface Fibre {
   properties: L[];
   synonyms: string[];
   image: string;
+  /** Credit for a real (e.g. Unsplash) photo; absent for generated artwork. */
+  photo?: PhotoCredit;
+}
+
+export interface PhotoCredit {
+  source: string;
+  photo: string;
+  photographer: string;
+  profile: string | null;
+  alt: string;
 }
 
 export interface Category {
