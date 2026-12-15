@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { useApp, useStoreVersion } from "@/components/app/context";
 import * as api from "@/lib/api";
-import { estimatedDelivery } from "@/lib/orders";
+import { estimatedDelivery, WAREHOUSE_SHIPPING_DAYS } from "@/lib/orders";
 import { formatDate, formatMoney } from "@/lib/format";
 import type { Address, PaymentMethod } from "@/lib/types";
 import { A, EmptyState, PageContainer, useNow } from "@/components/shop/common";
@@ -91,6 +91,8 @@ export function CheckoutPage() {
     ...(address.country === "BE" ? [{ id: "bancontact" as PaymentMethod, text: t("checkout.bancontactText") }] : []),
     { id: "card", text: t("checkout.cardText") },
     { id: "paypal", text: t("checkout.paypalText") },
+    { id: "apple_pay", text: t("checkout.apple_payText") },
+    { id: "google_pay", text: t("checkout.google_payText") },
     { id: "klarna", text: t("checkout.klarnaText") },
   ];
 
@@ -195,31 +197,24 @@ export function CheckoutPage() {
             active={step === 2}
             done={step > 2}
             onEdit={() => setStep(2)}
-            summary={t("cart.parcelsNote", { count: totals.groups.length })}
+            summary={t("cart.oneBoxNote")}
           >
             <p className="mb-4 flex items-center gap-2 text-sm text-muted"><TruckIcon size={18} className="text-gold-700" /> {t("checkout.deliveryText")}</p>
-            <ul className="space-y-3">
-              {totals.groups.map((g, i) => {
-                const brand = catalog.brands.find((b) => b.id === g.brandId)!;
-                return (
-                  <li key={g.brandId} className="border border-linen-300 p-4">
-                    <div className="flex flex-wrap items-baseline justify-between gap-2">
-                      <p className="font-medium">{t("cart.parcel", { n: i + 1, total: totals.groups.length })} · {t("cart.shipsFrom", { brand: brand.name })}</p>
-                      <p className="text-sm">{g.shipping === 0 ? t("cart.free") : formatMoney(g.shipping)}</p>
-                    </div>
-                    <p className="mt-1 text-sm text-muted">
-                      {t("checkout.workingDays", { min: brand.shippingDays[0], max: brand.shippingDays[1] })} · {t("checkout.arrives", { date: formatDate(estimatedDelivery(brand, now)) })}
-                    </p>
-                    <div className="mt-3 flex gap-2">
-                      {g.lines.map((l) => (
-                        // eslint-disable-next-line @next/next/no-img-element
-                        <img key={l.variant.sku} src={l.product.images[0]} alt={tl(l.product.name)} title={`${tl(l.product.name)} · ${l.variant.size} × ${l.item.qty}`} className="h-16 w-12 object-cover" />
-                      ))}
-                    </div>
-                  </li>
-                );
-              })}
-            </ul>
+            <div className="border border-linen-300 p-4">
+              <div className="flex flex-wrap items-baseline justify-between gap-2">
+                <p className="font-medium">{t("cart.oneBoxHeader")}</p>
+                <p className="text-sm">{totals.shipping === 0 ? t("cart.free") : formatMoney(totals.shipping)}</p>
+              </div>
+              <p className="mt-1 text-sm text-muted">
+                {t("checkout.workingDays", { min: WAREHOUSE_SHIPPING_DAYS[0], max: WAREHOUSE_SHIPPING_DAYS[1] })} · {t("checkout.arrives", { date: formatDate(estimatedDelivery(now)) })}
+              </p>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {totals.lines.map((l) => (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img key={l.variant.sku} src={l.product.images[0]} alt={tl(l.product.name)} title={`${tl(l.product.name)} · ${l.variant.size} × ${l.item.qty}`} className="h-16 w-12 object-cover" />
+                ))}
+              </div>
+            </div>
             <button className="btn btn-primary mt-5 w-full sm:w-auto" onClick={() => setStep(3)}>{t("checkout.continue")}</button>
           </Step>
 
@@ -278,17 +273,21 @@ export function CheckoutPage() {
           <div className="card space-y-5 p-5">
             <h2 className="text-2xl">{t("cart.summary")}</h2>
             <ul className="space-y-3">
-              {totals.groups.flatMap((g) => g.lines).map((l) => (
-                <li key={l.variant.sku} className="flex gap-3 text-sm">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={l.product.images[0]} alt="" className="h-16 w-12 shrink-0 object-cover" />
-                  <div className="min-w-0 flex-1">
-                    <p className="truncate">{tl(l.product.name)}</p>
-                    <p className="text-xs text-muted">{l.variant.size} · × {l.item.qty}</p>
-                  </div>
-                  <p>{formatMoney(l.lineTotal)}</p>
-                </li>
-              ))}
+              {totals.lines.map((l) => {
+                const brand = catalog.brands.find((b) => b.id === l.product.brandId);
+                return (
+                  <li key={l.variant.sku} className="flex gap-3 text-sm">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={l.product.images[0]} alt="" className="h-16 w-12 shrink-0 object-cover" />
+                    <div className="min-w-0 flex-1">
+                      {brand && <p className="truncate text-[11px] uppercase tracking-wider text-muted">{brand.name}</p>}
+                      <p className="truncate">{tl(l.product.name)}</p>
+                      <p className="text-xs text-muted">{l.variant.size} · × {l.item.qty}</p>
+                    </div>
+                    <p>{formatMoney(l.lineTotal)}</p>
+                  </li>
+                );
+              })}
             </ul>
             <DiscountForm />
             <SummaryRows

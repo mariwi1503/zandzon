@@ -22,7 +22,12 @@ function ParcelCard({ order, parcel, index, returns, open, onToggle }: { order: 
   const loc = useLocationLabel();
   const catalog = api.getCatalog();
   const settings = api.getSettings();
-  const brand = catalog.brands.find((b) => b.id === parcel.brandId)!;
+  const itemBrand = (it: Parcel["items"][number]) => {
+    const id = it.brandId ?? catalog.products.find((pr) => pr.id === it.productId)?.brandId ?? parcel.brandId;
+    return catalog.brands.find((b) => b.id === id);
+  };
+  const brandNames = [...new Set(parcel.items.map((it) => itemBrand(it)?.name).filter(Boolean))];
+  const parcelTitle = order.parcels.length === 1 ? t("cart.oneBoxHeader") : (brandNames[0] ?? t("cart.oneBoxHeader"));
   const now = useNow();
   const user = api.currentUser();
   const delivered = parcel.status === "delivered";
@@ -56,8 +61,11 @@ function ParcelCard({ order, parcel, index, returns, open, onToggle }: { order: 
             )}
           </span>
           <span className="min-w-0 flex-1">
-            <span className="block text-[11px] uppercase tracking-wider text-muted">{t("orders.parcel", { n: index + 1, total: order.parcels.length })}</span>
-            <span className="block truncate font-serif text-xl leading-tight md:text-2xl">{brand.name}</span>
+            {order.parcels.length > 1 && (
+              <span className="block text-[11px] uppercase tracking-wider text-muted">{t("orders.parcel", { n: index + 1, total: order.parcels.length })}</span>
+            )}
+            <span className="block truncate font-serif text-xl leading-tight md:text-2xl">{parcelTitle}</span>
+            {brandNames.length > 0 && <span className="mt-0.5 block truncate text-xs text-muted">{brandNames.join(" · ")}</span>}
             <span className="mt-0.5 block text-xs text-muted">
               {itemCount === 1 ? t("orders.item") : t("orders.items", { count: itemCount })} · {formatMoney(parcelTotal)}
               <span className="hidden md:inline"> · {dateLine}</span>
@@ -106,25 +114,23 @@ function ParcelCard({ order, parcel, index, returns, open, onToggle }: { order: 
               <dt className="text-xs text-muted">{t("orders.tracking")}</dt>
               <dd className="break-all font-mono text-[13px]">{parcel.trackingNumber ?? <span className="font-sans text-xs text-muted">{t("orders.trackingPending")}</span>}</dd>
             </div>
-            <div className="col-span-2">
-              <dt className="text-xs text-muted">{t("orders.brand")}</dt>
-              <dd>
-                <A to={`/b/${brand.slug}`} className="underline underline-offset-4 hover:text-gold-700">{t("orders.brandPage")}</A>
-              </dd>
-            </div>
           </dl>
           <ul className="space-y-3">
-            {parcel.items.map((it) => (
-              <li key={it.sku} className="flex gap-3 text-sm">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={it.image} alt="" className="h-20 w-16 object-cover" />
-                <div className="flex-1">
-                  <p>{tl(it.name)}</p>
-                  <p className="text-xs text-muted">{colourName(it.colour)} · {it.size} · × {it.qty}</p>
-                </div>
-                <p>{formatMoney(it.unitPrice * it.qty)}</p>
-              </li>
-            ))}
+            {parcel.items.map((it) => {
+              const b = itemBrand(it);
+              return (
+                <li key={it.sku} className="flex gap-3 text-sm">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={it.image} alt="" className="h-20 w-16 object-cover" />
+                  <div className="flex-1">
+                    {b && <A to={`/b/${b.slug}`} className="block text-[11px] uppercase tracking-wider text-muted hover:text-forest">{b.name}</A>}
+                    <p>{tl(it.name)}</p>
+                    <p className="text-xs text-muted">{colourName(it.colour)} · {it.size} · × {it.qty}</p>
+                  </div>
+                  <p>{formatMoney(it.unitPrice * it.qty)}</p>
+                </li>
+              );
+            })}
           </ul>
           <div className="border-t border-linen-300 pt-3 text-sm">
             {canReturn ? (
@@ -169,12 +175,11 @@ const RETURN_STEPS: ReturnStatus[] = ["requested", "approved", "received", "refu
 function ReturnCard({ r, order }: { r: ReturnRequest; order: Order }) {
   const { t, tl } = useApp();
   const parcel = order.parcels.find((p) => p.id === r.parcelId);
-  const brand = api.getCatalog().brands.find((b) => b.id === parcel?.brandId);
   const idx = RETURN_STEPS.indexOf(r.status);
   return (
     <div className="card p-4 md:p-5">
       <div className="flex flex-wrap items-baseline justify-between gap-2">
-        <p className="font-medium">{t("returns.number", { number: r.number })} · {brand?.name}</p>
+        <p className="font-medium">{t("returns.number", { number: r.number })}</p>
         <p className="text-sm">{r.status === "refunded" ? t("orders.refunded", { amount: formatMoney(r.refundAmount) }) : t("orders.pendingRefund", { amount: formatMoney(r.refundAmount) })}</p>
       </div>
       <ol className="mt-4 grid grid-cols-4 gap-1">
@@ -199,10 +204,11 @@ function ReturnCard({ r, order }: { r: ReturnRequest; order: Order }) {
 
 function OrderDetail({ order }: { order: Order }) {
   const { t, route } = useApp();
-  // All parcels start collapsed; a notification link (?parcel=<id>) opens that one.
+  // Single-box orders open immediately; multi-parcel orders expand on click or ?parcel=<id>.
   const [openIds, setOpenIds] = useState<Set<string>>(() => {
     const p = route.query.get("parcel");
-    return new Set(p && order.parcels.some((x) => x.id === p) ? [p] : []);
+    if (p && order.parcels.some((x) => x.id === p)) return new Set([p]);
+    return order.parcels.length === 1 ? new Set([order.parcels[0].id]) : new Set();
   });
   const allOpen = openIds.size === order.parcels.length;
   const toggle = (id: string) =>

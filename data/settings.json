@@ -21,7 +21,7 @@
       "code": "FREESHIP",
       "type": "free_shipping",
       "value": 0,
-      "label": { "en": "Free shipping on every parcel", "nl": "Gratis verzending op elk pakket" }
+      "label": { "en": "Free shipping", "nl": "Gratis verzending" }
     }
   ]
 }

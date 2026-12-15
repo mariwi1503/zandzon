@@ -31,22 +31,25 @@ export function ReturnNewPage() {
   const [created, setCreated] = useState<ReturnRequest | null>(null);
   const now = useNow();
 
-  const brand = parcel ? catalog.brands.find((b) => b.id === parcel.brandId) : undefined;
   const eligible = !!parcel && parcel.status === "delivered" && returnDaysLeft(parcel.deliveredAt, now, settings.returnDays) > 0;
+  const brandForItem = (it: { productId: string; brandId?: string }) => {
+    const id = it.brandId ?? catalog.products.find((pr) => pr.id === it.productId)?.brandId ?? parcel?.brandId;
+    return catalog.brands.find((b) => b.id === id);
+  };
 
-  if (created && parcel && brand && order) {
+  if (created && parcel && order) {
     return (
       <AccountLayout title={t("returns.confirmTitle")}>
         <div className="card max-w-2xl p-6">
           <span className="grid h-12 w-12 place-items-center rounded-full bg-sage text-linen"><CheckIcon /></span>
-          <p className="mt-4">{t("returns.confirmText", { number: created.number, brand: brand.name })}</p>
+          <p className="mt-4">{t("returns.confirmText", { number: created.number })}</p>
           <p className="mt-1 text-sm text-muted">{t("returns.refundEstimate")}: {formatMoney(created.refundAmount)}</p>
           <h2 className="mt-6 text-2xl">{t("returns.instructions")}</h2>
           <ol className="mt-3 list-decimal space-y-2 pl-5 text-sm">
             <li>{t("returns.instruction1")}</li>
             <li>{t("returns.instruction2")}</li>
-            <li>{t("returns.instruction3", { address: `${brand.name}, Retouren, ${brand.city}, ${t(`countries.${brand.country}`)}` })}</li>
-            <li>{t("returns.instruction4", { brand: brand.name })}</li>
+            <li>{t("returns.instruction3", { address: `Zand & Zon Retouren, Haarlem, ${t("countries.NL")}` })}</li>
+            <li>{t("returns.instruction4")}</li>
           </ol>
           <div className="mt-6 flex items-center gap-4">
             <div className="grid h-24 w-24 grid-cols-6 gap-px bg-forest p-1.5" aria-hidden="true">
@@ -90,9 +93,7 @@ export function ReturnNewPage() {
         }}
       >
         <p className="text-muted">{t("returns.intro")}</p>
-        <p className="text-sm">
-          {t("orders.number", { number: order.number })} · {t("orders.from", { brand: brand?.name ?? "" })}
-        </p>
+        <p className="text-sm">{t("orders.number", { number: order.number })}</p>
         <fieldset className="card p-5">
           <legend className="sr-only">{t("returns.selectItems")}</legend>
           <p className="mb-3 font-medium">{t("returns.selectItems")}</p>
@@ -100,6 +101,7 @@ export function ReturnNewPage() {
             {parcel.items.map((it) => {
               const max = returnableQty(parcel, it.sku, returns);
               const on = (qty[it.sku] ?? 0) > 0;
+              const b = brandForItem(it);
               return (
                 <li key={it.sku} className={`flex flex-wrap items-center gap-4 py-3 ${max === 0 ? "opacity-50" : ""}`}>
                   <input
@@ -116,6 +118,7 @@ export function ReturnNewPage() {
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={it.image} alt="" className="h-16 w-12 object-cover" />
                   <label htmlFor={`ret-${it.sku}`} className="min-w-0 flex-1 text-sm">
+                    {b && <span className="block text-[11px] uppercase tracking-wider text-muted">{b.name}</span>}
                     <span className="block">{tl(it.name)}</span>
                     <span className="text-xs text-muted">{it.size} · {formatMoney(it.unitPrice)}</span>
                   </label>

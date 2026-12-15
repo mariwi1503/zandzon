@@ -23,7 +23,7 @@ export function SummaryRows({ n, vatRate = 21 }: { n: SummaryNumbers; vatRate?: 
         <dd>{formatMoney(n.subtotal)}</dd>
       </div>
       <div className="flex justify-between">
-        <dt>{n.parcels === 1 ? t("cart.shippingParcel") : t("cart.shippingParcels", { count: n.parcels })}</dt>
+        <dt>{t("cart.shipping")}</dt>
         <dd>{n.shipping === 0 ? t("cart.free") : formatMoney(n.shipping)}</dd>
       </div>
       {n.discount > 0 && (

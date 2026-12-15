@@ -371,8 +371,8 @@ export function ProductPage({ slug }: { slug: string }) {
                 <li className="flex gap-3">
                   <TruckIcon size={20} className="shrink-0 text-gold-700" />
                   <span>
-                    {t("pdp.shipsFrom", { brand: brand.name, min: brand.shippingDays[0], max: brand.shippingDays[1], price: formatMoney(shippingPrice) })}
-                    <span className="block text-xs text-muted">{t("pdp.freeFrom", { brand: brand.name, amount: formatMoney(settings.shipping.freeThreshold) })}</span>
+                    {t("pdp.shipsFrom", { min: 1, max: 2, price: formatMoney(shippingPrice) })}
+                    <span className="block text-xs text-muted">{t("pdp.freeFrom", { amount: formatMoney(settings.shipping.freeThreshold) })}</span>
                   </span>
                 </li>
                 <li className="flex gap-3">

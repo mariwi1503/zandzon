@@ -39,6 +39,7 @@ export function OrderRow({ orderId }: { orderId: string }) {
   const catalog = api.getCatalog();
   if (!order) return null;
   const items = order.parcels.flatMap((p) => p.items);
+  const brandIds = [...new Set(items.map((it) => it.brandId ?? catalog.products.find((pr) => pr.id === it.productId)?.brandId).filter(Boolean))];
   return (
     <A to={`/account/orders/${order.id}`} className="card block p-4 transition hover:bg-linen-200 md:p-5">
       <div className="flex flex-wrap items-start justify-between gap-3">
@@ -56,7 +57,7 @@ export function OrderRow({ orderId }: { orderId: string }) {
           // eslint-disable-next-line @next/next/no-img-element
           <img key={it.sku} src={it.image} alt="" className="h-16 w-12 object-cover" />
         ))}
-        <p className="ml-2 text-xs text-muted">{order.parcels.map((p) => catalog.brands.find((b) => b.id === p.brandId)?.name).join(" · ")}</p>
+        <p className="ml-2 text-xs text-muted">{brandIds.map((id) => catalog.brands.find((b) => b.id === id)?.name).filter(Boolean).join(" · ")}</p>
       </div>
     </A>
   );

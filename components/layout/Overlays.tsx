@@ -50,7 +50,7 @@ export function MiniCart({ open, onClose }: { open: boolean; onClose: () => void
   useStoreVersion();
   const { t, tl, href } = useApp();
   const totals = api.getCartTotals();
-  const lines = totals.groups.flatMap((g) => g.lines);
+  const lines = totals.lines;
   const catalog = api.getCatalog();
   const colourName = (id: string) => tl(catalog.colours.find((c) => c.id === id)?.name);
   const lastSku = api.getCart().items.at(-1)?.sku;
@@ -67,7 +67,7 @@ export function MiniCart({ open, onClose }: { open: boolean; onClose: () => void
               <span>{t("cart.subtotal")}</span>
               <span>{formatMoney(totals.subtotal)}</span>
             </div>
-            <p className="text-xs text-muted">{totals.groups.length === 1 ? t("cart.parcelsNoteOne") : t("cart.parcelsNote", { count: totals.groups.length })}</p>
+            <p className="text-xs text-muted">{t("cart.oneBoxNote")}</p>
             <a href={href("/checkout")} onClick={onClose} className="btn btn-primary w-full">{t("cart.checkout")}</a>
             <a href={href("/cart")} onClick={onClose} className="btn btn-outline w-full">{t("cart.viewBag")}</a>
           </div>
@@ -81,36 +81,28 @@ export function MiniCart({ open, onClose }: { open: boolean; onClose: () => void
           <a href={href("/")} onClick={onClose} className="btn btn-primary mt-6">{t("cart.continue")}</a>
         </div>
       ) : (
-        <div>
-          {totals.groups.map((g, gi) => {
-            const brand = catalog.brands.find((b) => b.id === g.brandId);
+        <ul className="divide-y divide-linen-300 px-5">
+          {lines.map((l) => {
+            const brand = catalog.brands.find((b) => b.id === l.product.brandId);
             return (
-              <div key={g.brandId} className="border-b border-linen-300 px-5 py-4">
-                <p className="mb-3 text-xs font-medium uppercase tracking-wider text-muted">
-                  {t("cart.parcel", { n: gi + 1, total: totals.groups.length })} · {t("cart.shipsFrom", { brand: brand?.name ?? "" })}
-                </p>
-                <ul className="space-y-4">
-                  {g.lines.map((l) => (
-                    <li key={l.variant.sku} className={`flex gap-3 ${l.variant.sku === lastSku ? "animate-fade-in" : ""}`}>
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={l.product.images[0]} alt="" className="h-24 w-20 shrink-0 object-cover" />
-                      <div className="min-w-0 flex-1 text-sm">
-                        <A to={`/p/${l.product.slug}`} onClick={onClose} className="font-medium hover:underline">{tl(l.product.name)}</A>
-                        <p className="text-xs text-muted">
-                          {colourName(l.variant.colour)} · {l.variant.size} · × {l.item.qty}
-                        </p>
-                        <p className="mt-1">{formatMoney(l.lineTotal)}</p>
-                      </div>
-                      <button onClick={() => api.removeFromCart(l.variant.sku)} className="self-start p-1 text-muted hover:text-forest" aria-label={`${t("cart.remove")}: ${tl(l.product.name)}`}>
-                        <CloseIcon size={16} />
-                      </button>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+              <li key={l.variant.sku} className={`flex gap-3 py-4 ${l.variant.sku === lastSku ? "animate-fade-in" : ""}`}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={l.product.images[0]} alt="" className="h-24 w-20 shrink-0 object-cover" />
+                <div className="min-w-0 flex-1 text-sm">
+                  {brand && <p className="text-[11px] uppercase tracking-wider text-muted">{brand.name}</p>}
+                  <A to={`/p/${l.product.slug}`} onClick={onClose} className="font-medium hover:underline">{tl(l.product.name)}</A>
+                  <p className="text-xs text-muted">
+                    {colourName(l.variant.colour)} · {l.variant.size} · × {l.item.qty}
+                  </p>
+                  <p className="mt-1">{formatMoney(l.lineTotal)}</p>
+                </div>
+                <button onClick={() => api.removeFromCart(l.variant.sku)} className="self-start p-1 text-muted hover:text-forest" aria-label={`${t("cart.remove")}: ${tl(l.product.name)}`}>
+                  <CloseIcon size={16} />
+                </button>
+              </li>
             );
           })}
-        </div>
+        </ul>
       )}
     </Drawer>
   );

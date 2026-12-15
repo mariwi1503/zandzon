@@ -189,6 +189,7 @@ export interface ParcelEvent {
 export interface OrderItem {
   sku: string;
   productId: string;
+  brandId?: string;
   name: L;
   colour: string;
   size: string;
@@ -200,7 +201,7 @@ export interface OrderItem {
 
 export interface Parcel {
   id: string;
-  brandId: string;
+  brandId?: string;
   items: OrderItem[];
   shippingCost: number;
   status: ParcelStatus;
@@ -212,7 +213,7 @@ export interface Parcel {
   estimatedDelivery: string;
 }
 
-export type PaymentMethod = "ideal" | "bancontact" | "card" | "paypal" | "klarna";
+export type PaymentMethod = "ideal" | "bancontact" | "card" | "paypal" | "apple_pay" | "google_pay" | "klarna";
 
 export interface Order {
   id: string;

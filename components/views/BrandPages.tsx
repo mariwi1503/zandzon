@@ -112,7 +112,7 @@ export function BrandPage({ slug }: { slug: string }) {
         <aside className="space-y-6">
           <div className="card space-y-3 p-5 text-sm">
             <p className="flex items-start gap-2"><PinIcon size={18} className="mt-0.5 shrink-0 text-gold-700" /> {tl(brand.location)}</p>
-            <p className="flex items-start gap-2"><TruckIcon size={18} className="mt-0.5 shrink-0 text-gold-700" /> {t("brand.shipping", { min: brand.shippingDays[0], max: brand.shippingDays[1] })}</p>
+            <p className="flex items-start gap-2"><TruckIcon size={18} className="mt-0.5 shrink-0 text-gold-700" /> {t("brand.shipping", { min: 1, max: 2 })}</p>
             <div>
               <p className="mb-2 font-medium">{t("brand.mainFibres")}</p>
               <div className="flex flex-wrap gap-1.5">

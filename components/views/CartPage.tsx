@@ -57,8 +57,9 @@ export function CartPage() {
   const settings = api.getSettings();
   const country = api.getPrefs().country;
   const totals = api.getCartTotals();
-  const lines = totals.groups.flatMap((g) => g.lines);
+  const lines = totals.lines;
   const blocked = lines.some((l) => l.outOfStock || l.overStock);
+  const progress = Math.min(100, (totals.subtotal / settings.shipping.freeThreshold) * 100);
 
   if (lines.length === 0) {
     return (
@@ -77,95 +78,94 @@ export function CartPage() {
       <h1 className="text-4xl md:text-5xl">{t("cart.title")}</h1>
       <p className="mt-2 flex items-center gap-2 text-sm text-muted">
         <TruckIcon size={18} className="text-gold-700" />
-        {totals.groups.length === 1 ? t("cart.parcelsNoteOne") : t("cart.parcelsNote", { count: totals.groups.length })}
+        {t("cart.oneBoxNote")}
       </p>
 
       <div className="mt-8 grid gap-8 lg:grid-cols-[1fr_380px] lg:gap-12">
         <div className="space-y-6">
-          {totals.groups.map((g, gi) => {
-            const brand = catalog.brands.find((b) => b.id === g.brandId)!;
-            const progress = Math.min(100, (g.subtotal / settings.shipping.freeThreshold) * 100);
-            return (
-              <section key={g.brandId} className="card" aria-labelledby={`parcel-${g.brandId}`}>
-                <header className="flex flex-wrap items-center justify-between gap-2 border-b border-linen-300 px-4 py-3 md:px-5">
-                  <h2 id={`parcel-${g.brandId}`} className="font-sans text-sm font-medium tracking-normal">
-                    {t("cart.parcel", { n: gi + 1, total: totals.groups.length })} · {t("cart.shipsFrom", { brand: "" })}
-                    <A to={`/b/${brand.slug}`} className="underline underline-offset-4">{brand.name}</A>
-                  </h2>
-                  <span className="text-sm">{g.shipping === 0 ? t("cart.free") : formatMoney(g.shipping)}</span>
-                </header>
-                <div className="border-b border-linen-300 px-4 py-3 md:px-5">
-                  <p className="text-xs">
-                    {g.freeShippingRemaining > 0
-                      ? t("cart.freeShippingMore", { amount: formatMoney(g.freeShippingRemaining), brand: brand.name })
-                      : t("cart.freeShippingReached", { brand: brand.name })}
-                  </p>
-                  <div className="mt-2 h-1 bg-linen-300" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(progress)}>
-                    <div className={`h-full ${progress >= 100 ? "bg-sage" : "bg-gold"}`} style={{ width: `${progress}%` }} />
-                  </div>
-                </div>
-                <ul className="divide-y divide-linen-300">
-                  {g.lines.map((l) => {
-                    const sizes = l.product.variants.filter((v) => v.colour === l.variant.colour);
-                    return (
-                      <li key={l.variant.sku} className="flex gap-4 p-4 md:p-5">
-                        <A to={`/p/${l.product.slug}`} className="shrink-0">
-                          {/* eslint-disable-next-line @next/next/no-img-element */}
-                          <img src={l.product.images[0]} alt={tl(l.product.name)} className="h-32 w-24 object-cover md:h-36 md:w-28" />
-                        </A>
-                        <div className="flex min-w-0 flex-1 flex-col">
-                          <div className="flex justify-between gap-3">
-                            <div>
-                              <A to={`/p/${l.product.slug}`} className="font-medium hover:underline">{tl(l.product.name)}</A>
-                              <p className="text-xs text-muted">{t("cart.colour")}: {tl(catalog.colours.find((c) => c.id === l.variant.colour)?.name)}</p>
-                            </div>
-                            <div className="text-right">
-                              <p className="font-medium">{formatMoney(l.lineTotal)}</p>
-                              {l.item.qty > 1 && <p className="text-xs text-muted">{l.item.qty} × {formatMoney(l.unitPrice)}</p>}
-                              {l.discount > 0 && <p className="text-xs text-terracotta">{formatMoney(-l.discount)}</p>}
-                            </div>
-                          </div>
-                          <div className="mt-3 flex flex-wrap items-center gap-3">
-                            <label className="flex items-center gap-2 text-xs">
-                              <span className="text-muted">{t("cart.size")}</span>
-                              <select value={l.variant.sku} onChange={(e) => api.changeCartVariant(l.variant.sku, e.target.value)} className="h-10 border border-linen-300 bg-linen-50 px-2 text-sm">
-                                {sizes.map((v) => (
-                                  <option key={v.sku} value={v.sku} disabled={v.stock <= 0 && v.sku !== l.variant.sku}>
-                                    {v.size}{v.stock <= 0 ? ` (${t("card.soldOut")})` : ""}
-                                  </option>
-                                ))}
-                              </select>
-                            </label>
-                            <Qty value={l.item.qty} max={Math.max(1, l.available)} onChange={(v) => api.setCartQty(l.variant.sku, v)} labels={{ dec: t("cart.decrease"), inc: t("cart.increase"), qty: t("cart.quantity") }} />
-                          </div>
-                          {l.outOfStock ? (
-                            <p className="mt-2 text-xs text-terracotta">{t("cart.soldOut")}</p>
-                          ) : l.overStock || l.item.qty >= l.available ? (
-                            <p className="mt-2 text-xs text-terracotta">{t("cart.maxStock", { count: l.available })}</p>
-                          ) : null}
-                          <div className="mt-auto flex gap-4 pt-3 text-xs">
-                            <button className="underline underline-offset-4 hover:text-gold-700" onClick={() => { api.removeFromCart(l.variant.sku); ui.toast(t("cart.removed"), "success"); }}>
-                              {t("cart.remove")}
-                            </button>
-                            <button
-                              className="underline underline-offset-4 hover:text-gold-700"
-                              onClick={() => {
-                                if (!api.getWishlist().includes(l.product.id)) api.toggleWishlist(l.product.id);
-                                api.removeFromCart(l.variant.sku);
-                                ui.toast(t("wishlist.added"), "success");
-                              }}
-                            >
-                              {t("cart.moveToWishlist")}
-                            </button>
-                          </div>
+          <section className="card" aria-label={t("cart.title")}>
+            <header className="flex flex-wrap items-center justify-between gap-2 border-b border-linen-300 px-4 py-3 md:px-5">
+              <h2 className="font-sans text-sm font-medium tracking-normal">
+                {t("cart.oneBoxHeader")} · {totals.itemCount === 1 ? t("cart.item") : t("cart.items", { count: totals.itemCount })}
+              </h2>
+              <span className="text-sm">{totals.shipping === 0 ? t("cart.free") : formatMoney(totals.shipping)}</span>
+            </header>
+            <div className="border-b border-linen-300 px-4 py-3 md:px-5">
+              <p className="text-xs">
+                {totals.freeShippingRemaining > 0
+                  ? t("cart.freeShippingMoreAll", { amount: formatMoney(totals.freeShippingRemaining) })
+                  : t("cart.freeShippingReachedAll")}
+              </p>
+              <div className="mt-2 h-1 bg-linen-300" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(progress)}>
+                <div className={`h-full ${progress >= 100 ? "bg-sage" : "bg-gold"}`} style={{ width: `${progress}%` }} />
+              </div>
+            </div>
+            <ul className="divide-y divide-linen-300">
+              {lines.map((l) => {
+                const brand = catalog.brands.find((b) => b.id === l.product.brandId);
+                const sizes = l.product.variants.filter((v) => v.colour === l.variant.colour);
+                return (
+                  <li key={l.variant.sku} className="flex gap-4 p-4 md:p-5">
+                    <A to={`/p/${l.product.slug}`} className="shrink-0">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src={l.product.images[0]} alt={tl(l.product.name)} className="h-32 w-24 object-cover md:h-36 md:w-28" />
+                    </A>
+                    <div className="flex min-w-0 flex-1 flex-col">
+                      <div className="flex justify-between gap-3">
+                        <div>
+                          {brand && (
+                            <A to={`/b/${brand.slug}`} className="block text-[11px] uppercase tracking-wider text-muted hover:text-forest">
+                              {brand.name}
+                            </A>
+                          )}
+                          <A to={`/p/${l.product.slug}`} className="font-medium hover:underline">{tl(l.product.name)}</A>
+                          <p className="text-xs text-muted">{t("cart.colour")}: {tl(catalog.colours.find((c) => c.id === l.variant.colour)?.name)}</p>
                         </div>
-                      </li>
-                    );
-                  })}
-                </ul>
-              </section>
-            );
-          })}
+                        <div className="text-right">
+                          <p className="font-medium">{formatMoney(l.lineTotal)}</p>
+                          {l.item.qty > 1 && <p className="text-xs text-muted">{l.item.qty} × {formatMoney(l.unitPrice)}</p>}
+                          {l.discount > 0 && <p className="text-xs text-terracotta">{formatMoney(-l.discount)}</p>}
+                        </div>
+                      </div>
+                      <div className="mt-3 flex flex-wrap items-center gap-3">
+                        <label className="flex items-center gap-2 text-xs">
+                          <span className="text-muted">{t("cart.size")}</span>
+                          <select value={l.variant.sku} onChange={(e) => api.changeCartVariant(l.variant.sku, e.target.value)} className="h-10 border border-linen-300 bg-linen-50 px-2 text-sm">
+                            {sizes.map((v) => (
+                              <option key={v.sku} value={v.sku} disabled={v.stock <= 0 && v.sku !== l.variant.sku}>
+                                {v.size}{v.stock <= 0 ? ` (${t("card.soldOut")})` : ""}
+                              </option>
+                            ))}
+                          </select>
+                        </label>
+                        <Qty value={l.item.qty} max={Math.max(1, l.available)} onChange={(v) => api.setCartQty(l.variant.sku, v)} labels={{ dec: t("cart.decrease"), inc: t("cart.increase"), qty: t("cart.quantity") }} />
+                      </div>
+                      {l.outOfStock ? (
+                        <p className="mt-2 text-xs text-terracotta">{t("cart.soldOut")}</p>
+                      ) : l.overStock || l.item.qty >= l.available ? (
+                        <p className="mt-2 text-xs text-terracotta">{t("cart.maxStock", { count: l.available })}</p>
+                      ) : null}
+                      <div className="mt-auto flex gap-4 pt-3 text-xs">
+                        <button className="underline underline-offset-4 hover:text-gold-700" onClick={() => { api.removeFromCart(l.variant.sku); ui.toast(t("cart.removed"), "success"); }}>
+                          {t("cart.remove")}
+                        </button>
+                        <button
+                          className="underline underline-offset-4 hover:text-gold-700"
+                          onClick={() => {
+                            if (!api.getWishlist().includes(l.product.id)) api.toggleWishlist(l.product.id);
+                            api.removeFromCart(l.variant.sku);
+                            ui.toast(t("wishlist.added"), "success");
+                          }}
+                        >
+                          {t("cart.moveToWishlist")}
+                        </button>
+                      </div>
+                    </div>
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
         </div>
 
         <aside className="lg:sticky lg:top-24 lg:self-start">

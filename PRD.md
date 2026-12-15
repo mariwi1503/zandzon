@@ -8,13 +8,14 @@ Dokumen ini lengkap dengan sendirinya: semua informasi yang dibutuhkan untuk mem
 
 **Tentang Zand & Zon.** Zand & Zon adalah marketplace online multi-brand terkurasi untuk pakaian berbahan serat alami, untuk pasar Belanda dan Belgia, dalam bahasa Belanda dan Inggris, dengan harga dalam euro. Target pembeli: orang dewasa 25–50 tahun yang memilih pakaian berdasarkan bahan, serta pembeli berkulit sensitif.
 
-**Cara kerja marketplace:**
+**Cara kerja model konsinyasi (sesuai `new_brief.pdf`):**
 
-- Brand pakaian yang sudah diverifikasi Zand & Zon menjual produknya di satu webshop bersama.
+- Brand pakaian yang sudah diverifikasi Zand & Zon menitipkan stok pilihan (15–30 produk per brand, hak milik tetap di brand).
+- Setiap item didaftarkan di toko Zand & Zon dan ditandai (*tagged*) dengan brand pemiliknya.
 - Pembeli bisa membeli dari beberapa brand dalam **satu keranjang dan satu pembayaran**.
-- Order dipecah per brand. **Setiap brand mengirim sendiri** langsung ke pembeli dengan kurirnya dan nomor resinya sendiri, sehingga order dari tiga brand tiba sebagai tiga paket terpisah.
-- Zand & Zon mengambil komisi dari setiap penjualan (default 20% dari harga barang, ongkir tidak dikenai komisi). Bagian brand dibayarkan setelah paket diterima dan masa retur 14 hari lewat.
-- Retur diajukan pembeli dari akunnya dan dikirim balik ke brand yang bersangkutan.
+- Zand & Zon melakukan **pick & pack** semua item ke dalam **satu kotak (satu paket)** dan mengirimkannya langsung dari stok Zand & Zon dengan satu nomor resi.
+- Zand & Zon mengambil komisi per brand dalam laporan settlement bulanan; barang tak terjual dikembalikan setelah periode yang disepakati.
+- Retur diajukan pembeli dari akunnya dan dikirim balik ke Zand & Zon agar item yang layak dapat dikembalikan ke stok.
 
 **Aturan serat** (inti konsep Zand & Zon):
 
@@ -26,27 +27,27 @@ Dokumen ini lengkap dengan sendirinya: semua informasi yang dibutuhkan untuk mem
 
 Setiap produk wajib mencantumkan komposisi serat dalam persen (total 100%). Produk yang mengandung serat diblokir, walaupun sedikit (misalnya 95% organic cotton + 5% elastane), tidak boleh dijual.
 
-**Metode pembayaran** yang umum di NL/BE: iDEAL | Wero, Bancontact (Belgia), kartu kredit/debit, PayPal, dan pay later (Klarna). **Kurir** yang umum: PostNL, DHL, DPD, GLS, bpost.
+**Metode pembayaran** yang umum di NL/BE: iDEAL | Wero, Bancontact (Belgia), kartu kredit/debit, PayPal, Apple Pay, Google Pay, dan pay later (Klarna). **Kurir** yang umum: PostNL, DHL, DPD, GLS, bpost.
 
-**Platform lengkap** nantinya terdiri dari webshop, dashboard untuk brand dan admin, dan aplikasi mobile, di atas satu backend. **Dokumen ini hanya membahas mockup webshop untuk pembeli.** Dashboard brand dan admin adalah aplikasi terpisah.
+**Platform lengkap** nantinya terdiri dari webshop, panel admin dengan pelacakan konsinyasi (Phase 1), serta aplikasi mobile iOS/Android dan brand portal (Phase 2), di atas satu backend. **Dokumen ini hanya membahas mockup webshop untuk pembeli.** Panel admin dan brand portal adalah aplikasi terpisah.
 
 **Istilah:**
 
 | Istilah | Arti |
 | --- | --- |
 | Order | Satu kali checkout pembeli, bisa berisi produk dari beberapa brand |
-| Paket (parcel) | Bagian order dari satu brand; dikirim terpisah dengan resi sendiri |
+| Paket (parcel) | Satu kotak pengiriman dari gudang Zand & Zon berisi seluruh item order dengan satu resi |
 | Resi | Nomor pelacakan (tracking number) dari kurir |
 | Retur | Pengembalian barang oleh pembeli, maksimal 14 hari setelah paket diterima |
 | Klien | Tim Zand & Zon yang akan mencoba mockup ini |
 
 ## 1. Ringkasan
 
-**Apa:** mockup webshop Zand & Zon yang bisa langsung dicoba klien di browser: cari produk, filter berdasarkan serat, masuk keranjang dari beberapa brand, checkout, lalu melihat order terpecah menjadi beberapa paket dengan tracking masing-masing.
+**Apa:** mockup webshop Zand & Zon yang bisa langsung dicoba klien di browser: cari produk, filter berdasarkan serat, masuk keranjang dari beberapa brand, checkout, lalu melihat seluruh item dikemas dalam satu paket dengan tracking tunggal.
 
 **Tujuan:**
 
-- Menunjukkan bahwa kami memahami konsep bisnis (serat alami, multi-brand, brand kirim langsung) lewat produk yang bisa diklik, bukan hanya dokumen.
+- Menunjukkan bahwa kami memahami konsep bisnis (serat alami, konsinyasi multi-brand, kirim dalam satu kotak) lewat produk yang bisa diklik, bukan hanya dokumen.
 - Memvalidasi alur utama dan tampilan dengan klien sebelum pengembangan aplikasi produksi dimulai.
 - Menjadi dasar desain dan komponen saat pengembangan sesungguhnya.
 
@@ -64,11 +65,11 @@ Setiap produk wajib mencantumkan komposisi serat dalam persen (total 100%). Prod
 | Termasuk dalam mockup | Tidak termasuk |
 | --- | --- |
 | Semua halaman webshop di bagian 4 | Dashboard brand dan panel admin |
-| Pencarian, filter, dan urutan produk | Pembayaran sungguhan (Mollie) |
+| Pencarian, filter, dan urutan produk | Pembayaran sungguhan (Shopify Payments / Mollie / Adyen) |
 | Akun pelanggan (daftar, login, profil, alamat) | Email dan push notification sungguhan |
 | Wishlist, keranjang multi-brand, kode diskon | Tracking kurir sungguhan (agregator) |
-| Checkout dengan ongkir flat per brand | Ongkir real-time dan pilihan ekspedisi (Sendcloud) |
-| Order terpecah per brand, status per paket | Aplikasi iOS/Android |
+| Checkout dengan ongkir satu kotak & gratis ongkir gabungan | Ongkir real-time dan pilihan ekspedisi (Sendcloud) |
+| Order dalam satu kotak konsinyasi dengan tracking | Aplikasi iOS/Android |
 | Retur dari akun | Ulasan dan fit feedback |
 | Bahasa Inggris dan Belanda | Keamanan dan enkripsi data |
 
@@ -80,17 +81,17 @@ Setiap produk wajib mencantumkan komposisi serat dalam persen (total 100%). Prod
 | --- | --- | --- |
 | Pembeli tamu | Pengunjung tanpa akun | Menjelajah, mencari berdasarkan serat, checkout sebagai tamu |
 | Pembeli terdaftar | Akun dummy **Emma de Vries** (Amsterdam) dengan riwayat order | Wishlist, alamat tersimpan, riwayat order, tracking per paket, retur |
-| Klien Zand & Zon (penonton demo) | Tim Zand & Zon | Apakah konsep, aturan serat, dan alur multi-brand sudah dipahami |
+| Klien Zand & Zon (penonton demo) | Tim Zand & Zon | Apakah konsep, aturan serat, dan alur konsinyasi satu kotak sudah dipahami |
 
-**Akun demo:** `emma@example.com` / `demo1234`. Akun ini sudah punya dua alamat, tiga produk di wishlist, dan dua order lama (satu sudah diterima, satu sedang dikirim).
+**Akun demo:** `emma@example.com` / `demo1234`. Akun ini sudah punya dua alamat, tiga produk di wishlist, dan tiga order lama (dua sudah diterima termasuk satu yang bisa diretur, satu sedang dikirim).
 
 **Skenario utama yang harus berjalan:**
 
 1. Mencari "linen shirt", memfilter 100% linen dan ukuran M, membuka produk, melihat komposisi serat dan sertifikat.
-2. Menambahkan produk dari tiga brand berbeda ke keranjang; keranjang menampilkan pengelompokan per brand dan ongkir per paket.
-3. Checkout (tamu atau login), memilih metode pembayaran, lalu melihat halaman sukses dengan tiga paket.
-4. Membuka order di akun dan melihat status setiap paket bergerak otomatis dalam beberapa menit sampai "2 dari 3 paket diterima".
-5. Mengajukan retur untuk satu item yang sudah diterima.
+2. Menambahkan produk dari tiga brand berbeda ke keranjang; keranjang menampilkan tag brand per item, satu pengiriman satu kotak, dan progres gratis ongkir gabungan.
+3. Checkout (tamu atau login), memilih metode pembayaran (iDEAL, Bancontact, kartu, PayPal, Apple Pay, Google Pay, Klarna), lalu melihat halaman sukses dengan ringkasan satu paket.
+4. Membuka order di akun dan melihat status paket bergerak otomatis dalam beberapa menit sampai diterima.
+5. Mengajukan retur untuk item yang sudah diterima (dikirim kembali ke Zand & Zon).
 6. Mengganti bahasa ke Belanda di tengah alur tanpa kehilangan keranjang.
 
 ## 4. Struktur Halaman & Navigasi
@@ -175,7 +176,7 @@ Setiap kebutuhan diberi kode (misalnya `F-PLP-03`) supaya mudah dirujuk saat rev
 | F-PDP-04 | Panduan ukuran (modal tabel) | Dibuka dari link di bawah pilihan ukuran |
 | F-PDP-05 | **Komposisi serat** sebagai blok utama: persentase per serat, asal serat, dan klaim yang bisa dicek ("100% linen", "polyester-free") | Klaim dibuat otomatis dari data serat, tidak diketik manual |
 | F-PDP-06 | Perawatan, sertifikat (dengan nomor dan tanggal berlaku), negara produksi | Sertifikat menampilkan logo dan bisa dibuka |
-| F-PDP-07 | Info pengiriman: "Ships directly from \[Brand\] · 2–4 working days · € 4,95" | Diambil dari data brand dan pengaturan ongkir |
+| F-PDP-07 | Info pengiriman: "Shipped from Zand & Zon stock · 1–2 working days · € 4,95" | Diambil dari aturan pengiriman konsinyasi dan pengaturan ongkir |
 | F-PDP-08 | Tambah ke keranjang dan wishlist | Mini cart terbuka dari samping dengan konfirmasi |
 | F-PDP-09 | Blok tentang brand dan "More from this brand" | Maksimal 4 produk |
 | F-PDP-10 | Produk serupa (serat atau kategori sama) | Maksimal 4 produk |
@@ -201,9 +202,9 @@ Setiap kebutuhan diberi kode (misalnya `F-PLP-03`) supaya mudah dirujuk saat rev
 
 | Kode | Kebutuhan | Kriteria penerimaan |
 | --- | --- | --- |
-| F-CART-01 | Item dikelompokkan per brand dengan judul "Parcel 1 of 3 · Ships from \[Brand\]" | Jumlah paket = jumlah brand di keranjang |
+| F-CART-01 | Item dari berbagai brand tampil dalam satu blok pengiriman "Zand & Zon parcel", tiap item tetap menampilkan nama brand | Satu kotak pengiriman untuk seluruh keranjang |
 | F-CART-02 | Ubah jumlah, ganti ukuran, hapus, pindah ke wishlist | Total dihitung ulang langsung; jumlah tidak melebihi stok |
-| F-CART-03 | Ongkir per paket sesuai pengaturan (bagian 6.2) dan progres menuju gratis ongkir | "Add € 21,00 more for free shipping from \[Brand\]" |
+| F-CART-03 | Ongkir satu kotak sesuai pengaturan (bagian 6.2) dan progres menuju gratis ongkir gabungan | "Add € 21,00 more for free shipping across your whole basket" |
 | F-CART-04 | Kode diskon | Kode valid mengurangi total; kode salah menampilkan pesan |
 | F-CART-05 | Ringkasan: subtotal, ongkir, diskon, total, termasuk PPN 21% | Angka konsisten di keranjang, checkout, dan halaman sukses |
 | F-CART-06 | Keranjang tersimpan setelah refresh dan digabung saat login | Item yang stoknya habis ditandai |
@@ -215,11 +216,11 @@ Setiap kebutuhan diberi kode (misalnya `F-PLP-03`) supaya mudah dirujuk saat rev
 | --- | --- | --- |
 | F-CHK-01 | Checkout sebagai tamu atau login | Tamu cukup mengisi email |
 | F-CHK-02 | Alamat pengiriman NL/BE dengan validasi kode pos (NL: 1234 AB, BE: 4 digit) | Pengguna login bisa memilih alamat tersimpan |
-| F-CHK-03 | Langkah pengiriman: setiap paket tampil terpisah dengan ongkir dan perkiraan tiba | Tidak ada pilihan ekspedisi (di luar lingkup mockup) |
-| F-CHK-04 | Pilihan pembayaran: iDEAL \| Wero, Bancontact (hanya BE), kartu, PayPal, Klarna (pay later) | Bancontact muncul hanya jika negara BE |
+| F-CHK-03 | Langkah pengiriman: tampil satu paket gabungan dari stok Zand & Zon dengan perkiraan tiba | Tidak ada pilihan ekspedisi (di luar lingkup mockup) |
+| F-CHK-04 | Pilihan pembayaran: iDEAL \| Wero, Bancontact (hanya BE), kartu, PayPal, Apple Pay, Google Pay, Klarna (pay later) | Bancontact muncul hanya jika negara BE |
 | F-CHK-05 | Halaman pembayaran tiruan dengan tombol "Pay", "Fail", dan "Cancel" | Gagal atau batal kembali ke checkout dengan pesan, keranjang tetap ada |
 | F-CHK-06 | Persetujuan syarat dan info hak penarikan 14 hari | Wajib dicentang sebelum bayar |
-| F-CHK-07 | Halaman sukses: nomor order, paket per brand, total, "You will receive separate parcels" | Keranjang dikosongkan; stok berkurang |
+| F-CHK-07 | Halaman sukses: nomor order, daftar item dengan tag brand, total, "Shipped together in one box" | Keranjang dikosongkan; stok berkurang |
 
 ### 5.9 Akun (ACC)
 
@@ -228,8 +229,8 @@ Setiap kebutuhan diberi kode (misalnya `F-PLP-03`) supaya mudah dirujuk saat rev
 | F-ACC-01 | Daftar, login, logout, lupa password (simulasi pesan terkirim) | Email unik; validasi format |
 | F-ACC-02 | Profil: nama, email, telepon, preferensi bahasa, newsletter | Perubahan tersimpan |
 | F-ACC-03 | Alamat: tambah, ubah, hapus, set utama | Minimal satu alamat utama jika ada alamat |
-| F-ACC-04 | Riwayat order: nomor, tanggal, total, status ringkas ("2 of 3 parcels delivered") | Urut dari terbaru |
-| F-ACC-05 | Detail order: setiap paket dengan brand, item, nomor resi, kurir, dan timeline status | Timeline bertambah otomatis sesuai jadwal simulasi (6.3) tanpa perlu refresh |
+| F-ACC-04 | Riwayat order: nomor, tanggal, total, status ringkas ("Delivered", "Shipped", "Processing") | Urut dari terbaru |
+| F-ACC-05 | Detail order: satu paket dengan daftar item (bertag brand), nomor resi, kurir, dan timeline status | Timeline bertambah otomatis sesuai jadwal simulasi (6.3) tanpa perlu refresh |
 | F-ACC-06 | Order tamu bisa dilacak lewat nomor order + email | Halaman `/track` sederhana |
 | F-ACC-07 | Hapus akun dan download data saya (GDPR, simulasi) | Download menghasilkan file JSON data pengguna |
 
@@ -239,7 +240,7 @@ Setiap kebutuhan diberi kode (misalnya `F-PLP-03`) supaya mudah dirujuk saat rev
 | --- | --- | --- |
 | F-RET-01 | Tombol retur hanya untuk paket berstatus Delivered dan masih dalam 14 hari | Menampilkan sisa hari retur |
 | F-RET-02 | Pilih item dan jumlah, alasan (ukuran, tidak sesuai, rusak, lainnya), catatan | Minimal satu item |
-| F-RET-03 | Konfirmasi dengan instruksi pengiriman balik ke brand terkait | Status retur bergerak otomatis: Requested → Approved → Received → Refunded (6.3) |
+| F-RET-03 | Konfirmasi dengan instruksi pengiriman balik ke gudang Zand & Zon | Status retur bergerak otomatis: Requested → Approved → Received → Refunded (6.3) |
 | F-RET-04 | Refund tampil di detail order | Jumlah refund sesuai item yang diretur |
 
 ### 5.11 Umum (GEN)
@@ -254,36 +255,34 @@ Setiap kebutuhan diberi kode (misalnya `F-PLP-03`) supaya mudah dirujuk saat rev
 
 ## 6. Simulasi Alur
 
-### 6.1 Order terpecah per brand
+### 6.1 Order dalam satu kotak konsinyasi
 
-Saat pembayaran berhasil, satu order (`order`) dibuat dengan satu paket (`parcel`) per brand. Setiap paket punya item, ongkir, status, dan nomor resi sendiri. Status order dihitung dari status paketnya, tidak disimpan terpisah:
+Saat pembayaran berhasil, satu order (`order`) dibuat dengan satu paket (`parcel`) dari gudang Zand & Zon yang berisi semua item (tiap item menyimpan `brandId` untuk pelacakan brand/settlement). Status order diturunkan dari status paketnya:
 
-- Semua paket Delivered → **Delivered**
-- Sebagian Delivered → **Partially delivered (2 of 3)**
-- Minimal satu Shipped → **Shipped**
+- Paket Delivered → **Delivered**
+- Paket sudah Shipped / In transit / Out for delivery → **Shipped**
 - Selain itu → **Processing**
 
 ### 6.2 Ongkir (aturan dummy dari file data)
 
 | Aturan | Nilai awal |
 | --- | --- |
-| Ongkir flat per paket, Belanda | € 4,95 |
-| Ongkir flat per paket, Belgia | € 6,95 |
-| Gratis ongkir per brand jika subtotal brand ≥ | € 75,00 |
-| Perkiraan tiba | Dari data brand (misalnya 2–4 hari kerja) |
+| Ongkir flat per order, Belanda | € 4,95 |
+| Ongkir flat per order, Belgia | € 6,95 |
+| Gratis ongkir jika total keranjang ≥ | € 75,00 |
+| Perkiraan tiba | 1–2 hari kerja dari gudang Zand & Zon |
 
 ### 6.3 Status paket
 
-Status setiap paket dijadwalkan saat order dibuat, memakai **jam demo** yang dipercepat: 1 hari di dunia nyata = 1 menit di mockup. Jadwal tiap brand dibuat sedikit berbeda (sesuai `shippingDays` brand), sehingga paket tidak tiba bersamaan dan status "2 of 3 parcels delivered" bisa terlihat.
+Status paket dijadwalkan saat order dibuat, memakai **jam demo** yang dipercepat: 1 hari di dunia nyata = 1 menit di mockup.
 
 | Status | Arti | Muncul setelah (jam demo) |
 | --- | --- | --- |
-| Awaiting shipment | Brand sudah diberi tahu, belum mengirim | Langsung setelah bayar |
-| Shipped | Brand sudah mengirim; resi dan kurir tampil (dibuat acak: PostNL, DHL, DPD, bpost) | ± 1 menit |
+| Awaiting shipment | Diterima di gudang Zand & Zon, sedang dikemas | Langsung setelah bayar |
+| Shipped | Zand & Zon sudah mengirim; resi dan kurir tampil (PostNL, DHL, DPD, bpost) | ± 1 menit |
 | In transit | Paket di jaringan kurir | ± 2 menit |
-| Out for delivery | Paket di kurir terakhir | ± 3–4 menit |
-| Delivered | Paket diterima; masa retur 14 hari mulai | ± 3–5 menit, berbeda per brand |
-| Delayed | Paket terlambat (pengecualian) | Hanya pada satu paket di order lama Emma, sebagai contoh |
+| Out for delivery | Paket di kurir terakhir | ± 3 menit |
+| Delivered | Paket diterima; masa retur 14 hari mulai | ± 3–4 menit |
 
 Retur memakai jam demo yang sama: Requested → Approved (± 1 menit) → Received (± 2 menit) → Refunded (± 3 menit). Masa retur 14 hari dihitung dengan jam sungguhan.
 
@@ -300,7 +299,7 @@ Tidak ada panel admin atau brand. Untuk memudahkan demo, hanya ada fasilitas ber
 | Fasilitas | Letak | Fungsi |
 | --- | --- | --- |
 | Tombol "Use demo account" | Halaman login | Langsung masuk sebagai Emma |
-| Data awal akun Emma | Riwayat order | Satu order Delivered (bisa langsung diretur), satu order sedang dikirim (dengan satu paket Delayed), satu order lama yang masa returnya sudah lewat |
+| Data awal akun Emma | Riwayat order | Satu order Delivered (bisa langsung diretur), satu order sedang dalam perjalanan (In transit), satu order lama yang masa returnya sudah lewat |
 | Jam demo yang dipercepat | Otomatis | Status paket dan retur bergerak sendiri (6.3) |
 | Notifikasi dalam aplikasi | Ikon lonceng di header | Menggantikan email dan push saat status berubah |
 | Link "Reset demo" | Footer | Menghapus semua key mockup di localStorage dan memuat ulang data awal (dengan konfirmasi) |
@@ -334,7 +333,7 @@ Data awal disimpan sebagai file JSON di folder `/data` dan dimuat saat aplikasi 
 | `address` | id, name, street, houseNumber, postcode, city, country (NL / BE), isDefault |
 | `cart` | items\[{sku, productId, qty}\], discountCode |
 | `order` | id, number, userId atau guestEmail, createdAt, shippingAddress, paymentMethod, parcels\[\], discount, total, vatIncluded |
-| `parcel` | id, brandId, items\[\], shippingCost, status, carrier, trackingNumber, events\[{at, status, location}\], deliveredAt |
+| `parcel` | id, items\[\] (tiap item memiliki `brandId`), shippingCost, status, carrier, trackingNumber, events\[{at, status, location}\], deliveredAt |
 | `return` | id, orderId, parcelId, items\[\], reason, note, status, refundAmount, createdAt |
 
 **Aturan data:**
@@ -440,11 +439,11 @@ Semua key diberi awalan `zz:` dan versi skema, supaya tidak bentrok dengan situs
 | 1 | Buka homepage, ganti bahasa ke NL lalu kembali ke EN | Siap untuk dua bahasa sejak awal |
 | 2 | Klik "Shop by fibre: Linen", lalu filter "100% linen" dan ukuran M | Serat adalah cara utama berbelanja |
 | 3 | Buka produk, tunjukkan blok komposisi serat dan sertifikat | Klaim dibuat dari data serat, bukan diketik |
-| 4 | Tambah produk dari tiga brand ke keranjang | Satu keranjang, tiga paket, ongkir per brand |
+| 4 | Tambah produk dari tiga brand ke keranjang | Satu keranjang, satu kotak, gratis ongkir gabungan |
 | 5 | Login dengan "Use demo account", masukkan `WELCOME10`, checkout, bayar dengan iDEAL tiruan | Alur checkout lengkap |
-| 6 | Buka halaman sukses dan detail order | Order terpecah per brand |
-| 7 | Sambil menunggu, buka order lama Emma: tunjukkan paket Delayed dan ajukan retur untuk paket yang sudah Delivered | Retur dari akun, status retur bergerak sendiri |
-| 8 | Kembali ke order baru: paket sudah Shipped dengan resi, lalu "1 of 3 parcels delivered"; tunjukkan notifikasi di ikon lonceng | Tracking per paket langsung di Zand & Zon |
+| 6 | Buka halaman sukses dan detail order | Semua item dari beberapa brand dikirim dalam satu kotak |
+| 7 | Sambil menunggu, buka order lama Emma yang berstatus Delivered dan ajukan retur | Retur dari akun ke Zand & Zon, status retur bergerak sendiri |
+| 8 | Kembali ke order baru: paket sudah Shipped dengan satu resi tunggal; tunjukkan notifikasi di ikon lonceng | Tracking langsung di Zand & Zon |
 | 9 | Ulangi langkah singkat di ponsel | Mobile-first |
 | 10 | Klik "Reset demo" di footer | Siap untuk demo berikutnya |
 

@@ -24,10 +24,13 @@ export interface ParcelGroup {
 }
 
 export interface CartTotals {
+  lines: PricedLine[];
   groups: ParcelGroup[];
   itemCount: number;
   subtotal: number;
   shipping: number;
+  shippingBeforeDiscount: number;
+  freeShippingRemaining: number;
   discount: number; // item discount (percent codes)
   shippingDiscount: number; // value of FREESHIP
   total: number;
@@ -107,30 +110,36 @@ export function priceCart(
     const gl = groupsMap.get(brandId)!;
     const subtotal = gl.reduce((s, l) => s + l.lineTotal, 0);
     const discount = gl.reduce((s, l) => s + l.discount, 0);
-    const reached = subtotal >= settings.shipping.freeThreshold;
-    const shippingBeforeDiscount = reached ? 0 : rate;
     return {
       brandId,
       lines: gl,
       subtotal,
       discount,
-      shippingBeforeDiscount,
-      shipping: freeShippingCode ? 0 : shippingBeforeDiscount,
-      freeShippingRemaining: reached ? 0 : settings.shipping.freeThreshold - subtotal,
+      shippingBeforeDiscount: 0,
+      shipping: 0,
+      freeShippingRemaining: 0,
     };
   });
 
-  const subtotal = groups.reduce((s, g) => s + g.subtotal, 0);
-  const shipping = groups.reduce((s, g) => s + g.shipping, 0);
-  const shippingDiscount = groups.reduce((s, g) => s + (g.shippingBeforeDiscount - g.shipping), 0);
-  const discount = groups.reduce((s, g) => s + g.discount, 0);
+  // Consignment model: all brands ship together in one box from Zand & Zon's stock,
+  // so shipping and the free-shipping threshold apply once to the entire basket.
+  const subtotal = lines.reduce((s, l) => s + l.lineTotal, 0);
+  const discount = lines.reduce((s, l) => s + l.discount, 0);
+  const reached = subtotal >= settings.shipping.freeThreshold;
+  const shippingBeforeDiscount = lines.length === 0 || reached ? 0 : rate;
+  const shipping = freeShippingCode ? 0 : shippingBeforeDiscount;
+  const shippingDiscount = shippingBeforeDiscount - shipping;
+  const freeShippingRemaining = lines.length === 0 || reached ? 0 : settings.shipping.freeThreshold - subtotal;
   const total = subtotal - discount + shipping;
 
   return {
+    lines,
     groups,
     itemCount: lines.reduce((s, l) => s + l.item.qty, 0),
     subtotal,
     shipping,
+    shippingBeforeDiscount,
+    freeShippingRemaining,
     discount,
     shippingDiscount,
     total,

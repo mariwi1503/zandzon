@@ -114,39 +114,38 @@ export function SuccessPage({ orderId }: { orderId: string }) {
         <div className="flex gap-3 border-l-4 border-gold bg-linen-50 p-5">
           <TruckIcon className="shrink-0 text-gold-700" />
           <div>
-            <p className="font-medium">{t("success.separate")}</p>
-            <p className="text-sm text-muted">{t("success.separateText", { count: order.parcels.length })}</p>
+            <p className="font-medium">{t("success.oneBox")}</p>
+            <p className="text-sm text-muted">{t("success.oneBoxText")}</p>
           </div>
         </div>
 
-        <div className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-          {order.parcels.map((p, i) => {
-            const brand = catalog.brands.find((b) => b.id === p.brandId)!;
-            return (
-              <div key={p.id} className="card p-5">
-                <p className="text-xs uppercase tracking-wider text-muted">{t("cart.parcel", { n: i + 1, total: order.parcels.length })}</p>
-                <p className="mt-1 font-serif text-2xl">{brand.name}</p>
-                <p className="mt-1 text-xs text-muted">{t("checkout.arrives", { date: formatDate(p.estimatedDelivery || estimatedDelivery(brand, created)) })}</p>
-                <ul className="mt-4 space-y-3">
-                  {p.items.map((it) => (
-                    <li key={it.sku} className="flex gap-3 text-sm">
+        <div className="mt-6 space-y-4">
+          {order.parcels.map((p) => (
+            <div key={p.id} className="card p-5">
+              <div className="flex flex-wrap items-baseline justify-between gap-2">
+                <p className="font-serif text-2xl">{t("cart.oneBoxHeader")}</p>
+                <p className="text-xs text-muted">{t("checkout.arrives", { date: formatDate(p.estimatedDelivery || estimatedDelivery(created)) })}</p>
+              </div>
+              <ul className="mt-4 divide-y divide-linen-300">
+                {p.items.map((it) => {
+                  const brandId = it.brandId ?? catalog.products.find((pr) => pr.id === it.productId)?.brandId ?? p.brandId;
+                  const brand = catalog.brands.find((b) => b.id === brandId);
+                  return (
+                    <li key={it.sku} className="flex items-center gap-3 py-3 text-sm first:pt-0 last:pb-0">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img src={it.image} alt="" className="h-14 w-11 object-cover" />
                       <span className="flex-1">
-                        <span className="block">{tl(it.name)}</span>
+                        {brand && <span className="block text-[11px] uppercase tracking-wider text-muted">{brand.name}</span>}
+                        <span className="block font-medium">{tl(it.name)}</span>
                         <span className="text-xs text-muted">{it.size} · × {it.qty}</span>
                       </span>
                       <span>{formatMoney(it.unitPrice * it.qty)}</span>
                     </li>
-                  ))}
-                </ul>
-                <p className="mt-4 flex justify-between border-t border-linen-300 pt-3 text-sm">
-                  <span>{t("cart.shipping")}</span>
-                  <span>{p.shippingCost === 0 ? t("cart.free") : formatMoney(p.shippingCost)}</span>
-                </p>
-              </div>
-            );
-          })}
+                  );
+                })}
+              </ul>
+            </div>
+          ))}
         </div>
 
         <div className="mt-6 grid gap-6 md:grid-cols-2">

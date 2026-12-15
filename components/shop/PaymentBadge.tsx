@@ -6,6 +6,8 @@ const STYLE: Record<PaymentMethod, { label: string; bg: string; fg: string }> = 
   bancontact: { label: "Bancontact", bg: "#E8F0F8", fg: "#1E4E8C" },
   card: { label: "VISA · MC", bg: "#EDEDF4", fg: "#1D2A6B" },
   paypal: { label: "PayPal", bg: "#E9F1FA", fg: "#123F7A" },
+  apple_pay: { label: "Apple Pay", bg: "#1C1C1E", fg: "#FFFFFF" },
+  google_pay: { label: "Google Pay", bg: "#F1F3F4", fg: "#1F1F1F" },
   klarna: { label: "Klarna", bg: "#FBE6EE", fg: "#17120F" },
 };
 
@@ -21,4 +23,4 @@ export function PaymentBadge({ method, large = false }: { method: PaymentMethod;
   );
 }
 
-export const PAYMENT_METHODS: PaymentMethod[] = ["ideal", "bancontact", "card", "paypal", "klarna"];
+export const PAYMENT_METHODS: PaymentMethod[] = ["ideal", "bancontact", "card", "paypal", "apple_pay", "google_pay", "klarna"];
