@@ -91,9 +91,11 @@
     justify-content: center;
     gap: 0.5rem;
     min-height: 3rem;
-    padding: 0 1.5rem;
+    padding: 0.45rem 1.25rem;
     font-size: 0.875rem;
     font-weight: 500;
+    line-height: 1.3;
+    text-align: center;
     letter-spacing: 0.04em;
     transition: background-color 150ms, color 150ms, border-color 150ms, opacity 150ms;
     border: 1px solid transparent;

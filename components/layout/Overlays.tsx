@@ -125,38 +125,48 @@ export function CookieBanner({ forceOpen, onCloseSettings }: { forceOpen: boolea
   return (
     <>
       {!consent && !showSettings && (
-        <div className="fixed inset-x-0 bottom-0 z-[60] border-t border-linen-300 bg-linen-50 shadow-[0_-8px_30px_rgba(31,42,36,0.12)] animate-slide-up" role="region" aria-label={t("cookie.title")}>
-          <div className="mx-auto flex max-w-[1440px] flex-col gap-4 px-4 py-5 md:flex-row md:items-center md:px-8 xl:px-12">
-            <div className="flex-1">
-              <p className="font-serif text-xl">{t("cookie.title")}</p>
-              <p className="mt-1 max-w-3xl text-sm text-muted">{t("cookie.text")}</p>
+        <div
+          className="fixed inset-x-0 bottom-0 z-[60] max-h-[85dvh] overflow-y-auto overscroll-contain border-t border-linen-300 bg-linen-50 shadow-[0_-8px_30px_rgba(31,42,36,0.12)] animate-slide-up"
+          role="region"
+          aria-label={t("cookie.title")}
+        >
+          <div className="mx-auto flex max-w-[1440px] flex-col gap-4 px-4 pt-4 pb-[max(1.25rem,env(safe-area-inset-bottom))] md:flex-row md:items-center md:justify-between md:gap-8 md:px-8 md:py-5 xl:px-12">
+            <div className="min-w-0 flex-1">
+              <p className="font-serif text-lg text-balance md:text-xl">{t("cookie.title")}</p>
+              <p className="mt-1 max-w-3xl text-sm leading-relaxed text-muted text-pretty">{t("cookie.text")}</p>
             </div>
-            <div className="flex flex-wrap gap-2">
-              <button className="btn btn-ghost underline underline-offset-4" onClick={() => setSettings(true)}>{t("cookie.settings")}</button>
-              <button className="btn btn-outline" onClick={() => save(false, false)}>{t("cookie.reject")}</button>
-              <button className="btn btn-primary" onClick={() => save(true, true)}>{t("cookie.accept")}</button>
+            <div className="flex flex-col gap-2 md:shrink-0 md:flex-row md:flex-wrap md:items-center">
+              <button className="btn btn-ghost min-h-11 w-full underline underline-offset-4 md:w-auto" onClick={() => setSettings(true)}>
+                {t("cookie.settings")}
+              </button>
+              <button className="btn btn-outline w-full md:w-auto" onClick={() => save(false, false)}>
+                {t("cookie.reject")}
+              </button>
+              <button className="btn btn-primary w-full md:w-auto" onClick={() => save(true, true)}>
+                {t("cookie.accept")}
+              </button>
             </div>
           </div>
         </div>
       )}
       <Modal open={showSettings} onClose={() => { setSettings(false); onCloseSettings(); }} title={t("cookie.settings")} size="sm">
-        <div className="space-y-5">
+        <div className="space-y-4">
           {[
             { key: "necessary", value: true, set: () => {}, disabled: true },
             { key: "analytics", value: analytics, set: setAnalytics, disabled: false },
             { key: "marketing", value: marketing, set: setMarketing, disabled: false },
           ].map((o) => (
-            <label key={o.key} className="flex items-start gap-3">
-              <input type="checkbox" className="mt-1 h-4 w-4 accent-forest" checked={o.value} disabled={o.disabled} onChange={(e) => o.set(e.target.checked)} />
-              <span>
+            <label key={o.key} className="flex cursor-pointer items-start gap-3 py-1">
+              <input type="checkbox" className="mt-0.5 h-5 w-5 shrink-0 accent-forest" checked={o.value} disabled={o.disabled} onChange={(e) => o.set(e.target.checked)} />
+              <span className="min-w-0">
                 <span className="block font-medium">{t(`cookie.${o.key}`)}</span>
-                <span className="block text-sm text-muted">{t(`cookie.${o.key}Text`)}</span>
+                <span className="block text-sm leading-relaxed text-muted text-pretty">{t(`cookie.${o.key}Text`)}</span>
               </span>
             </label>
           ))}
-          <div className="flex flex-wrap justify-end gap-2 pt-2">
-            <button className="btn btn-outline" onClick={() => save(false, false)}>{t("cookie.reject")}</button>
-            <button className="btn btn-primary" onClick={() => save(analytics, marketing)}>{t("cookie.save")}</button>
+          <div className="flex flex-col gap-2 pt-2 md:flex-row md:justify-end">
+            <button className="btn btn-outline w-full md:w-auto" onClick={() => save(false, false)}>{t("cookie.reject")}</button>
+            <button className="btn btn-primary w-full md:w-auto" onClick={() => save(analytics, marketing)}>{t("cookie.save")}</button>
           </div>
         </div>
       </Modal>

@@ -66,15 +66,15 @@ export function Modal({
         aria-modal="true"
         aria-label={title}
         tabIndex={-1}
-        className={`relative w-full ${width} max-h-[90dvh] overflow-auto bg-linen shadow-2xl animate-slide-up md:animate-fade-in`}
+        className={`relative w-full ${width} max-h-[90dvh] overflow-auto overscroll-contain bg-linen shadow-2xl animate-slide-up md:animate-fade-in`}
       >
-        <div className="sticky top-0 z-10 flex items-center justify-between border-b border-linen-300 bg-linen px-5 py-4 md:px-7">
-          <h2 className="text-2xl">{title}</h2>
-          <button onClick={onClose} className="-mr-2 p-2 hover:bg-linen-200" aria-label="Close">
+        <div className="sticky top-0 z-10 flex items-center justify-between border-b border-linen-300 bg-linen px-5 py-3.5 md:px-7 md:py-4">
+          <h2 className="text-2xl text-balance">{title}</h2>
+          <button onClick={onClose} className="-mr-2 inline-flex min-h-11 min-w-11 items-center justify-center hover:bg-linen-200" aria-label="Close">
             <CloseIcon />
           </button>
         </div>
-        <div className="px-5 py-5 md:px-7 md:py-6">{children}</div>
+        <div className="px-5 pt-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] md:px-7 md:py-6">{children}</div>
       </div>
     </div>,
     document.body,
